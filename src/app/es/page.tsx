@@ -107,6 +107,30 @@ export default function SpanishHome() {
         </div>
       </section>
 
+      <section className="py-16 px-6 bg-[#F8F5F0]" aria-labelledby="miami-heading">
+        <div className="max-w-3xl mx-auto">
+          <h2 id="miami-heading" className="text-3xl md:text-4xl font-bold text-[#0B1D36] mb-6 text-center">
+            Una clínica de ketamina en Aventura, que atiende a Miami y al condado Miami-Dade
+          </h2>
+          <div className="text-[#555] text-lg leading-relaxed space-y-5">
+            <p>
+              Rewired Ketamine está en Aventura, en el extremo norte del condado Miami-Dade, justo al sur de la línea con el condado Broward. Nos visitan personas de Miami, North Miami, Miami Beach y del resto de Miami-Dade, y también de Fort Lauderdale y de otras zonas de Broward.
+            </p>
+            <p>
+              Si buscaba una{" "}
+              <Link href="/es/location" className="text-[#C9A66B] font-semibold hover:underline">
+                clínica de ketamina en Miami
+              </Link>
+              , esta es nuestra clínica: en Aventura, con sesiones presenciales y totalmente guiadas. Después de cada visita, alguien tiene que llevarle a casa. En la{" "}
+              <Link href="/es/location" className="text-[#C9A66B] font-semibold hover:underline">
+                página de ubicación
+              </Link>{" "}
+              encontrará el estacionamiento, cómo llegar y el mapa.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* BIENVENIDA */}
       <section id="bienvenida" aria-labelledby="bienvenida-heading" className="scroll-mt-24 py-16 md:py-24 px-6 bg-white">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 lg:gap-16 items-center">

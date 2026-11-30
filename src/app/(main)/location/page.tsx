@@ -90,6 +90,28 @@ export default function LocationPage() {
     </div>
   </div>
 </section>
+{/* Serving Miami and Miami-Dade */}
+<section className="py-16 px-6 bg-[#F8F5F0]" aria-labelledby="miami-dade-heading">
+  <div className="max-w-3xl mx-auto">
+    <h2 id="miami-dade-heading" className="text-3xl font-bold text-[#0B1D36] mb-6 text-center">
+      Serving Miami and Miami-Dade
+    </h2>
+    <div className="text-[#555] text-lg leading-relaxed space-y-5">
+      <p>
+        Our office is in Aventura, at the northern end of Miami-Dade County, just south of the Broward County line. We regularly see people from Miami, North Miami, Miami Beach, and the rest of Miami-Dade, as well as from Fort Lauderdale and other parts of Broward.
+      </p>
+      <p>
+        If you were looking for a ketamine clinic in Miami, this is the office — a locally owned clinic in the Serena Hotel Offices on NE 214th Street, with in-person, fully guided sessions. The building is reached from much of Miami-Dade by Biscayne Boulevard or I-95. Travel time varies with where you start and with traffic, and you will need someone to drive you home after each session.
+      </p>
+      <p>
+        Parking and step-by-step arrival instructions are below. You can also start on our{" "}
+        <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">homepage</Link>{" "}
+        to see how care works and how to get in touch.
+      </p>
+    </div>
+  </div>
+</section>
+
 {/* Parking & Arrival Instructions */}
 <section className="py-16 px-6 bg-white">
   <div className="max-w-4xl mx-auto">

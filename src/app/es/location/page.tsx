@@ -90,6 +90,28 @@ info@rewiredketamine.com`;
         </div>
       </section>
 
+      {/* Miami y Miami-Dade */}
+      <section className="py-16 px-6 bg-[#F8F5F0]" aria-labelledby="miami-dade-heading">
+        <div className="max-w-3xl mx-auto">
+          <h2 id="miami-dade-heading" className="text-3xl font-bold text-[#0B1D36] mb-6 text-center">
+            Atendemos a Miami y al condado Miami-Dade
+          </h2>
+          <div className="text-[#555] text-lg leading-relaxed space-y-5">
+            <p>
+              Nuestro consultorio está en Aventura, en el extremo norte del condado Miami-Dade, justo al sur de la línea con el condado Broward. Atendemos con regularidad a personas de Miami, North Miami, Miami Beach y del resto de Miami-Dade, y también de Fort Lauderdale y de otras zonas de Broward.
+            </p>
+            <p>
+              Si buscaba una clínica de ketamina en Miami, esta es la oficina: una clínica de propiedad local en las Oficinas del Serena Hotel, en NE 214th Street, con sesiones presenciales y totalmente guiadas. Desde gran parte de Miami-Dade se llega por Biscayne Boulevard o por la I-95. El tiempo de traslado depende de dónde salga y del tráfico, y después de cada sesión alguien tiene que llevarle a casa.
+            </p>
+            <p>
+              Más abajo están el estacionamiento y las instrucciones para llegar. También puede empezar por nuestra{" "}
+              <Link href="/es" className="text-[#C9A66B] font-semibold hover:underline">página de inicio</Link>{" "}
+              para ver cómo es el cuidado y cómo comunicarse con nosotros.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Parking Instructions */}
       <section className="py-16 px-6 bg-white">
         <div className="max-w-3xl mx-auto">

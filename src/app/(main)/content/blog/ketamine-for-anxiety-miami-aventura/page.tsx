@@ -14,7 +14,7 @@ export default function ketamineforanxietymiamiaventura() {
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-[#C9A66B] font-semibold tracking-wide mb-3">AVENTURA • SOUTH FLORIDA</p>
           <h1 className="text-3xl md:text-5xl font-bold mb-6">
-            Ketamine for Anxiety in Miami and Aventura
+            Ketamine for Anxiety: What a 2026 Review Found
           </h1>
           <p className="text-lg md:text-xl text-white/80 mb-8">
             What a 2026 review found, and how guided care at Rewired Ketamine works.
@@ -40,18 +40,22 @@ export default function ketamineforanxietymiamiaventura() {
           </p>
           <h2 className="text-2xl font-bold text-[#0B1D36] mt-10 mb-4">Guided ketamine for anxiety in Aventura</h2>
           <p className="text-lg leading-relaxed mb-6">
-            Rewired Ketamine is a locally owned clinic in Aventura. People searching ketamine for anxiety Miami or ketamine anxiety Aventura are usually looking for in-person care in the North Miami metro, not a mail-order protocol. Fully guided sessions are available. Rooms can be adjusted so the setting supports the process. Screening comes first.
+            Rewired Ketamine is a locally owned{" "}
+            <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic serving Miami</Link>
+            {" "}from our office in Aventura. People usually come looking for in-person care, not a mail-order protocol. Fully guided sessions are available. Rooms can be adjusted so the setting supports the process. Screening comes first.
           </p>
           <p className="text-lg leading-relaxed mb-6">
-            We serve patients from Miami, Fort Lauderdale, and across Florida who can come to the Aventura office. ¡Hablamos Español!
+            We see patients from Miami, Fort Lauderdale, and across Florida who can come to the Aventura office. Parking, a map, and arrival instructions are on our{" "}
+            <Link href="/location" className="text-[#C9A66B] font-semibold hover:underline">Aventura location page</Link>
+            . ¡Hablamos Español!
           </p>
           <h2 className="text-2xl font-bold text-[#0B1D36] mt-10 mb-4">How care is structured</h2>
           <p className="text-lg leading-relaxed mb-6">
             Anxiety treatment at the clinic is described on our{" "}
-            <Link href="/treatments/anxiety" className="text-[#C9A66B] font-semibold hover:underline">anxiety</Link>
-            {" "}page. The{" "}
+            <Link href="/treatments/anxiety" className="text-[#C9A66B] font-semibold hover:underline">anxiety treatment page</Link>
+            . The{" "}
             <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">homepage</Link>
-            {" "}covers how the clinic works and how to start. A free consult reviews history, medications, and goals before any session is scheduled.
+            {" "}covers how the clinic works and how to start. A consultation reviews history, medications, and goals before any session is scheduled.
           </p>
           <p className="text-sm text-[#666] mt-8">
             Source: Masdrakis et al., <em>Journal of Psychopharmacology</em>, 2026. DOI 10.1177/02698811251389583.
