@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
-import { esOnlyMetadata } from "./page-meta";
+import { esOnlyMetadata, pairedMetadata } from "./page-meta";
 import { SITE } from "./medical-review";
 
 /**
- * Original Spanish blog posts (written in Spanish, not translated). They have no true English
- * equivalent, so each one is Spanish-only: self-canonical, no hreflang. `englishHref` is only used by
- * the header language switch and points to the closest English page so the link never 404s.
+ * Original Spanish blog posts (written in Spanish, not translated).
+ * Posts without `paired` have no true English equivalent: self-canonical, no hreflang.
+ * `englishHref` is used by the header language switch (the English twin when `paired`, otherwise
+ * the closest English page so the link never 404s).
+ * Posts with `paired: true` share a slug with `/content/blog/{slug}` and emit hreflang.
  */
 export type BlogPostEs = {
   title: string;
@@ -17,6 +19,8 @@ export type BlogPostEs = {
   /** YYYY-MM-DD, used in JSON-LD and the sitemap. */
   datePublished: string;
   englishHref: string;
+  /** True when this post has an English twin at /content/blog/{slug} and should emit hreflang. */
+  paired?: boolean;
 };
 
 export const BLOG_ES_BASE = "/es/content/blog";
@@ -36,6 +40,36 @@ export const BLOG_AUTHOR_JSONLD = {
 };
 
 export const blogPostsEs: BlogPostEs[] = [
+  {
+    title: "TMS, Spravato y ketamina IV: una comparación honesta",
+    slug: "tms-vs-spravato-vs-iv-ketamine",
+    excerpt: "En qué se diferencian estas tres opciones, qué cubre el seguro y qué ofrecemos en nuestra clínica. No ofrecemos TMS, y lo decimos con claridad.",
+    description: "Comparación honesta entre TMS, Spravato (esketamina) y ketamina IV: cómo se administran, la aprobación de la FDA, el seguro y los efectos secundarios. Rewired Ketamine no ofrece TMS.",
+    date: "Noviembre 2026",
+    datePublished: "2026-11-30",
+    englishHref: "/content/blog/tms-vs-spravato-vs-iv-ketamine",
+    paired: true,
+  },
+  {
+    title: "Viajes de diciembre y depresión: cómo cuidar su sueño y su rutina",
+    slug: "holiday-travel-and-depression",
+    excerpt: "Aeropuertos, cambios de horario, la familia y la rutina que se desarma. Cómo cuidar su ánimo si viaja en diciembre, y dónde pedir ayuda.",
+    description: "Viajes de fin de año y depresión: el sueño, la rutina, el estrés familiar y la Línea 988. Consejos prácticos desde nuestra clínica en Aventura, en español.",
+    date: "Noviembre 2026",
+    datePublished: "2026-11-30",
+    englishHref: "/content/blog/holiday-travel-and-depression",
+    paired: true,
+  },
+  {
+    title: "Ketamina o Spravato sin dejar a su psiquiatra o terapeuta",
+    slug: "ketamine-spravato-with-your-current-psychiatrist",
+    excerpt: "Cómo puede encajar este tratamiento junto al profesional que ya lo cuida, qué preguntar antes de empezar y cómo nos coordinamos, con su permiso.",
+    description: "Puede iniciar ketamina o Spravato y seguir con su psiquiatra o terapeuta. Cómo funciona la coordinación, qué preguntar y qué no cambiamos de su cuidado actual.",
+    date: "Noviembre 2026",
+    datePublished: "2026-11-30",
+    englishHref: "/content/blog/ketamine-spravato-with-your-current-psychiatrist",
+    paired: true,
+  },
   {
     title: "Ketamina para la depresión en Miami: guía en español",
     slug: "ketamina-para-la-depresion-en-miami",
@@ -118,5 +152,8 @@ export function getBlogPostEs(slug: string): BlogPostEs {
 
 export function blogPostEsMetadata(slug: string): Metadata {
   const post = getBlogPostEs(slug);
+  if (post.paired) {
+    return pairedMetadata("es", `/content/blog/${slug}`, post.title, post.description);
+  }
   return esOnlyMetadata(`${BLOG_ES_BASE}/${slug}`, post.title, post.description);
 }

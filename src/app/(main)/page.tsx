@@ -188,18 +188,28 @@ const pathname = usePathname();
 </div>
 </section>
 
-      <section className="py-8 px-6 bg-[#F8F5F0]">
-        <p className="text-base md:text-lg text-[#444] leading-relaxed max-w-3xl mx-auto text-center">
-          Rewired Ketamine is an Aventura clinic for patients coming from Miami and Fort Lauderdale. If you searched <strong>ketamine Miami</strong>, this is the North Miami metro office —{" "}
-          <Link href="/services" className="text-[#C9A66B] font-semibold hover:underline">
-            ketamine infusion in Miami
-          </Link>{" "}
-          is done here.{" "}
-          <Link href="/location" className="text-[#C9A66B] font-semibold hover:underline">
-            Here’s how to get here
-          </Link>
-          .
-        </p>
+      <section className="py-16 px-6 bg-[#F8F5F0]" aria-labelledby="miami-heading">
+        <div className="max-w-3xl mx-auto">
+          <h2 id="miami-heading" className="font-serif text-3xl md:text-4xl font-bold text-[#0B1D36] mb-6 text-center">
+            A ketamine clinic in Aventura, serving Miami and Miami-Dade
+          </h2>
+          <div className="text-[#444] text-lg leading-relaxed space-y-5">
+            <p>
+              Rewired Ketamine is in Aventura, at the northern end of Miami-Dade County, just south of the Broward County line. People come to us from Miami, North Miami, Miami Beach, and the rest of Miami-Dade, as well as from Fort Lauderdale and other parts of Broward.
+            </p>
+            <p>
+              If you were searching for a{" "}
+              <Link href="/location" className="text-[#C9A66B] font-semibold hover:underline">
+                ketamine clinic in Miami
+              </Link>
+              , this is our office — in Aventura, with in-person, fully guided sessions. You will need someone to drive you home after each visit. Parking, arrival instructions, and a map are on our{" "}
+              <Link href="/location" className="text-[#C9A66B] font-semibold hover:underline">
+                location page
+              </Link>
+              .
+            </p>
+          </div>
+        </div>
       </section>
       
 {/* ===== TRUST BAR ===== */}
@@ -490,9 +500,10 @@ const pathname = usePathname();
     <p className="text-lg text-[#555] leading-relaxed">
       Comfortable recliners, private rooms, and a caring team focused entirely on you. We offer fully guided sessions and stay by your side through integration — so the benefits continue long after you leave.
     </p>
-    <p>
-  Rewired Ketamine is a <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine miami</Link> clinic located in Aventura, serving patients throughout the greater Miami area.
-</p>
+    <p className="text-lg text-[#555] leading-relaxed mt-6">
+      Our clinic is in Aventura and serves patients throughout Miami-Dade and South Florida. See{" "}
+      <Link href="/location" className="text-[#C9A66B] font-semibold hover:underline">how to get here</Link>.
+    </p>
   </div>
 </section>
       {/* ===== FINAL CTA + CONTACT FORM ===== */}

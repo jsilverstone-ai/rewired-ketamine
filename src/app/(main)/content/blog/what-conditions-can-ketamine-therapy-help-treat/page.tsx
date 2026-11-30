@@ -20,7 +20,11 @@ export default function WhatConditionsCanKetamineHelpTreatPage() {
 <section className="py-20 px-6">
   <div className="max-w-3xl mx-auto">
     <div className="text-[#444] space-y-6 text-lg leading-relaxed">
-      <p>People come to ketamine South Florida clinics for different reasons. A careful evaluation is always first. Fully guided sessions are available.</p>
+      <p>People come to our{" "}
+      <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic serving Miami</Link>
+      {" "}from Aventura for different reasons. A careful evaluation is always first. Fully guided sessions are available. See our{" "}
+      <Link href="/location" className="text-[#C9A66B] font-semibold hover:underline">Aventura location page</Link>
+      {" "}for parking, a map, and how to get here.</p>
     </div>
     <h2 className="text-2xl md:text-3xl font-bold text-[#0B1D36] mt-14 mb-5">Conditions people often ask about</h2>
     <div className="text-[#444] space-y-5 text-lg leading-relaxed">
@@ -34,7 +38,7 @@ export default function WhatConditionsCanKetamineHelpTreatPage() {
     <div className="space-y-6">
       <div className="bg-white rounded-xl p-6 border border-[#eee]"><h3 className="font-semibold text-[#0B1D36] text-lg mb-2">Is ketamine only for depression?</h3><p className="text-[#555] leading-relaxed">No. People also explore it for anxiety, PTSD, OCD, chronic pain, and other concerns after evaluation.</p></div>
       <div className="bg-white rounded-xl p-6 border border-[#eee]"><h3 className="font-semibold text-[#0B1D36] text-lg mb-2">Are fully guided sessions available?</h3><p className="text-[#555] leading-relaxed">Yes.</p></div>
-      <div className="bg-white rounded-xl p-6 border border-[#eee]"><h3 className="font-semibold text-[#0B1D36] text-lg mb-2">Do you serve Miami?</h3><p className="text-[#555] leading-relaxed">Yes. Locally owned in Aventura. ¡Hablamos Español!</p></div>
+      <div className="bg-white rounded-xl p-6 border border-[#eee]"><h3 className="font-semibold text-[#0B1D36] text-lg mb-2">Do you serve Miami?</h3><p className="text-[#555] leading-relaxed">Yes. We are a locally owned clinic in Aventura and see people from Miami and the rest of Miami-Dade. Details are on our <Link href="/location" className="text-[#C9A66B] font-semibold hover:underline">location page</Link>. ¡Hablamos Español!</p></div>
     </div>
   </div>
 </section>

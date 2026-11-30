@@ -7,6 +7,24 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  title: "TMS vs Spravato vs IV Ketamine: An Honest Comparison",
+  slug: "tms-vs-spravato-vs-iv-ketamine",
+  excerpt: "How the three treatments differ in visits, side effects, FDA status, and insurance. We do not offer TMS, and we say so.",
+  date: "November 2026"
+},
+{
+  title: "Holiday Travel and Depression: Protecting Sleep and Routine in December",
+  slug: "holiday-travel-and-depression",
+  excerpt: "Airports, time zones, family stress, and lost routines. Practical ways to protect your mood while traveling this December.",
+  date: "November 2026"
+},
+{
+  title: "Starting Ketamine or Spravato Without Leaving Your Psychiatrist or Therapist",
+  slug: "ketamine-spravato-with-your-current-psychiatrist",
+  excerpt: "How ketamine or Spravato care can sit alongside the clinicians you already see, and what to ask before you start.",
+  date: "November 2026"
+},
+{
   title: "Repressed Memories and Ketamine: What to Know",
   slug: "repressed-memories-and-ketamine",
   excerpt: "What people sometimes notice during ketamine sessions, and how we help you make sense of it.",
@@ -90,7 +108,7 @@ export const blogPosts: BlogPost[] = [
   date: "October 2026"
 },
 {
-  title: "Ketamine for Anxiety in Miami and Aventura: What a 2026 Review Found",
+  title: "Ketamine for Anxiety: What a 2026 Review Found",
   slug: "ketamine-for-anxiety-miami-aventura",
   excerpt: "A 2026 review linked ketamine with reduced anxiety in anxiety disorders and treatment-resistant depression. How guided care works at our Aventura clinic.",
   date: "October 2026"

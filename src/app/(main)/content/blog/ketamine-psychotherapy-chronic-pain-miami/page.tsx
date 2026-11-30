@@ -47,14 +47,20 @@ export default function KetaminePsychotherapyChronicPainPage() {
           </div>
 
           <h2 className="text-2xl md:text-3xl font-bold text-[#0B1D36] mt-14 mb-5">
-            What This Means for Patients Seeking Ketamine in Miami
+            What this means if you live in Miami or nearby
           </h2>
           <div className="text-[#444] space-y-5 text-lg leading-relaxed">
             <p>
-              At our locally owned clinic in Aventura, we regularly support patients from Miami, Fort Lauderdale, and across South Florida who are exploring <Link href="/treatments/chronic-pain" className="text-[#C9A66B] hover:underline">ketamine for chronic pain</Link>. Fully guided sessions are available, and many patients also benefit from integration support or talk therapy.
+              At our locally owned{" "}
+              <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic serving Miami</Link>
+              {" "}from Aventura, we regularly support patients from Miami, Fort Lauderdale, and across South Florida who are exploring{" "}
+              <Link href="/treatments/chronic-pain" className="text-[#C9A66B] font-semibold hover:underline">ketamine for chronic pain</Link>
+              . Fully guided sessions are available, and many patients also benefit from integration support or talk therapy.
             </p>
             <p>
-              If you have been searching for “ketamine miami,” “ketamine near me,” or “ketamine clinic florida,” it is worth knowing that care focused on both the biological and emotional aspects of pain is available locally.
+              If you are coming from Miami or elsewhere in Miami-Dade, our{" "}
+              <Link href="/location" className="text-[#C9A66B] font-semibold hover:underline">Aventura location page</Link>
+              {" "}has parking, a map, and arrival instructions. Care here is in person and focused on both the biological and emotional aspects of pain.
             </p>
           </div>
 

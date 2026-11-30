@@ -63,7 +63,10 @@ export default function WhatIsKetamineAssistedTherapyPage() {
               As a locally owned practice, we focus on thoughtful, clinically supervised care. Every session is monitored, and plans are individualized based on each person’s needs and response.
             </p>
             <p>
-              Rewired Ketamine is based in Aventura and serves Miami, Fort Lauderdale, and the greater South Florida community.
+              Rewired Ketamine is a locally owned{" "}
+              <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic serving Miami</Link>
+              {" "}from our office in Aventura. We also see people from Fort Lauderdale and the rest of South Florida. Parking, a map, and arrival instructions are on our{" "}
+              <Link href="/location" className="text-[#C9A66B] font-semibold hover:underline">location page</Link>.
             </p>
           </div>
 
