@@ -16,6 +16,25 @@ function Confirm({ children }: { children: ReactNode }) {
   return <span className="font-semibold">[CONFIRM: {children}]</span>;
 }
 
+const LINK = "text-[#0B1D36] font-semibold underline";
+
+function PolicyLink({ href, children }: { href: string; children: ReactNode }) {
+  return (
+    <a href={href} target="_blank" rel="noopener noreferrer" className={LINK}>
+      {children}
+    </a>
+  );
+}
+
+const FORMSPREE_PRIVACY = "https://formspree.io/legal/privacy-policy/";
+const WEAVE_PRIVACY = "https://www.getweave.com/legal/privacy/";
+const CLICKGUARD_PRIVACY = "https://www.clickguard.com/privacy-policy";
+const ELFSIGHT_PRIVACY = "https://elfsight.com/privacy-policy/";
+const GOOGLE_PRIVACY = "https://policies.google.com/privacy";
+const GOOGLE_ADS_POLICY = "https://policies.google.com/technologies/ads";
+const GOOGLE_AD_SETTINGS = "https://adssettings.google.com/";
+const GOOGLE_ANALYTICS_OPTOUT = "https://tools.google.com/dlpage/gaoptout";
+
 export default function PrivacyPolicy({ lang }: { lang: Lang }) {
   const es = lang === "es";
   return (
@@ -78,11 +97,13 @@ function EnglishBody() {
         This website is a public information and inquiry site. It is not a patient portal,
         and it is not used to access, store, or manage clinical medical records. Protected
         health information in a patient’s clinical record is governed by the clinic’s
-        Notice of Privacy Practices, which is separate from this website policy.{" "}
-        <Confirm>
-          how patients can obtain the clinic’s Notice of Privacy Practices; no URL is
-          listed in the website code
-        </Confirm>
+        Notice of Privacy Practices, which is separate from this website policy. Patients
+        can view the Notice of Privacy Practices in the clinic’s patient portal. They can
+        also request a copy by calling or texting {CLINIC_PHONE_DISPLAY} or emailing{" "}
+        <a href="mailto:info@rewiredketamine.com" className={LINK}>
+          info@rewiredketamine.com
+        </a>
+        .
       </p>
 
       <h2 className={H2}>Information you submit through the contact form</h2>
@@ -100,33 +121,43 @@ function EnglishBody() {
         </li>
       </ul>
       <p className={P}>
-        After a successful submission, Formspree is configured to send the browser to
-        https://rewiredketamine.com/thank-you.{" "}
-        <Confirm>
-          how long Formspree and the clinic keep form submissions, who on the clinic team
-          can access them, whether Formspree uses the data for any purpose other than
-          delivering the message, and what the thank-you page displays (a thank-you route
-          is referenced in the form and disallowed in robots.txt, but no thank-you page
-          was found in the website code)
-        </Confirm>
+        Please do not include medical details or other protected health information in
+        this form. The form is meant only for contact and scheduling inquiries, not for
+        clinical records.
       </p>
       <p className={P}>
-        We may use the name, phone number, and email you provide to respond to your inquiry
-        and, if you consented, to send text messages about your inquiry or appointment.{" "}
+        Submissions are processed and stored by Formspree under{" "}
+        <PolicyLink href={FORMSPREE_PRIVACY}>Formspree’s privacy policy</PolicyLink>. The
+        clinic does not keep copies of these submissions in-house or on a separate clinic
+        server. Clinic staff who respond to inquiries{" "}
         <Confirm>
-          exact uses of form data and whether it is also stored in any other clinic system
-        </Confirm>
+          which clinic staff can access Formspree submissions, beyond those who respond to
+          inquiries
+        </Confirm>{" "}
+        may use the name, phone number, and email you provide to respond to your inquiry
+        and, if you consented, to send text messages about your inquiry or appointment.
+      </p>
+      <p className={P}>
+        After a successful submission, Formspree is configured to send the browser to a
+        thank-you page (<Link href="/thank-you" className={LINK}>/thank-you</Link> in
+        English, or <Link href="/es/thank-you" className={LINK}>/es/thank-you</Link> from
+        the Spanish form). That page confirms we received your message and states that we
+        will get back to you within one business day.
+      </p>
+      <p className={P}>
+        How long Formspree keeps these submissions is governed by{" "}
+        <PolicyLink href={FORMSPREE_PRIVACY}>Formspree’s privacy policy</PolicyLink>.
       </p>
 
       <h2 className={H2}>Text messages (SMS)</h2>
       <p className={P}>
         The clinic texts patients at {CLINIC_PHONE_DISPLAY}. Submitting the website form
         requires the SMS consent described above. The website also includes SMS links to
-        that number. The website code does not name a specific SMS delivery vendor.{" "}
-        <Confirm>
-          SMS vendor, typical message frequency, whether message and data rates may apply,
-          how to opt out (for example by texting STOP), and how consent records are stored
-        </Confirm>
+        that number. Text messages are sent through Weave. Messages are very infrequent.
+        Message and data rates may apply. Reply STOP to opt out, or HELP for help. Consent
+        records are kept in the clinic’s HIPAA-compliant electronic health record. Weave’s
+        handling of information is described in{" "}
+        <PolicyLink href={WEAVE_PRIVACY}>Weave’s privacy policy</PolicyLink>.
       </p>
 
       <h2 className={H2}>Screening tools and cost calculator</h2>
@@ -141,28 +172,30 @@ function EnglishBody() {
       <h2 className={H2}>Analytics, advertising, and traffic-quality tools</h2>
       <p className={P}>
         The site loads Google Tag Manager (container ID GTM-NLD85SC9) on every page. Google
-        Tag Manager can load other tags, which may include measurement or advertising
-        tools. The website code does not list which tags are configured inside that
-        container.{" "}
-        <Confirm>
-          which tags and cookies are fired by Google Tag Manager, including Google
-          Analytics or advertising products if used, and their retention settings
-        </Confirm>
+        Tag Manager can load other Google tools, such as measurement or advertising tags.
+        The website code does not list which tags are configured inside that container, so
+        we cannot confirm from the code exactly which Google products run or how long they
+        keep data. In general, Google may use cookies and similar technologies to
+        understand how the site is used and, if advertising features are enabled, to help
+        measure or deliver ads. See{" "}
+        <PolicyLink href={GOOGLE_PRIVACY}>Google’s privacy policy</PolicyLink> and{" "}
+        <PolicyLink href={GOOGLE_ADS_POLICY}>Google’s advertising policy</PolicyLink>.
       </p>
       <p className={P}>
-        The site also loads a ClickGuard script (pulse.clickguard.com). ClickGuard is
-        typically used for click-fraud or traffic-quality protection.{" "}
-        <Confirm>
-          what data ClickGuard collects, whether it sets cookies, and how long that data is
-          kept
-        </Confirm>
+        The site also loads a ClickGuard script (pulse.clickguard.com). ClickGuard is used
+        to help protect against invalid or fraudulent ad clicks. According to ClickGuard’s
+        public privacy materials, this kind of tool typically collects technical
+        information such as IP address, device and browser data, and information about ad
+        clicks. See{" "}
+        <PolicyLink href={CLICKGUARD_PRIVACY}>ClickGuard’s privacy policy</PolicyLink>.
       </p>
 
       <h2 className={H2}>Reviews widget</h2>
       <p className={P}>
-        The English and Spanish homepages load an Elfsight reviews widget. Elfsight may set
-        cookies or collect usage data in order to display reviews.{" "}
-        <Confirm>Elfsight data practices, cookies, and retention</Confirm>
+        The English and Spanish homepages load an Elfsight reviews widget. Widget providers
+        like Elfsight generally collect technical or usage data, and may set cookies, so
+        the widget can load and display reviews. See{" "}
+        <PolicyLink href={ELFSIGHT_PRIVACY}>Elfsight’s privacy policy</PolicyLink>.
       </p>
 
       <h2 className={H2}>Maps, video, and other third-party content</h2>
@@ -195,23 +228,32 @@ function EnglishBody() {
           current list of cookies
         </Confirm>
       </p>
+      <p className={P}>
+        You can limit or delete cookies through your browser settings. For Google
+        advertising, you can also use{" "}
+        <PolicyLink href={GOOGLE_AD_SETTINGS}>Google’s ad settings</PolicyLink>. If Google
+        Analytics is loaded by Tag Manager, Google also offers an{" "}
+        <PolicyLink href={GOOGLE_ANALYTICS_OPTOUT}>Analytics opt-out browser add-on</PolicyLink>.
+      </p>
 
       <h2 className={H2}>How long we keep information</h2>
       <p className={P}>
+        Contact-form submissions are stored by Formspree, and how long they are kept is
+        governed by{" "}
+        <PolicyLink href={FORMSPREE_PRIVACY}>Formspree’s privacy policy</PolicyLink>.{" "}
         <Confirm>
-          retention period for contact-form submissions, emails, call and text logs, and
-          analytics data
+          retention period for emails, call and text logs, and analytics data
         </Confirm>
       </p>
 
       <h2 className={H2}>Sharing</h2>
       <p className={P}>
         The website code does not describe a program for selling personal information.
-        Form submissions are sent to Formspree so we can receive them. Other third parties
-        listed above may receive technical or usage data when their scripts or embeds load.{" "}
+        Form submissions are sent to Formspree so we can receive them. Text messages are
+        sent through Weave. Other third parties listed above may receive technical or
+        usage data when their scripts or embeds load.{" "}
         <Confirm>
-          any other sharing, including with email or SMS vendors, insurance companies, or
-          advertising partners
+          any other sharing, including with insurance companies or advertising partners
         </Confirm>
       </p>
 
@@ -306,11 +348,14 @@ function SpanishBody() {
         un portal de pacientes y no se usa para consultar, guardar ni administrar
         expedientes clínicos. La información de salud protegida que forma parte de un
         expediente clínico se rige por el Aviso de prácticas de privacidad de la clínica,
-        que es independiente de esta política del sitio web.{" "}
-        <Confirm>
-          cómo pueden obtener las y los pacientes el Aviso de prácticas de privacidad de la
-          clínica; el código del sitio no incluye una dirección URL
-        </Confirm>
+        que es independiente de esta política del sitio web. Los pacientes pueden consultar
+        el Aviso de prácticas de privacidad en el portal de pacientes de la clínica. También
+        pueden solicitar una copia llamando o enviando un mensaje de texto al{" "}
+        {CLINIC_PHONE_DISPLAY}, o escribiendo a{" "}
+        <a href="mailto:info@rewiredketamine.com" className={LINK}>
+          info@rewiredketamine.com
+        </a>
+        .
       </p>
 
       <h2 className={H2}>Información que usted envía en el formulario de contacto</h2>
@@ -329,37 +374,47 @@ function SpanishBody() {
         </li>
       </ul>
       <p className={P}>
-        Después de un envío correcto, Formspree está configurado para llevar el navegador a
-        https://rewiredketamine.com/thank-you.{" "}
-        <Confirm>
-          durante cuánto tiempo Formspree y la clínica conservan los envíos del
-          formulario, quién del equipo puede verlos, si Formspree usa esos datos para
-          algún fin distinto de entregar el mensaje, y qué muestra la página de agradecimiento
-          (el formulario apunta a esa ruta y robots.txt la excluye, pero no se encontró una
-          página de agradecimiento en el código del sitio)
-        </Confirm>
+        Le pedimos que no incluya detalles médicos ni otra información de salud protegida
+        en este formulario. El formulario es solo para solicitudes de contacto y de
+        programación, no para expedientes clínicos.
       </p>
       <p className={P}>
-        Podemos usar el nombre, el teléfono y el correo que usted proporcione para
-        responder a su solicitud y, si dio su consentimiento, para enviarle mensajes de
-        texto sobre su consulta o su cita.{" "}
+        Los envíos los procesa y almacena Formspree, conforme a la{" "}
+        <PolicyLink href={FORMSPREE_PRIVACY}>política de privacidad de Formspree</PolicyLink>.
+        La clínica no guarda copias de estos envíos internamente ni en un servidor aparte
+        de la clínica. El personal de la clínica que responde a las solicitudes{" "}
         <Confirm>
-          usos exactos de los datos del formulario y si también se guardan en algún otro
-          sistema de la clínica
-        </Confirm>
+          qué personas del personal pueden acceder a los envíos de Formspree, además de
+          quienes responden a las solicitudes
+        </Confirm>{" "}
+        puede usar el nombre, el teléfono y el correo que usted proporcione para responder
+        a su solicitud y, si dio su consentimiento, para enviarle mensajes de texto sobre
+        su consulta o su cita.
+      </p>
+      <p className={P}>
+        Después de un envío correcto, Formspree está configurado para llevar el navegador a
+        una página de agradecimiento (
+        <Link href="/thank-you" className={LINK}>/thank-you</Link> en inglés, o{" "}
+        <Link href="/es/thank-you" className={LINK}>/es/thank-you</Link> desde el formulario
+        en español). Esa página confirma que recibimos su mensaje y indica que le
+        responderemos en un plazo de un día hábil.
+      </p>
+      <p className={P}>
+        El plazo durante el cual Formspree conserva estos envíos se rige por la{" "}
+        <PolicyLink href={FORMSPREE_PRIVACY}>política de privacidad de Formspree</PolicyLink>.
       </p>
 
       <h2 className={H2}>Mensajes de texto (SMS)</h2>
       <p className={P}>
         La clínica envía mensajes de texto a pacientes al {CLINIC_PHONE_DISPLAY}. Enviar
         el formulario del sitio exige el consentimiento de SMS descrito arriba. El sitio
-        también incluye enlaces SMS a ese número. El código del sitio no nombra un
-        proveedor específico de mensajería.{" "}
-        <Confirm>
-          proveedor de SMS, frecuencia habitual de los mensajes, si pueden aplicarse
-          tarifas de mensajes y datos, cómo cancelar el servicio (por ejemplo, enviando
-          la palabra STOP) y cómo se guardan los registros de consentimiento
-        </Confirm>
+        también incluye enlaces SMS a ese número. Los mensajes de texto se envían a través
+        de Weave. Los mensajes son muy poco frecuentes. Pueden aplicarse tarifas de
+        mensajes y datos. Para cancelar el servicio, responda STOP; para obtener ayuda,
+        responda HELP. Los registros de consentimiento se guardan en el expediente
+        electrónico de salud de la clínica, que cumple con HIPAA. El manejo de la
+        información por parte de Weave se describe en la{" "}
+        <PolicyLink href={WEAVE_PRIVACY}>política de privacidad de Weave</PolicyLink>.
       </p>
 
       <h2 className={H2}>Herramientas de detección y calculadora de costos</h2>
@@ -375,30 +430,33 @@ function SpanishBody() {
       <h2 className={H2}>Analítica, publicidad y calidad del tráfico</h2>
       <p className={P}>
         El sitio carga Google Tag Manager (identificador del contenedor GTM-NLD85SC9) en
-        todas las páginas. Google Tag Manager puede cargar otras etiquetas, que podrían
-        incluir herramientas de medición o de publicidad. El código del sitio no indica
-        qué etiquetas están configuradas dentro de ese contenedor.{" "}
-        <Confirm>
-          qué etiquetas y cookies activa Google Tag Manager, incluidas Analytics o
-          productos de publicidad si se usan, y sus plazos de conservación
-        </Confirm>
+        todas las páginas. Google Tag Manager puede cargar otras herramientas de Google,
+        como etiquetas de medición o de publicidad. El código del sitio no indica qué
+        etiquetas están configuradas dentro de ese contenedor, por lo que no podemos
+        confirmar desde el código qué productos de Google se ejecutan ni durante cuánto
+        tiempo conservan los datos. En general, Google puede usar cookies y tecnologías
+        similares para entender cómo se usa el sitio y, si las funciones de publicidad
+        están activadas, para ayudar a medir o mostrar anuncios. Consulte la{" "}
+        <PolicyLink href={GOOGLE_PRIVACY}>política de privacidad de Google</PolicyLink> y
+        la{" "}
+        <PolicyLink href={GOOGLE_ADS_POLICY}>política de publicidad de Google</PolicyLink>.
       </p>
       <p className={P}>
         El sitio también carga un script de ClickGuard (pulse.clickguard.com). ClickGuard
-        suele usarse para protegerse del fraude en clics o para evaluar la calidad del
-        tráfico.{" "}
-        <Confirm>
-          qué datos recopila ClickGuard, si establece cookies y durante cuánto tiempo
-          conserva esa información
-        </Confirm>
+        se usa para ayudar a proteger contra clics de anuncios inválidos o fraudulentos.
+        Según los materiales públicos de privacidad de ClickGuard, este tipo de herramienta
+        suele recopilar información técnica, como la dirección IP, datos del dispositivo y
+        del navegador, e información sobre los clics en anuncios. Consulte la{" "}
+        <PolicyLink href={CLICKGUARD_PRIVACY}>política de privacidad de ClickGuard</PolicyLink>.
       </p>
 
       <h2 className={H2}>Widget de reseñas</h2>
       <p className={P}>
         Las páginas de inicio en inglés y en español cargan un widget de reseñas de
-        Elfsight. Elfsight puede establecer cookies o recopilar datos de uso para mostrar
-        las reseñas.{" "}
-        <Confirm>prácticas de datos, cookies y conservación de Elfsight</Confirm>
+        Elfsight. Los proveedores de widgets como Elfsight suelen recopilar datos técnicos
+        o de uso, y pueden establecer cookies, para que el widget pueda cargarse y mostrar
+        las reseñas. Consulte la{" "}
+        <PolicyLink href={ELFSIGHT_PRIVACY}>política de privacidad de Elfsight</PolicyLink>.
       </p>
 
       <h2 className={H2}>Mapas, video y otro contenido de terceros</h2>
@@ -435,24 +493,35 @@ function SpanishBody() {
           Tag Manager) y la lista actual de cookies
         </Confirm>
       </p>
+      <p className={P}>
+        Usted puede limitar o eliminar cookies desde la configuración de su navegador. En
+        el caso de la publicidad de Google, también puede usar la{" "}
+        <PolicyLink href={GOOGLE_AD_SETTINGS}>configuración de anuncios de Google</PolicyLink>.
+        Si Google Tag Manager carga Google Analytics, Google también ofrece un{" "}
+        <PolicyLink href={GOOGLE_ANALYTICS_OPTOUT}>complemento del navegador para inhabilitar Analytics</PolicyLink>.
+      </p>
 
       <h2 className={H2}>Durante cuánto tiempo conservamos la información</h2>
       <p className={P}>
+        Los envíos del formulario de contacto los almacena Formspree, y el plazo durante
+        el cual se conservan se rige por la{" "}
+        <PolicyLink href={FORMSPREE_PRIVACY}>política de privacidad de Formspree</PolicyLink>.{" "}
         <Confirm>
-          plazo de conservación de los envíos del formulario de contacto, correos
-          electrónicos, registros de llamadas y mensajes de texto, y datos de analítica
+          plazo de conservación de los correos electrónicos, de los registros de llamadas
+          y mensajes de texto, y de los datos de analítica
         </Confirm>
       </p>
 
       <h2 className={H2}>Compartir información</h2>
       <p className={P}>
         El código del sitio no describe un programa para vender información personal. Los
-        envíos del formulario se mandan a Formspree para que podamos recibirlos. Otros
-        terceros mencionados arriba pueden recibir datos técnicos o de uso cuando se
-        cargan sus scripts o contenidos incrustados.{" "}
+        envíos del formulario se mandan a Formspree para que podamos recibirlos. Los
+        mensajes de texto se envían a través de Weave. Otros terceros mencionados arriba
+        pueden recibir datos técnicos o de uso cuando se cargan sus scripts o contenidos
+        incrustados.{" "}
         <Confirm>
-          cualquier otra forma de compartir datos, incluso con proveedores de correo o
-          SMS, aseguradoras o socios de publicidad
+          cualquier otra forma de compartir datos, incluso con aseguradoras o socios de
+          publicidad
         </Confirm>
       </p>
 

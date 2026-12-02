@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/api/", "/thank-you"],
+      disallow: ["/api/", "/thank-you", "/es/thank-you"],
     },
     sitemap: "https://www.rewiredketamine.com/sitemap.xml",
   };
