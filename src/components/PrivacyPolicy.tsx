@@ -138,11 +138,10 @@ function EnglishBody() {
         and, if you consented, to send text messages about your inquiry or appointment.
       </p>
       <p className={P}>
-        After a successful submission, Formspree is configured to send the browser to a
-        thank-you page (<Link href="/thank-you" className={LINK}>/thank-you</Link> in
-        English, or <Link href="/es/thank-you" className={LINK}>/es/thank-you</Link> from
-        the Spanish form). That page confirms we received your message and states that we
-        will get back to you within one business day.
+        After a successful submission, Formspree is configured to send the browser to the
+        thank-you page (<Link href="/thank-you" className={LINK}>/thank-you</Link>). That
+        page confirms we received your message and states that we will get back to you
+        within one business day.
       </p>
       <p className={P}>
         How long Formspree keeps these submissions is governed by{" "}
@@ -393,11 +392,9 @@ function SpanishBody() {
       </p>
       <p className={P}>
         Después de un envío correcto, Formspree está configurado para llevar el navegador a
-        una página de agradecimiento (
-        <Link href="/thank-you" className={LINK}>/thank-you</Link> en inglés, o{" "}
-        <Link href="/es/thank-you" className={LINK}>/es/thank-you</Link> desde el formulario
-        en español). Esa página confirma que recibimos su mensaje y indica que le
-        responderemos en un plazo de un día hábil.
+        la página de agradecimiento (<Link href="/thank-you" className={LINK}>/thank-you</Link>).
+        Esa página confirma que recibimos su mensaje y indica que le responderemos en un
+        plazo de un día hábil.
       </p>
       <p className={P}>
         El plazo durante el cual Formspree conserva estos envíos se rige por la{" "}
