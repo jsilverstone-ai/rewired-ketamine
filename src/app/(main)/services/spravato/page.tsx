@@ -323,8 +323,7 @@ export default function SpravatoPage() {
             Book Free Consultation
           </Link>
           <p className="mt-4 text-sm text-[#555]">
-            Or call/text{" "}
-            <a href="tel:+13056766070" className="font-semibold hover:text-[#C9A66B] transition">(305) 676-6070</a>
+            Or <a href="tel:+13056766070" data-contact="phone" className="font-semibold hover:text-[#C9A66B] transition">call</a> or <a href="sms:+13056766070" data-contact="sms" className="font-semibold hover:text-[#C9A66B] transition">text</a> (305) 676-6070
           </p>
         </section>
 

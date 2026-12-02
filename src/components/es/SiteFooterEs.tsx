@@ -23,6 +23,7 @@ const QUICK_LINKS = [
   { href: "/es/tools/ketamine-cost-calculator", label: "Calculadora de Costos" },
   { href: "/es#contact", label: "Contacto" },
   { href: "/es#contact", label: "Consulta Gratuita" },
+  { href: "/es/privacy", label: "Aviso de privacidad" },
 ];
 
 export default function SiteFooterEs() {
@@ -37,7 +38,10 @@ export default function SiteFooterEs() {
               <li>Abierto: Lunes - Viernes</li>
               <li>9:00AM - 5:00PM</li>
               <li>
-                <a href="tel:+13056766070" className="hover:text-[#C9A66B] transition">Teléfono: (305) 676-6070</a>
+                <a href="tel:+13056766070" data-contact="phone" className="hover:text-[#C9A66B] transition">Teléfono: (305) 676-6070</a>
+              </li>
+              <li>
+                <a href="sms:+13056766070" data-contact="sms" className="hover:text-[#C9A66B] transition">Mensaje de texto: (305) 676-6070</a>
               </li>
               <li>
                 <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="hover:text-[#C9A66B] transition">
@@ -97,7 +101,9 @@ export default function SiteFooterEs() {
           <p className="mb-4 max-w-4xl mx-auto">
             La información en este sitio no está destinada ni implica ser un sustituto del consejo, diagnóstico o tratamiento médico profesional. Todo el contenido es solo para fines de información general.
           </p>
-          © {new Date().getFullYear()} Rewired Ketamine · Aventura, Florida · Todos los Derechos Reservados
+          © {new Date().getFullYear()} Rewired Ketamine · Aventura, Florida ·{" "}
+          <Link href="/es/privacy" className="hover:text-[#C9A66B] transition">Aviso de privacidad</Link>
+          {" · "}Todos los Derechos Reservados
         </div>
       </div>
     </footer>

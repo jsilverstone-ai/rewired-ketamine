@@ -36,7 +36,7 @@ export default function EatingDisorderPage() {
 
       <h2 className="text-2xl font-bold text-[#0B1D36] mt-12 mb-4">When Traditional Approaches Have Not Been Enough</h2>
       <p className="mb-6">
-        For some people, standard treatments provide limited relief. Ketamine therapy may be considered as part of a broader supportive plan when other approaches have not been sufficient. Changes are often noticed more quickly.
+        For some people, standard treatments provide limited relief. Ketamine therapy may be considered as part of a broader supportive plan when other approaches have not been sufficient. Individual responses vary.
       </p>
 
       <h2 className="text-2xl font-bold text-[#0B1D36] mt-12 mb-4">Care at Our Aventura Clinic</h2>
@@ -62,10 +62,10 @@ export default function EatingDisorderPage() {
 
       <div className="bg-white rounded-xl p-6 border border-[#eee]">
         <h3 className="font-semibold text-[#0B1D36] text-lg mb-2">
-          How quickly can ketamine therapy help with symptoms related to eating disorders?
+          What should I expect from ketamine therapy for symptoms related to eating disorders?
         </h3>
         <p className="text-[#555] leading-relaxed">
-          Many people notice supportive changes within hours to a few days after a session. This is often faster than the several weeks typically required for traditional approaches to reach full effect.
+          Responses vary from person to person. Ketamine therapy may help some people as part of a broader supportive plan. A clinician can talk with you about what to expect in your situation. We do not promise a particular timeline or result.
         </p>
       </div>
 
@@ -101,7 +101,7 @@ export default function EatingDisorderPage() {
           How is ketamine therapy for eating disorders different from traditional approaches?
         </h3>
         <p className="text-[#555] leading-relaxed">
-          Most traditional approaches gradually influence specific systems over time. Ketamine interacts with the glutamate system and is associated with more rapid changes in neuroplasticity. Sessions are intermittent and always medically supervised.
+          Most traditional approaches gradually influence specific systems over time. Ketamine interacts with the glutamate system and may support changes in neuroplasticity for some people. Sessions are intermittent and always medically supervised. Individual responses vary.
         </p>
       </div>
 

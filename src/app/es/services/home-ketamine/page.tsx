@@ -312,7 +312,7 @@ export default function HomeKetamineEsPage() {
           >
             Reserve su consulta gratuita
           </Link>
-          <p className="text-white/70 mt-6">Llame o envíe un mensaje al <a href="tel:+13056766070" className="underline hover:text-[#C9A66B]">(305) 676-6070</a> · Aventura, FL</p>
+          <p className="text-white/70 mt-6">Llame al <a href="tel:+13056766070" data-contact="phone" className="underline hover:text-[#C9A66B]">(305) 676-6070</a> o envíe un mensaje al <a href="sms:+13056766070" data-contact="sms" className="underline hover:text-[#C9A66B]">(305) 676-6070</a> · Aventura, FL</p>
         </div>
       </section>
 

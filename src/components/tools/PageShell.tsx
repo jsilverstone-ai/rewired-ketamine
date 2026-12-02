@@ -3,6 +3,7 @@ import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeaderEs from "@/components/es/SiteHeaderEs";
 import SiteFooterEs from "@/components/es/SiteFooterEs";
+import { CallOrTextLine } from "@/components/ClinicContact";
 import { JsonLd } from "@/components/JsonLd";
 import { ReviewedBy } from "./ReviewAndSources";
 
@@ -58,10 +59,11 @@ export default function PageShell({
           >
             {es ? "Consulta Gratuita" : "Book Free Consultation"}
           </Link>
-          <p className="mt-4 text-sm text-[#555]">
-            {es ? "O llame o envíe un mensaje de texto al " : "Or call/text "}
-            <a href="tel:+13056766070" className="font-semibold hover:text-[#C9A66B] transition">(305) 676-6070</a>
-          </p>
+          <CallOrTextLine
+            lang={es ? "es" : "en"}
+            className="mt-4 text-sm text-[#555]"
+            linkClassName="font-semibold hover:text-[#C9A66B] transition"
+          />
         </section>
         {es ? <SiteFooterEs /> : <SiteFooter />}
       </main>

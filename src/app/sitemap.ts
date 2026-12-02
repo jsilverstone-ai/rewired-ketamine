@@ -111,6 +111,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/services/ketamine-insurance/spravato-florida-medicaid`, lastModified: toolsModified, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/es/services/ketamine-insurance/spravato-florida-medicaid`, lastModified: toolsModified, changeFrequency: "monthly", priority: 0.7 },
     // Other pages
+    { url: `${baseUrl}/privacy`, lastModified: new Date("2026-12-02"), changeFrequency: "yearly", priority: 0.3 },
+    { url: `${baseUrl}/es/privacy`, lastModified: new Date("2026-12-02"), changeFrequency: "yearly", priority: 0.3 },
     { url: `${baseUrl}/providers`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${baseUrl}/es/providers`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${baseUrl}/location`, lastModified, changeFrequency: "monthly", priority: 0.9 },

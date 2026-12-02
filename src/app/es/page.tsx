@@ -91,7 +91,8 @@ export default function SpanishHome() {
           <p className="text-[#C9A66B] font-semibold text-lg mb-8"><Link href="/es#bienvenida" className="hover:underline">¡Hablamos Español!</Link></p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/es/#contact" className="bg-[#C9A66B] text-[#0B1D36] font-semibold px-8 py-4 rounded-lg hover:bg-[#b8955e] transition text-lg">Consulta Gratuita</Link>
-            <a href="tel:+13056766070" className="border border-white text-white font-semibold px-8 py-4 rounded-lg hover:bg-white/10 transition text-lg">Llamar o Mensaje</a>
+            <a href="tel:+13056766070" data-contact="phone" className="border border-white text-white font-semibold px-8 py-4 rounded-lg hover:bg-white/10 transition text-lg">Llamar</a>
+            <a href="sms:+13056766070" data-contact="sms" className="border border-white text-white font-semibold px-8 py-4 rounded-lg hover:bg-white/10 transition text-lg">Enviar mensaje</a>
           </div>
         </div>
       </section>
@@ -363,9 +364,12 @@ export default function SpanishHome() {
               <svg aria-hidden="true" className="h-5 w-5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
               <span>info@rewiredketamine.com</span>
             </a>
-            <a href="tel:+13056766070" className="flex items-center gap-3 font-semibold hover:text-[#C9A66B] transition">
+            <a href="tel:+13056766070" data-contact="phone" className="flex items-center gap-3 font-semibold hover:text-[#C9A66B] transition">
               <svg aria-hidden="true" className="h-5 w-5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>
-              <span>(305) 676-6070</span>
+              <span>Llamar al (305) 676-6070</span>
+            </a>
+            <a href="sms:+13056766070" data-contact="sms" className="flex items-center gap-3 font-semibold hover:text-[#C9A66B] transition">
+              <span>Enviar mensaje al (305) 676-6070</span>
             </a>
           </div>
         </div>
@@ -376,8 +380,9 @@ export default function SpanishHome() {
 
       {/* Sticky mobile CTA */}
       <div className="fixed bottom-0 left-0 right-0 z-50 lg:hidden border-t border-[#e6e0d6] bg-[#F6F1E8]/90 backdrop-blur-sm">
-        <div className="max-w-lg mx-auto px-4 py-3 grid grid-cols-2 gap-3">
-          <a href="tel:+13056766070" className="text-center border border-[#0B1D36] text-[#0B1D36] py-3 text-sm font-semibold">Llamar o Mensaje</a>
+        <div className="max-w-lg mx-auto px-4 py-3 grid grid-cols-3 gap-2">
+          <a href="tel:+13056766070" data-contact="phone" className="text-center border border-[#0B1D36] text-[#0B1D36] py-3 text-sm font-semibold leading-tight">Llamar</a>
+          <a href="sms:+13056766070" data-contact="sms" className="text-center border border-[#0B1D36] text-[#0B1D36] py-3 text-sm font-semibold leading-tight">Enviar mensaje</a>
           <Link href="/es/#contact" className="text-center bg-[#C9A66B] text-[#0B1D36] py-3 text-sm font-semibold">Consulta Gratuita</Link>
         </div>
       </div>

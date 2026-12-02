@@ -134,7 +134,7 @@ export default function KetamineTherapyCostPage() {
       <Link href="/#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-bold px-8 py-4 rounded hover:bg-[#0B1D36] hover:text-white transition">
         Book a Free Consultation
       </Link>
-      <p className="mt-4 text-sm text-[#555]">Or call/text (305) 676-6070</p>
+      <p className="mt-4 text-sm text-[#555]">Or <a href="tel:+13056766070" data-contact="phone" className="font-semibold hover:text-[#C9A66B] transition">call</a> or <a href="sms:+13056766070" data-contact="sms" className="font-semibold hover:text-[#C9A66B] transition">text</a> (305) 676-6070</p>
     </div>
   </div>
 </section>
