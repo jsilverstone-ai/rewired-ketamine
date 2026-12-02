@@ -331,7 +331,7 @@ export default function SpanishHome() {
             <p className="text-xl text-white/80">Reserve una consulta gratuita. Sin presión, solo respuestas honestas y un camino claro hacia adelante.</p>
           </div>
           <form action="https://formspree.io/f/mkjwgjzj" method="POST" className="bg-white rounded-2xl p-8 md:p-10 text-[#1a1a1a] shadow-xl">
-            <input type="hidden" name="_next" value="https://rewiredketamine.com/es/thank-you" />
+            <input type="hidden" name="_next" value="https://rewiredketamine.com/thank-you" />
             <div className="grid md:grid-cols-2 gap-5 mb-5">
               <div>
                 <label htmlFor="name" className="block text-sm font-medium text-[#0B1D36] mb-1.5">Nombre Completo *</label>
