@@ -216,12 +216,6 @@ export const blogPosts: BlogPost[] = [
   date: "August 2026"
 },
 {
-  title: "What Is Ketamine Treatment For Depression?",
-  slug: "what-is-ketamine-treatment-for-depression",
-  excerpt: "Understanding ketamine treatment for depression, including treatment-resistant depression, at our Aventura clinic serving Miami.",
-  date: "August 2026"
-},
-{
   title: "Common Myths About Ketamine Therapy For PTSD",
   slug: "common-myths-about-ketamine-therapy-for-ptsd",
   excerpt: "Clearing up common myths about ketamine therapy for PTSD with a calm, educational approach from our Aventura clinic.",

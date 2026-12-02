@@ -225,7 +225,7 @@ export default function KetamineInsuranceEsPage() {
         <Link href="/es#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-semibold px-8 py-3 rounded-lg hover:bg-[#b8955e] transition">
           Reservar Consulta Gratuita
         </Link>
-        <p className="mt-4 text-sm text-[#555]">O llame o envíe un mensaje al <a href="tel:+13056766070" className="font-semibold hover:text-[#C9A66B] transition">(305) 676-6070</a></p>
+        <p className="mt-4 text-sm text-[#555]">O <a href="tel:+13056766070" data-contact="phone" className="font-semibold hover:text-[#C9A66B] transition">llame</a> o <a href="sms:+13056766070" data-contact="sms" className="font-semibold hover:text-[#C9A66B] transition">envíe un mensaje</a> al (305) 676-6070</p>
       </section>
 
       {/* Footer */}

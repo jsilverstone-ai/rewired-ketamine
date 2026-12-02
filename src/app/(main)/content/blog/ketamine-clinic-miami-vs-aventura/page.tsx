@@ -77,7 +77,7 @@ export default function KetamineClinicMiamiVsAventuraPage() {
       </div>
       <div className="py-6">
         <h3 className="font-semibold text-[#0B1D36] text-lg mb-2">Where do I start?</h3>
-        <p className="text-[#555] leading-relaxed">Read the homepage, then book a free consultation or call/text (305) 676-6070. ¡Hablamos Español!</p>
+        <p className="text-[#555] leading-relaxed">Read the homepage, then book a free consultation or <a href="tel:+13056766070" data-contact="phone" className="font-semibold hover:text-[#C9A66B] transition">call</a> or <a href="sms:+13056766070" data-contact="sms" className="font-semibold hover:text-[#C9A66B] transition">text</a> (305) 676-6070. ¡Hablamos Español!</p>
       </div>
     </div>
   </div>

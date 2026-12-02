@@ -63,8 +63,9 @@ export default function SpanishFAQSlugPage() {
 
       {/* Sticky mobile CTA */}
       <div className="fixed bottom-0 left-0 right-0 z-50 lg:hidden border-t border-[#e6e0d6] bg-[#F6F1E8]/90 backdrop-blur-sm">
-        <div className="max-w-lg mx-auto px-4 py-3 grid grid-cols-2 gap-3">
-          <a href="tel:+13056766070" className="text-center border border-[#0B1D36] text-[#0B1D36] py-3 text-sm font-semibold">Llamar o Mensaje</a>
+        <div className="max-w-lg mx-auto px-4 py-3 grid grid-cols-3 gap-2">
+          <a href="tel:+13056766070" data-contact="phone" className="text-center border border-[#0B1D36] text-[#0B1D36] py-3 text-sm font-semibold leading-tight">Llamar</a>
+          <a href="sms:+13056766070" data-contact="sms" className="text-center border border-[#0B1D36] text-[#0B1D36] py-3 text-sm font-semibold leading-tight">Enviar mensaje</a>
           <Link href="/es/#contact" className="text-center bg-[#C9A66B] text-[#0B1D36] py-3 text-sm font-semibold">Consulta Gratuita</Link>
         </div>
       </div>

@@ -178,12 +178,22 @@ const pathname = usePathname();
   >
     Free Consultation
   </Link>
-  <a
-    href="tel:+13056766070"
-    className="block w-full text-center border border-white/70 text-white px-6 py-3 text-sm font-semibold"
-  >
-    Call or Text
-  </a>
+  <div className="grid grid-cols-2 gap-3">
+    <a
+      href="tel:+13056766070"
+      data-contact="phone"
+      className="block w-full text-center border border-white/70 text-white px-6 py-3 text-sm font-semibold"
+    >
+      Call
+    </a>
+    <a
+      href="sms:+13056766070"
+      data-contact="sms"
+      className="block w-full text-center border border-white/70 text-white px-6 py-3 text-sm font-semibold"
+    >
+      Text
+    </a>
+  </div>
 </div>
 </div>
 </section>
@@ -293,7 +303,7 @@ const pathname = usePathname();
         Book a Free Consultation
       </Link>
       <p className="text-sm text-[#777] mt-4">
-        Or call/text <a href="tel:+13056766070" className="text-[#0B1D36] underline">(305) 676-6070</a>
+        Or <a href="tel:+13056766070" data-contact="phone" className="text-[#0B1D36] underline">call</a> or <a href="sms:+13056766070" data-contact="sms" className="text-[#0B1D36] underline">text</a> (305) 676-6070
       </p>
     </div>
   </div>
@@ -604,11 +614,14 @@ const pathname = usePathname();
               <span>info@rewiredketamine.com</span>
             </a>
 
-            <a href="tel:+13056766070" className="flex items-center gap-3 font-semibold hover:text-[#C9A66B] transition">
+            <a href="tel:+13056766070" data-contact="phone" className="flex items-center gap-3 font-semibold hover:text-[#C9A66B] transition">
               <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
-              <span>(305) 676-6070</span>
+              <span>Call (305) 676-6070</span>
+            </a>
+            <a href="sms:+13056766070" data-contact="sms" className="flex items-center gap-3 font-semibold hover:text-[#C9A66B] transition">
+              <span>Text (305) 676-6070</span>
             </a>
           </div>
         </div>
@@ -618,12 +631,20 @@ const pathname = usePathname();
       <SiteFooter />
       {/* Sticky mobile CTA */}
 <div className="fixed bottom-0 left-0 right-0 z-50 lg:hidden border-t border-[#e6e0d6] bg-[#F6F1E8]/90 backdrop-blur-sm">
-  <div className="max-w-lg mx-auto px-4 py-3 grid grid-cols-2 gap-3">
+  <div className="max-w-lg mx-auto px-4 py-3 grid grid-cols-3 gap-2">
     <a
       href="tel:+13056766070"
+      data-contact="phone"
       className="text-center border border-[#0B1D36] text-[#0B1D36] py-3 text-sm font-semibold"
     >
-      Call or Text
+      Call
+    </a>
+    <a
+      href="sms:+13056766070"
+      data-contact="sms"
+      className="text-center border border-[#0B1D36] text-[#0B1D36] py-3 text-sm font-semibold"
+    >
+      Text
     </a>
     <Link
       href="/#contact"

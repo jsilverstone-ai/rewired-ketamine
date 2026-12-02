@@ -59,8 +59,7 @@ export default function SpanishBlogPage() {
           Reservar Consulta Gratuita
         </Link>
         <p className="mt-4 text-sm text-[#555]">
-          O llame o envíe un mensaje de texto al{" "}
-          <a href="tel:+13056766070" className="font-semibold hover:text-[#C9A66B] transition">(305) 676-6070</a>
+          O <a href="tel:+13056766070" data-contact="phone" className="font-semibold hover:text-[#C9A66B] transition">llame</a> o <a href="sms:+13056766070" data-contact="sms" className="font-semibold hover:text-[#C9A66B] transition">envíe un mensaje</a> al (305) 676-6070
         </p>
       </section>
 

@@ -68,7 +68,7 @@ const DROPDOWN_LINK = "block px-4 py-2.5 hover:bg-[#F8F5F0] hover:text-[#C9A66B]
 const NAV_LINK = "hover:text-[#C9A66B] transition";
 
 // English pages that have a Spanish twin (generated from src/app/es).
-const ES_PAGES = new Set<string>(["/content", "/content/blog", "/content/blog/holiday-travel-and-depression", "/content/blog/ketamine-spravato-with-your-current-psychiatrist", "/content/blog/tms-vs-spravato-vs-iv-ketamine", "/content/ketamine-in-the-news", "/content/videos", "/faq", "/location", "/providers", "/services", "/services/functional-wellness", "/services/home-ketamine", "/services/hsa-fsa-ketamine", "/services/iv-ketamine-vs-spravato", "/services/ketamine-infusion", "/services/ketamine-insurance", "/services/ketamine-insurance/spravato-aetna", "/services/ketamine-insurance/spravato-cigna", "/services/ketamine-insurance/spravato-florida-blue-bcbs", "/services/ketamine-insurance/spravato-florida-medicaid", "/services/ketamine-insurance/spravato-medicare", "/services/ketamine-insurance/spravato-unitedhealthcare", "/services/ketamine-therapy-cost", "/services/medical-management", "/services/spravato", "/services/talk-therapy", "/tools", "/tools/gad-7-anxiety-test", "/tools/ketamine-cost-calculator", "/tools/phq-9-depression-test", "/treatments", "/treatments/anxiety", "/treatments/burnout", "/treatments/chronic-pain", "/treatments/depression", "/treatments/eating-disorder", "/treatments/mental-fogginess", "/treatments/motivation", "/treatments/ocd", "/treatments/palliative-compassion-care", "/treatments/postpartum-depression", "/treatments/ptsd", "/treatments/tension-headaches"]);
+const ES_PAGES = new Set<string>(["/content", "/content/blog", "/content/blog/holiday-travel-and-depression", "/content/blog/ketamine-spravato-with-your-current-psychiatrist", "/content/blog/tms-vs-spravato-vs-iv-ketamine", "/content/ketamine-in-the-news", "/content/videos", "/faq", "/location", "/privacy", "/providers", "/services", "/services/functional-wellness", "/services/home-ketamine", "/services/hsa-fsa-ketamine", "/services/iv-ketamine-vs-spravato", "/services/ketamine-infusion", "/services/ketamine-insurance", "/services/ketamine-insurance/spravato-aetna", "/services/ketamine-insurance/spravato-cigna", "/services/ketamine-insurance/spravato-florida-blue-bcbs", "/services/ketamine-insurance/spravato-florida-medicaid", "/services/ketamine-insurance/spravato-medicare", "/services/ketamine-insurance/spravato-unitedhealthcare", "/services/ketamine-therapy-cost", "/services/medical-management", "/services/spravato", "/services/talk-therapy", "/tools", "/tools/gad-7-anxiety-test", "/tools/ketamine-cost-calculator", "/tools/phq-9-depression-test", "/treatments", "/treatments/anxiety", "/treatments/burnout", "/treatments/chronic-pain", "/treatments/depression", "/treatments/eating-disorder", "/treatments/mental-fogginess", "/treatments/motivation", "/treatments/ocd", "/treatments/palliative-compassion-care", "/treatments/postpartum-depression", "/treatments/ptsd", "/treatments/tension-headaches"]);
 
 /** Matching Spanish URL for the current English page, or /es if there is none. */
 function altLangHref(pathname: string | null): string {
@@ -181,11 +181,14 @@ export default function SiteHeader({ spanishHref: altOverride }: { spanishHref?:
               </svg>
               info@rewiredketamine.com
             </a>
-            <a href="tel:+13056766070" className="flex items-center gap-2 font-semibold hover:text-[#C9A66B] transition">
+            <a href="tel:+13056766070" data-contact="phone" className="flex items-center gap-2 font-semibold hover:text-[#C9A66B] transition">
               <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
               (305) 676-6070
+            </a>
+            <a href="sms:+13056766070" data-contact="sms" className="flex items-center gap-2 font-semibold hover:text-[#C9A66B] transition">
+              Text
             </a>
             <Link href={altHref} hrefLang="es" lang="es" className="text-[#C9A66B] font-semibold hover:underline">Español</Link>
           </div>

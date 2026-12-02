@@ -150,7 +150,7 @@ export default function KetamineReligiousScrupulosityOcdPage() {
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to take the next step?</h2>
           <p className="text-xl text-white/80 mb-10">Book a free consultation at our locally owned Aventura clinic. No pressure — just honest answers and a clear path forward. ¡Hablamos Español!</p>
           <Link href="/#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-bold px-10 py-4 rounded-full text-lg hover:bg-white transition">Book Free Consultation</Link>
-          <p className="text-white/70 mt-6">Call or text <a href="tel:+13056766070" className="underline hover:text-[#C9A66B]">(305) 676-6070</a> · Aventura, FL</p>
+          <p className="text-white/70 mt-6">Call <a href="tel:+13056766070" data-contact="phone" className="underline hover:text-[#C9A66B]">(305) 676-6070</a> or text <a href="sms:+13056766070" data-contact="sms" className="underline hover:text-[#C9A66B]">(305) 676-6070</a> · Aventura, FL</p>
         </div>
       </section>
 

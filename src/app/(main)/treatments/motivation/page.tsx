@@ -32,7 +32,7 @@ export default function MotivationPage() {
 
             <h2 className="text-2xl font-bold text-[#0B1D36] mt-12 mb-4">How Ketamine May Help with Motivation</h2>
             <p className="mb-6">
-              Ketamine may support changes in brain pathways related to mood, reward, and motivation. Some people notice a renewed sense of energy and engagement more quickly than with traditional approaches.
+              Ketamine may support changes in brain pathways related to mood, reward, and motivation. Some people may notice a renewed sense of energy and engagement. Individual responses vary.
             </p>
             <p className="mb-6">
               Fully guided sessions are available for those who prefer additional support during treatment. We focus on safety, comfort, and individualized care.
@@ -40,7 +40,7 @@ export default function MotivationPage() {
 
             <h2 className="text-2xl font-bold text-[#0B1D36] mt-12 mb-4">When Other Efforts Have Not Been Enough</h2>
             <p className="mb-6">
-              For individuals who continue to struggle with low motivation despite other treatments, ketamine therapy may offer another path forward. Results are often noticed more rapidly than with conventional methods.
+              For individuals who continue to struggle with low motivation despite other treatments, ketamine therapy may offer another path forward. Individual responses vary, and no particular timeline or result is guaranteed.
             </p>
 
             <h2 className="text-2xl font-bold text-[#0B1D36] mt-12 mb-4">Care at Our Aventura Clinic</h2>
@@ -82,7 +82,7 @@ export default function MotivationPage() {
 
             <div className="bg-[#F8F5F0] rounded-xl p-6 border border-[#eee]">
               <h3 className="font-semibold text-[#0B1D36] text-lg mb-2">How is ketamine therapy for motivation different from traditional approaches?</h3>
-              <p className="text-[#555] leading-relaxed">Most traditional approaches gradually influence specific systems over time. Ketamine interacts with the glutamate system and may support more rapid changes in mood and motivation for some individuals.</p>
+              <p className="text-[#555] leading-relaxed">Most traditional approaches gradually influence specific systems over time. Ketamine interacts with the glutamate system and may support changes in mood and motivation for some individuals. Individual responses vary.</p>
             </div>
           </div>
         </div>

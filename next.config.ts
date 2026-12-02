@@ -40,7 +40,7 @@ const OLD_URLS: Array<[string, string]> = [
   ["/our-videos", "/content/videos"],
   ["/the-experience", "/content/blog/what-to-expect-during-your-first-ketamine-session"],
   ["/what-to-expect-during-your-first-ketamine-treatment-session", "/content/blog/what-to-expect-during-your-first-ketamine-session"],
-  ["/privacy-policy", "/faq"],
+  ["/privacy-policy", "/privacy"],
   ["/terms-and-conditions", "/faq"],
   // City and location pages
   ["/north-miami-beach", "/location"],

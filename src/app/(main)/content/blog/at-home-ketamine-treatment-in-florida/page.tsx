@@ -73,7 +73,7 @@ export default function SpravatoREMSvsIVKetamine() {
 
     <div className="mt-10 text-center">
       <Link href="/#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-bold px-8 py-4 rounded hover:bg-[#0B1D36] hover:text-white transition">Book a Free Consult</Link>
-      <p className="mt-4 text-sm">Call or text (305) 676-6070 · Aventura, FL</p>
+      <p className="mt-4 text-sm">Call <a href="tel:+13056766070" data-contact="phone" className="font-semibold hover:text-[#C9A66B] transition">(305) 676-6070</a> or text <a href="sms:+13056766070" data-contact="sms" className="font-semibold hover:text-[#C9A66B] transition">(305) 676-6070</a> · Aventura, FL</p>
     </div>
   </div>
 </section>
