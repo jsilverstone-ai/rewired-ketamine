@@ -104,6 +104,10 @@ export default function LocationPage() {
         If you were looking for a ketamine clinic in Miami, this is the office — a locally owned clinic in the Serena Hotel Offices on NE 214th Street, with in-person, fully guided sessions. The building is reached from much of Miami-Dade by Biscayne Boulevard or I-95. Travel time varies with where you start and with traffic, and you will need someone to drive you home after each session.
       </p>
       <p>
+        For a plain-language overview of IV ketamine, Spravato, cost, and what a first visit looks like, read our{" "}
+        <Link href="/ketamine-therapy-miami" className="text-[#C9A66B] font-semibold hover:underline">guide to ketamine therapy in Miami</Link>.
+      </p>
+      <p>
         Parking and step-by-step arrival instructions are below. You can also start on our{" "}
         <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">homepage</Link>{" "}
         to see how care works and how to get in touch.
