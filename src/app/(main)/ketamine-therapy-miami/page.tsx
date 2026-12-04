@@ -395,10 +395,10 @@ export default function KetamineTherapyMiamiPage() {
         <section className="py-16 px-6" aria-labelledby="guide-heading">
           <div className="max-w-3xl mx-auto text-center">
             <h2 id="guide-heading" className="font-serif text-3xl font-bold text-[#0B1D36] mb-4">
-              Not sure where to start? Our guide can walk you through it.
+              Not sure where to start? Dr. Agon can walk you through it.
             </h2>
             <p className="text-[#444] text-lg leading-relaxed mb-6">
-              Six short questions to help you think about what to ask. It’s educational, not a diagnosis, and your
+              Four short questions to help you think about what to ask. It’s educational, not a diagnosis, and your
               answers aren’t saved.
             </p>
             <OpenGuideButton className="inline-block bg-[#0B1D36] text-white px-6 py-3 text-sm font-semibold">

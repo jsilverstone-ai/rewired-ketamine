@@ -5,11 +5,12 @@ import { useCallback, useEffect, useRef, useState, type ReactNode } from "react"
 import { CLINIC_PHONE_DISPLAY, CLINIC_SMS_HREF, CLINIC_TEL_HREF } from "@/components/ClinicContact";
 
 /**
- * Friendly guide character + short educational self-check.
+ * Friendly guide character (Dr. Agon) + short educational self-check.
  *
  * Compliance notes (Florida medical advertising rules):
- *  - The dragon is a guide only. It never speaks about its own experience, never claims
- *    anyone was helped, and there are no testimonials or outcome claims.
+ *  - Dr. Agon is a cartoon guide only, not a real doctor. He never speaks about his own
+ *    experience, never claims anyone was helped (no “ketamine helped me”), and there are
+ *    no testimonials or outcome claims. Wording uses “may help.”
  *  - Answers live only in React state in this window. Nothing is stored (no cookies,
  *    localStorage, or sessionStorage), sent to a server, or tracked as an analytics event.
  *  - The result is educational and non-diagnostic. The only way health details leave the
@@ -71,6 +72,23 @@ export function DragonIcon({ size = 64, className }: { size?: number; className?
       <path d="M59 34 Q66 31 72 35" stroke="#0B1D36" strokeWidth="1.8" fill="none" strokeLinecap="round" />
       {/* small, kind smile */}
       <path d="M74 59 Q80 63 86 58" stroke="#0B1D36" strokeWidth="2" fill="none" strokeLinecap="round" />
+      {/* simple navy/gold stethoscope around the neck, hanging to the chest */}
+      <path
+        d="M50 68 Q62 80 78 70"
+        stroke="#0B1D36"
+        strokeWidth="2.6"
+        fill="none"
+        strokeLinecap="round"
+      />
+      <path
+        d="M78 70 Q88 80 84 96"
+        stroke="#0B1D36"
+        strokeWidth="2.6"
+        fill="none"
+        strokeLinecap="round"
+      />
+      <circle cx="84" cy="101" r="6.5" fill="#C9A66B" stroke="#0B1D36" strokeWidth="1.8" />
+      <circle cx="84" cy="101" r="2.6" fill="#F6E7C8" stroke="#0B1D36" strokeWidth="1.2" />
     </svg>
   );
 }
@@ -102,21 +120,13 @@ const QUESTIONS: Question[] = [
     ],
   },
   {
-    id: "therapy",
-    prompt: "Have you tried talk therapy or counseling?",
+    id: "interest",
+    prompt: "What are you most interested in exploring?",
     options: [
-      { value: "yes", label: "Yes" },
-      { value: "no", label: "Not yet" },
-      { value: "skip", label: "I’d rather not say" },
-    ],
-  },
-  {
-    id: "option",
-    prompt: "Which option are you curious about?",
-    options: [
+      { value: "beyond-daily", label: "An option besides taking a daily medication long-term" },
       { value: "iv", label: "IV ketamine" },
       { value: "spravato", label: "Spravato nasal spray" },
-      { value: "unsure", label: "I’m not sure — I’d like to understand the difference" },
+      { value: "unsure", label: "I’m not sure yet — I’d like to understand the options" },
     ],
   },
   {
@@ -126,15 +136,6 @@ const QUESTIONS: Question[] = [
       { value: "worried", label: "It worries me a lot" },
       { value: "some", label: "I have some questions" },
       { value: "fine", label: "It’s not my main concern" },
-    ],
-  },
-  {
-    id: "language",
-    prompt: "Which language would you be most comfortable with?",
-    options: [
-      { value: "en", label: "English" },
-      { value: "es", label: "Español" },
-      { value: "either", label: "Either is fine" },
     ],
   },
 ];
@@ -160,9 +161,9 @@ function ResultNotes({ answers, onNavigate }: { answers: Record<string, string>;
     );
   }
 
-  if (answers.option === "spravato") {
+  if (answers.interest === "spravato") {
     notes.push(
-      <li key="option">
+      <li key="interest">
         Spravato is FDA-approved for treatment-resistant depression in adults. You can{" "}
         <Link href="/services/spravato" onClick={onNavigate} className={linkClass}>
           read about Spravato here
@@ -170,9 +171,9 @@ function ResultNotes({ answers, onNavigate }: { answers: Record<string, string>;
         .
       </li>,
     );
-  } else if (answers.option === "iv") {
+  } else if (answers.interest === "iv") {
     notes.push(
-      <li key="option">
+      <li key="interest">
         IV ketamine is used off-label for mental health conditions, and our team explains what that means before
         anything is scheduled. You can{" "}
         <Link href="/services/ketamine-infusion" onClick={onNavigate} className={linkClass}>
@@ -181,9 +182,22 @@ function ResultNotes({ answers, onNavigate }: { answers: Record<string, string>;
         .
       </li>,
     );
+  } else if (answers.interest === "beyond-daily") {
+    notes.push(
+      <li key="interest">
+        Looking for an option besides a daily pill is a common reason people ask about ketamine therapy. IV ketamine
+        and Spravato are given in scheduled clinic visits, not as a daily medication. That structure may help some
+        people, but we can’t promise that anyone will be able to reduce or stop their current medicines. That’s a
+        conversation to have with your prescriber. You can also read about{" "}
+        <Link href="/services/iv-ketamine-vs-spravato" onClick={onNavigate} className={linkClass}>
+          IV ketamine versus Spravato
+        </Link>
+        .
+      </li>,
+    );
   } else {
     notes.push(
-      <li key="option">
+      <li key="interest">
         Here is a plain-language look at{" "}
         <Link href="/services/iv-ketamine-vs-spravato" onClick={onNavigate} className={linkClass}>
           IV ketamine versus Spravato
@@ -206,18 +220,6 @@ function ResultNotes({ answers, onNavigate }: { answers: Record<string, string>;
           cost
         </Link>{" "}
         information.
-      </li>,
-    );
-  }
-
-  if (answers.language === "es") {
-    notes.push(
-      <li key="lang">
-        Our team offers Spanish-speaking care. ¡Hablamos Español!{" "}
-        <Link href="/es#contact" onClick={onNavigate} className={linkClass}>
-          Contáctenos en español
-        </Link>
-        .
       </li>,
     );
   }
@@ -305,11 +307,14 @@ export default function GuideDragon() {
 
   return (
     <>
-      {/* Launcher: sits above the mobile sticky Call/Text bar (about 5.5rem tall) so it never covers it. */}
+      {/*
+        Launcher sits above the mobile sticky Call/Text bar (~5.5rem tall) so it never covers it.
+        bottom-[7.25rem] leaves a clear gap once Dr. Agon is larger; on desktop there is no sticky bar.
+      */}
       {!open && (
-        <div className="fixed right-3 bottom-[6.25rem] lg:bottom-6 lg:right-6 z-40 flex items-end gap-2 max-w-[calc(100vw-1.5rem)]">
+        <div className="fixed right-3 bottom-[7.25rem] lg:bottom-6 lg:right-6 z-40 flex items-end gap-2 max-w-[calc(100vw-1.5rem)] pointer-events-none">
           {bubbleVisible && (
-            <div className="hidden sm:block relative bg-white border border-[#e6e0d6] shadow-md rounded-2xl px-4 py-3 max-w-[15rem] text-sm text-[#0B1D36] leading-snug">
+            <div className="pointer-events-auto relative bg-white border border-[#e6e0d6] shadow-md rounded-2xl px-4 py-3 w-[11.5rem] sm:w-[15rem] text-sm text-[#0B1D36] leading-snug">
               <button
                 type="button"
                 onClick={() => setBubbleVisible(false)}
@@ -318,18 +323,25 @@ export default function GuideDragon() {
               >
                 <span aria-hidden="true">×</span>
               </button>
-              Not sure where to start? I’ll walk you through it.
+              <p className="font-semibold pr-1">Hi! I’ll be your personal guide!</p>
+              <button
+                type="button"
+                onClick={openGuide}
+                className="mt-2.5 w-full bg-[#C9A66B] text-[#0B1D36] py-2 px-3 text-sm font-semibold"
+              >
+                Click here
+              </button>
             </div>
           )}
           <button
             type="button"
             onClick={openGuide}
             aria-haspopup="dialog"
-            aria-label="Open the guide: Is ketamine therapy worth exploring? A short self-check"
-            className="flex items-center gap-1 rounded-full bg-[#0B1D36] shadow-lg border-2 border-[#C9A66B] pl-1 pr-3 py-1 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A66B]"
+            aria-label="Open the guide with Dr. Agon. Hi! I’ll be your personal guide. Click here for a short self-check."
+            className="pointer-events-auto rio-wave flex items-center justify-center rounded-full bg-[#0B1D36] shadow-lg border-2 border-[#C9A66B] p-1.5 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A66B]"
           >
-            <DragonIcon size={44} />
-            <span className="text-sm font-semibold">Need a guide?</span>
+            <DragonIcon size={72} className="w-16 h-16 lg:w-[4.5rem] lg:h-[4.5rem]" />
+            <span className="sr-only">Dr. Agon, your guide. Click here.</span>
           </button>
         </div>
       )}
@@ -344,16 +356,16 @@ export default function GuideDragon() {
             className="relative w-full sm:max-w-lg max-h-[92vh] overflow-y-auto rounded-t-2xl sm:rounded-2xl bg-[#F8F5F0] text-[#1a1a1a] shadow-2xl"
           >
             <div className="flex items-start gap-3 p-5 pb-2">
-              <DragonIcon size={56} className="shrink-0" />
+              <DragonIcon size={64} className="shrink-0" />
               <div className="flex-1 min-w-0">
-                <p className="text-xs font-semibold tracking-widest uppercase text-[#7A6548]">Your guide</p>
+                <p className="text-xs font-semibold tracking-widest uppercase text-[#7A6548]">Your guide, Dr. Agon</p>
                 <h2
                   id="guide-title"
                   ref={headingRef}
                   tabIndex={-1}
                   className="font-serif text-xl font-bold text-[#0B1D36] leading-snug outline-none"
                 >
-                  {step === -1 && "Is ketamine therapy worth exploring?"}
+                  {step === -1 && "Hi, I’m Dr. Agon! Let’s see how ketamine may help you."}
                   {question && question.prompt}
                   {onResult && "Thank you for taking a moment"}
                 </h2>
@@ -372,11 +384,13 @@ export default function GuideDragon() {
               {step === -1 && (
                 <div className="space-y-4 text-[#444] leading-relaxed">
                   <p>
-                    If you’ve been feeling stuck, you’re not alone. Not sure where to start? I’ll walk you through it.
+                    If you’ve been feeling stuck, you’re not alone. I’ll walk you through a few short questions to
+                    help you think about what to ask. There are four questions, with no right or wrong answers, and
+                    you can close this at any time.
                   </p>
-                  <p>
-                    Here are six short questions to help you think about what to ask. There are no right or wrong
-                    answers, and you can close this at any time.
+                  <p className="text-sm text-[#555]">
+                    I’m a cartoon guide, not a real doctor, so this isn’t medical advice. Our clinicians will answer
+                    your questions at your free consultation.
                   </p>
                   <button
                     type="button"
@@ -453,7 +467,8 @@ export default function GuideDragon() {
                   </p>
                   <ResultNotes answers={answers} onNavigate={closeGuide} />
                   <p className="text-sm text-[#555] leading-relaxed">
-                    Any change to your current medicines is something to talk through with your prescriber.
+                    Any change to your current medicines is something to talk through with your prescriber. If you’d
+                    be more comfortable in Spanish, our team offers Spanish-speaking care. ¡Hablamos Español!
                   </p>
                   <div className="space-y-3 pt-1">
                     <Link
