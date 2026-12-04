@@ -57,21 +57,26 @@ export function DragonIcon({ size = 64, className }: { size?: number; className?
       {/* feet */}
       <ellipse cx="54" cy="108" rx="10" ry="5" fill="#B28F55" />
       <ellipse cx="80" cy="108" rx="10" ry="5" fill="#B28F55" />
-      {/* head */}
-      <circle cx="66" cy="46" r="25" fill="#C9A66B" />
+      {/* head, turned toward a 3/4–front view so both eyes show */}
+      <circle cx="64" cy="45" r="26" fill="#C9A66B" />
       {/* horns */}
-      <path d="M50 28 L46 12 L59 24 Z" fill="#0B1D36" />
-      <path d="M74 24 L84 11 L86 29 Z" fill="#0B1D36" />
-      {/* snout */}
-      <ellipse cx="80" cy="54" rx="13" ry="10" fill="#E3C88F" />
-      <circle cx="76" cy="52" r="1.6" fill="#0B1D36" opacity="0.7" />
-      <circle cx="85" cy="52" r="1.6" fill="#0B1D36" opacity="0.7" />
-      {/* gentle eye + soft brow */}
-      <circle cx="66" cy="42" r="3.4" fill="#0B1D36" />
-      <circle cx="67.2" cy="40.8" r="1" fill="#fff" />
-      <path d="M59 34 Q66 31 72 35" stroke="#0B1D36" strokeWidth="1.8" fill="none" strokeLinecap="round" />
+      <path d="M48 27 L42 10 L58 25 Z" fill="#0B1D36" />
+      <path d="M74 24 L86 9 L88 27 Z" fill="#0B1D36" />
+      {/* two clearly visible eyes (whites, pupils, highlights) — left slightly smaller for 3/4 */}
+      <ellipse cx="52" cy="42" rx="7.4" ry="8.2" fill="#fff" />
+      <circle cx="53.2" cy="43.4" r="4.4" fill="#0B1D36" />
+      <circle cx="55" cy="41.6" r="1.6" fill="#fff" />
+      <path d="M45 34 Q52 30.5 59 34" stroke="#0B1D36" strokeWidth="2.1" fill="none" strokeLinecap="round" />
+      <ellipse cx="76" cy="41" rx="8" ry="8.6" fill="#fff" />
+      <circle cx="75.2" cy="42.4" r="4.6" fill="#0B1D36" />
+      <circle cx="77" cy="40.6" r="1.7" fill="#fff" />
+      <path d="M68 33 Q76 29.5 84 33" stroke="#0B1D36" strokeWidth="2.1" fill="none" strokeLinecap="round" />
+      {/* muzzle sits below the eyes so it never covers them */}
+      <ellipse cx="66" cy="59" rx="15" ry="10" fill="#E3C88F" />
+      <circle cx="60" cy="57" r="1.8" fill="#0B1D36" opacity="0.7" />
+      <circle cx="72" cy="57" r="1.8" fill="#0B1D36" opacity="0.7" />
       {/* small, kind smile */}
-      <path d="M74 59 Q80 63 86 58" stroke="#0B1D36" strokeWidth="2" fill="none" strokeLinecap="round" />
+      <path d="M56 65 Q66 72 76 65" stroke="#0B1D36" strokeWidth="2.2" fill="none" strokeLinecap="round" />
       {/* simple navy/gold stethoscope around the neck, hanging to the chest */}
       <path
         d="M50 68 Q62 80 78 70"
