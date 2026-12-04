@@ -115,6 +115,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/es/privacy`, lastModified: new Date("2026-12-02"), changeFrequency: "yearly", priority: 0.3 },
     { url: `${baseUrl}/providers`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${baseUrl}/es/providers`, lastModified, changeFrequency: "monthly", priority: 0.6 },
+    // English-only landing page (no Spanish twin, so no hreflang pair)
+    { url: `${baseUrl}/ketamine-therapy-miami`, lastModified: new Date("2026-12-04"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/location`, lastModified, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/es/location`, lastModified, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/faq`, lastModified, changeFrequency: "monthly", priority: 0.6 },

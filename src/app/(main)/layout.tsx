@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | Rewired Ketamine Aventura",
   },
   description:
-    "Rewired Ketamine is a leading ketamine clinic Miami patients trust, located in Aventura. Fully guided sessions available for treatment-resistant depression, anxiety, PTSD, and chronic pain. Serving Miami, Fort Lauderdale & South Florida. ¡Hablamos Español!",
+    "Fully guided IV ketamine and Spravato at our Aventura clinic in northeast Miami-Dade. Care that may help with treatment-resistant depression, anxiety, PTSD, and chronic pain. ¡Hablamos Español!",
   keywords: [
     "ketamine therapy Miami",
     "ketamine clinic Miami",

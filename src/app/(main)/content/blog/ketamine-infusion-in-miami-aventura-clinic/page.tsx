@@ -28,7 +28,8 @@ export default function KetamineLongTermPTSDPage() {
       <p>
         Searches for <strong>ketamine infusion miami</strong> and <strong>IV ketamine Miami</strong> usually want one thing: what the visit actually involves. Infusions happen at our Aventura clinic, which serves Miami and South Florida. Details live on{" "}
         <Link href="/services" className="text-[#C9A66B] hover:underline">Our Services</Link> and{" "}
-        <Link href="/services/ketamine-infusion" className="text-[#C9A66B] hover:underline">ketamine infusion</Link>.
+        <Link href="/services/ketamine-infusion" className="text-[#C9A66B] hover:underline">ketamine infusion</Link>. For the full picture of care in Miami-Dade, see our{" "}
+        <Link href="/ketamine-therapy-miami" className="text-[#C9A66B] font-semibold hover:underline">guide to ketamine therapy in Miami</Link>.
       </p>
     </div>
 

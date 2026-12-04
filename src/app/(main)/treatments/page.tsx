@@ -113,7 +113,7 @@ export default function TreatmentsPage() {
             Many people explore ketamine when traditional approaches have not brought enough relief. Individual results vary, and care is always personalized.
           </p>
           <p>
-  Looking for a <Link href="/" className="text-[#C9A66B] hover:underline">ketamine clinic Miami</Link> patients trust? Our Aventura location serves the greater Miami area with fully guided sessions.
+  Looking for a <Link href="/ketamine-therapy-miami" className="text-[#C9A66B] hover:underline">ketamine clinic in Miami</Link>? Our Aventura location serves the greater Miami area with fully guided sessions.
 </p>
         </div>
       </section>

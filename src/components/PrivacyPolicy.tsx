@@ -167,6 +167,13 @@ function EnglishBody() {
         fire analytics events for those answers. Closing or reloading the page clears them.
         These tools are not a diagnosis and are not a patient portal.
       </p>
+      <p className={P}>
+        The “Is ketamine therapy worth exploring?” guide on the English homepage and the
+        Miami landing page works the same way: your answers stay in your browser window,
+        are not sent to our servers, are not stored in cookies or browser storage, and are
+        cleared when you close the guide or the page. It is educational only and is not a
+        diagnosis.
+      </p>
 
       <h2 className={H2}>Analytics, advertising, and traffic-quality tools</h2>
       <p className={P}>
@@ -191,7 +198,7 @@ function EnglishBody() {
 
       <h2 className={H2}>Reviews widget</h2>
       <p className={P}>
-        The English and Spanish homepages load an Elfsight reviews widget. Widget providers
+        The Spanish homepage loads an Elfsight reviews widget. Widget providers
         like Elfsight generally collect technical or usage data, and may set cookies, so
         the widget can load and display reviews. See{" "}
         <PolicyLink href={ELFSIGHT_PRIVACY}>Elfsight’s privacy policy</PolicyLink>.
@@ -423,6 +430,13 @@ function SpanishBody() {
         por esas respuestas. Si cierra o recarga la página, se borran. Estas herramientas
         no son un diagnóstico y no constituyen un portal de pacientes.
       </p>
+      <p className={P}>
+        La guía «¿Vale la pena explorar la terapia con ketamina?» (en la página de inicio
+        en inglés y en la página sobre ketamina en Miami) funciona de la misma manera: sus
+        respuestas permanecen en la ventana de su navegador, no se envían a nuestros
+        servidores, no se guardan en cookies ni en el almacenamiento del navegador, y se
+        borran al cerrar la guía o la página. Es solo informativa y no es un diagnóstico.
+      </p>
 
       <h2 className={H2}>Analítica, publicidad y calidad del tráfico</h2>
       <p className={P}>
@@ -449,7 +463,7 @@ function SpanishBody() {
 
       <h2 className={H2}>Widget de reseñas</h2>
       <p className={P}>
-        Las páginas de inicio en inglés y en español cargan un widget de reseñas de
+        La página de inicio en español carga un widget de reseñas de
         Elfsight. Los proveedores de widgets como Elfsight suelen recopilar datos técnicos
         o de uso, y pueden establecer cookies, para que el widget pueda cargarse y mostrar
         las reseñas. Consulte la{" "}

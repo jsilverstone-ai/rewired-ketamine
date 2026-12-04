@@ -31,7 +31,8 @@ export default function KetamineClinicMiamiVsAventuraPage() {
       <p>
         The useful question is not “Which city name is on the sign?” It is whether the provider is close enough, medically supervised, and a place you trust. Start with our{" "}
         <Link href="/" className="text-[#C9A66B] hover:underline">ketamine clinic Miami</Link> homepage and{" "}
-        <Link href="/location" className="text-[#C9A66B] hover:underline">Aventura location</Link>.
+        <Link href="/location" className="text-[#C9A66B] hover:underline">Aventura location</Link>. For IV ketamine versus Spravato, cost, and what to expect, read our{" "}
+        <Link href="/ketamine-therapy-miami" className="text-[#C9A66B] font-semibold hover:underline">guide to ketamine therapy in Miami</Link>.
       </p>
       <p>
   We are a locally owned <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic south florida</Link> serving Aventura, Miami, and Fort Lauderdale.
