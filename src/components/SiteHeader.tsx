@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import MedicalDirectorByline from "@/components/MedicalDirectorByline";
 
 // Shared English site header: skip link, top bar, desktop nav with dropdowns
 // and mobile menu. The English and Spanish headers are generated from one
@@ -251,6 +252,7 @@ export default function SiteHeader({ spanishHref: altOverride }: { spanishHref?:
           </div>
         )}
       </header>
+      <MedicalDirectorByline lang="en" />
     </>
   );
 }

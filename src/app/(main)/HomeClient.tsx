@@ -7,6 +7,7 @@ import { useState } from "react";
 import { usePathname } from "next/navigation";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
+import { CareTeamBlock, StartingPriceNote, GoogleRatingLine } from "@/components/TrustSignals";
 import GuideDragon, { OpenGuideButton } from "@/components/GuideDragon";
 
 export default function Home() {
@@ -245,6 +246,8 @@ const pathname = usePathname();
     <span>¡Hablamos Español!</span>
   </div>
 </section>
+<StartingPriceNote lang="en" />
+<CareTeamBlock lang="en" />
 {/* Am I a candidate */}
 <section className="py-20 px-6 bg-white">
   <div className="max-w-3xl mx-auto">
@@ -499,6 +502,7 @@ const pathname = usePathname();
       <h2 id="google-reviews-heading" className="font-serif text-3xl md:text-4xl font-bold text-[#0B1D36] mb-4">
         What patients say on Google
       </h2>
+      <GoogleRatingLine lang="en" />
     </div>
 
     {/* Same Elfsight Google Reviews widget as before PR #12 (app ID 00d35db3-…). Lazy-loaded: Next.js Script after the page is idle, plus Elfsight first-activity lazy init. No review filter is configured. */}

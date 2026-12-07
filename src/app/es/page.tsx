@@ -6,6 +6,7 @@ import Script from "next/script";
 import { useState } from "react";
 import SiteHeaderEs from "@/components/es/SiteHeaderEs";
 import SiteFooterEs from "@/components/es/SiteFooterEs";
+import { CareTeamBlock, StartingPriceNote, GoogleRatingLine } from "@/components/TrustSignals";
 
 export default function SpanishHome() {
   const [openExpect, setOpenExpect] = useState<string | null>("before");
@@ -108,6 +109,9 @@ export default function SpanishHome() {
         </div>
       </section>
 
+      <StartingPriceNote lang="es" />
+      <CareTeamBlock lang="es" />
+
       <section className="py-16 px-6 bg-[#F8F5F0]" aria-labelledby="miami-heading">
         <div className="max-w-3xl mx-auto">
           <h2 id="miami-heading" className="text-3xl md:text-4xl font-bold text-[#0B1D36] mb-6 text-center">
@@ -196,6 +200,7 @@ export default function SpanishHome() {
         <div className="max-w-4xl mx-auto text-center">
           <p className="text-sm tracking-widest text-[#C9A66B] font-semibold mb-2">EXPERIENCIAS DE PACIENTES</p>
           <h2 className="text-3xl md:text-4xl font-bold text-[#0B1D36] mb-4">Lo que dicen nuestros pacientes</h2>
+          <GoogleRatingLine lang="es" className="mb-4" />
           <p className="text-lg text-[#555] mb-8">Comentarios reales de personas que han elegido el cuidado en nuestra clínica de propiedad local en Aventura.</p>
           <Script src="https://elfsightcdn.com/platform.js" strategy="lazyOnload" />
           <div className="elfsight-app-00d35db3-e7e4-417e-8a0b-dbc5664993a2" data-elfsight-app-lazy></div>
