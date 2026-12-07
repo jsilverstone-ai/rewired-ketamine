@@ -112,6 +112,28 @@ info@rewiredketamine.com`;
         </div>
       </section>
 
+      {/* Comunidades cercanas */}
+      <section className="py-16 px-6 bg-white" aria-labelledby="nearby-communities-heading">
+        <div className="max-w-3xl mx-auto">
+          <h2 id="nearby-communities-heading" className="text-3xl font-bold text-[#0B1D36] mb-6 text-center">
+            Comunidades cercanas
+          </h2>
+          <p className="text-[#555] text-lg leading-relaxed mb-5 text-center">
+            Rutas, puntos de referencia y notas de estacionamiento para quienes vienen de las ciudades más cercanas a nuestro consultorio en Aventura:
+          </p>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-lg">
+            <li><Link href="/es/ketamine-therapy-north-miami-beach" className="text-[#C9A66B] font-semibold hover:underline">Terapia de ketamina cerca de North Miami Beach</Link></li>
+            <li><Link href="/es/ketamine-therapy-sunny-isles-beach" className="text-[#C9A66B] font-semibold hover:underline">Terapia de ketamina cerca de Sunny Isles Beach</Link></li>
+            <li><Link href="/es/ketamine-therapy-hallandale-beach" className="text-[#C9A66B] font-semibold hover:underline">Terapia de ketamina cerca de Hallandale Beach</Link></li>
+            <li><Link href="/es/ketamine-therapy-hollywood" className="text-[#C9A66B] font-semibold hover:underline">Terapia de ketamina cerca de Hollywood, FL</Link></li>
+          </ul>
+          <p className="text-[#555] text-lg leading-relaxed mt-6">
+            ¿Está comparando clínicas? Lea nuestra lista neutral:{" "}
+            <Link href="/es/how-to-choose-a-ketamine-clinic-in-south-florida" className="text-[#C9A66B] font-semibold hover:underline">cómo elegir una clínica de ketamina en el sur de Florida</Link>.
+          </p>
+        </div>
+      </section>
+
       {/* Parking Instructions */}
       <section className="py-16 px-6 bg-white">
         <div className="max-w-3xl mx-auto">

@@ -135,6 +135,27 @@ export default function LocationPage() {
     </div>
   </div>
 </section>
+{/* Nearby communities */}
+<section className="py-16 px-6 bg-[#F8F5F0]" aria-labelledby="nearby-communities-heading">
+  <div className="max-w-3xl mx-auto">
+    <h2 id="nearby-communities-heading" className="text-3xl font-bold text-[#0B1D36] mb-6 text-center">
+      Nearby communities
+    </h2>
+    <p className="text-[#555] text-lg leading-relaxed mb-5 text-center">
+      Directions, landmarks, and parking notes for people coming from the cities closest to our Aventura office:
+    </p>
+    <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-lg">
+      <li><Link href="/ketamine-therapy-north-miami-beach" className="text-[#C9A66B] font-semibold hover:underline">Ketamine therapy near North Miami Beach</Link></li>
+      <li><Link href="/ketamine-therapy-sunny-isles-beach" className="text-[#C9A66B] font-semibold hover:underline">Ketamine therapy near Sunny Isles Beach</Link></li>
+      <li><Link href="/ketamine-therapy-hallandale-beach" className="text-[#C9A66B] font-semibold hover:underline">Ketamine therapy near Hallandale Beach</Link></li>
+      <li><Link href="/ketamine-therapy-hollywood" className="text-[#C9A66B] font-semibold hover:underline">Ketamine therapy near Hollywood, FL</Link></li>
+    </ul>
+    <p className="text-[#555] text-lg leading-relaxed mt-6">
+      Comparing clinics? Read our neutral checklist,{" "}
+      <Link href="/how-to-choose-a-ketamine-clinic-in-south-florida" className="text-[#C9A66B] font-semibold hover:underline">how to choose a ketamine clinic in South Florida</Link>.
+    </p>
+  </div>
+</section>
 {/* Parking & Arrival Instructions */}
 <section className="py-16 px-6 bg-white">
   <div className="max-w-4xl mx-auto">
