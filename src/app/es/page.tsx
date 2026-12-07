@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import HeardAboutUsField from "@/components/HeardAboutUsField";
 import Link from "next/link";
 import Script from "next/script";
 import { useState } from "react";
@@ -351,6 +352,8 @@ export default function SpanishHome() {
               <label htmlFor="email" className="block text-sm font-medium text-[#0B1D36] mb-1.5">Correo Electrónico *</label>
               <input type="email" id="email" name="email" autoComplete="email" required className="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-[#C9A66B] focus:border-transparent" placeholder="usted@ejemplo.com" />
             </div>
+            <HeardAboutUsField lang="es" />
+
             <div className="mb-6">
               <label className="flex items-start gap-3 cursor-pointer">
                 <input type="checkbox" name="sms_consent" required className="mt-1 h-4 w-4 rounded border-gray-300 text-[#C9A66B] focus:ring-[#C9A66B]" />
