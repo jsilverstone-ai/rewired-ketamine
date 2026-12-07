@@ -71,7 +71,7 @@ export const blogPostsEs: BlogPostEs[] = [
     paired: true,
   },
   {
-    title: "Ketamina para la depresión en Miami: guía en español",
+    title: "Ketamina para la depresión: guía en español desde nuestra clínica en Aventura",
     slug: "ketamina-para-la-depresion-en-miami",
     excerpt: "Qué es la terapia con ketamina, para quién puede ser una opción y cómo es el proceso en nuestra clínica de Aventura, explicado en español.",
     description: "Guía en español sobre la ketamina para la depresión en Miami y Aventura: cómo actúa, quién puede ser candidato, efectos secundarios y cómo es el proceso. Con revisión médica.",
@@ -80,7 +80,7 @@ export const blogPostsEs: BlogPostEs[] = [
     englishHref: "/content/blog/ketamine-for-treatment-resistant-depression",
   },
   {
-    title: "¿Cuánto cuesta la ketamina en Miami? Precios, seguro y HSA/FSA",
+    title: "¿Cuánto cuesta la ketamina? Precios, seguro y HSA/FSA en Aventura",
     slug: "cuanto-cuesta-la-ketamina-en-miami",
     excerpt: "Precios publicados de ketamina IV y en casa, qué cubre el seguro con Spravato y cómo usar su HSA o FSA, sin letras chiquitas.",
     description: "Precios reales de la terapia con ketamina en Miami y Aventura: ketamina IV, sesiones guiadas, ketamina en casa y Spravato con seguro. Qué cambia el precio y cómo usar su HSA/FSA.",

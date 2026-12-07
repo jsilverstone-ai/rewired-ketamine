@@ -29,7 +29,7 @@ export default function Page() {
       <P>
         &quot;¿Cuánto cuesta?&quot; es casi siempre la primera pregunta que nos hacen, y está bien. Es una pregunta justa. En
         Miami hay anuncios de ketamina por todos lados, con precios que cambian mucho de un lugar a otro, y muchas veces no queda
-        claro qué incluye cada precio. Aquí le explicamos nuestros precios publicados, qué hace que el costo suba o baje y cómo
+        claro qué incluye cada precio. Aquí le explicamos los precios publicados de nuestra <A href="/es">clínica de ketamina en Aventura, al servicio de Miami</A>, qué hace que el costo suba o baje y cómo
         funcionan el seguro y las cuentas HSA/FSA.
       </P>
 

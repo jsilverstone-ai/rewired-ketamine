@@ -79,13 +79,13 @@ export const blogPosts: BlogPost[] = [
   date: "November 2026"
 },
 {
-  title: "Ketamine Infusion Near Me: Aventura Clinic Serving North Miami and Miami",
+  title: "Ketamine Infusion Near Me: Aventura Clinic, Address, and Parking",
   slug: "ketamine-infusion-near-me-aventura-north-miami",
   excerpt: "Fully guided IV sessions at our Aventura office for patients from North Miami, Miami, and Fort Lauderdale.",
   date: "November 2026"
 },
 {
-  title: "What Does a Full Course of IV Ketamine Cost in Aventura and Miami?",
+  title: "What Does a Full Course of IV Ketamine Cost in Aventura?",
   slug: "what-does-a-full-course-of-iv-ketamine-cost-in-aventura",
   excerpt: "Typical induction is 6 sessions. See real package pricing and what is included at our Aventura clinic.",
   date: "November 2026"
@@ -132,13 +132,13 @@ export const blogPosts: BlogPost[] = [
   date: "September 2026"
 },
 {
-  title: "Ketamine Clinic in Miami vs Aventura: How to Choose a Local Provider",
+  title: "How to Choose a Local Ketamine Provider: Is Aventura the Right Drive?",
   slug: "ketamine-clinic-miami-vs-aventura",
   excerpt: "What “ketamine clinic Miami” usually means, when Aventura is the right drive, and how to choose a locally owned provider.",
   date: "September 2026"
 },
 {
-  title: "Ketamine Infusion in Miami: What Treatment Looks Like at Our Aventura Clinic",
+  title: "Ketamine Infusion: What Treatment Looks Like at Our Aventura Clinic",
   slug: "ketamine-infusion-in-miami-aventura-clinic",
   excerpt: "A clear look at IV ketamine infusion for Miami-area patients treated at our Aventura clinic.",
   date: "September 2026"

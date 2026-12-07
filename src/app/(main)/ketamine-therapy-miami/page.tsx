@@ -11,9 +11,9 @@ import { SITE, CLINIC_REF } from "@/data/medical-review";
 
 const PATH = "/ketamine-therapy-miami";
 const URL = `${SITE}${PATH}`;
-const TITLE = "Ketamine Therapy in Miami | IV Ketamine & Spravato in Aventura";
+const TITLE = "Ketamine Therapy Guide for Miami: Cost, IV vs Spravato";
 const DESCRIPTION =
-  "Ketamine therapy for Miami-Dade at our Aventura clinic: IV ketamine (off-label) and Spravato (FDA-approved for treatment-resistant depression). Free consultation, Spanish-speaking care, and straight answers about cost and insurance.";
+  "A plain-language guide for people in Miami-Dade: what IV ketamine and Spravato cost, how they differ, what the first visits are like, and how insurance works at our Aventura clinic. Free consultation and Spanish-speaking care.";
 const OG_IMAGE = {
   url: `${SITE}/og/og-home.png`,
   width: 1200,
@@ -113,7 +113,7 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE },
-        { "@type": "ListItem", position: 2, name: "Ketamine Therapy in Miami", item: URL },
+        { "@type": "ListItem", position: 2, name: "Ketamine Therapy Guide for Miami", item: URL },
       ],
     },
     {
@@ -144,11 +144,16 @@ export default function KetamineTherapyMiamiPage() {
             Aventura • Northeast Miami-Dade
           </p>
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl font-bold leading-tight max-w-4xl mx-auto mb-6">
-            Ketamine Therapy in Miami, at Our Clinic in Aventura
+            A Miami Guide to Ketamine Therapy: Cost, IV vs. Spravato, and What to Expect
           </h1>
           <p className="text-lg text-white/85 max-w-2xl mx-auto leading-relaxed mb-8">
             Fully guided IV ketamine and Spravato, in person, with a team that takes time to listen. Care that may help
             with treatment-resistant depression, anxiety, PTSD, and chronic pain.
+          </p>
+          <p className="text-white/85 max-w-2xl mx-auto leading-relaxed mb-8">
+            This guide is for people in Miami-Dade. To learn about the clinic itself, visit the{" "}
+            <Link href="/" className="text-[#C9A66B] font-semibold underline">Rewired Ketamine clinic in Aventura, serving Miami</Link>{" "}
+            homepage.
           </p>
           <div className="w-full max-w-sm mx-auto flex flex-col gap-3">
             <Link
@@ -212,7 +217,7 @@ export default function KetamineTherapyMiamiPage() {
             <h2 id="where-heading" className={H2}>Where we are: Aventura, in northeast Miami-Dade</h2>
             <div className={BODY}>
               <p>
-                Rewired Ketamine is in Aventura, in the northeast corner of Miami-Dade County, just south of the
+                <Link href="/" className={A}>Rewired Ketamine is a ketamine clinic in Aventura</Link>, in the northeast corner of Miami-Dade County, just south of the
                 Broward County line. If you were searching for a ketamine clinic in Miami, this is our office: a
                 locally owned clinic with in-person, fully guided care. It’s a calmer setting than a hospital, and you
                 can see exactly where we are on our{" "}

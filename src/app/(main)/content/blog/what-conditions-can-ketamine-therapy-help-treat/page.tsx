@@ -24,7 +24,7 @@ export default function WhatConditionsCanKetamineHelpTreatPage() {
       <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic serving Miami</Link>
       {" "}from Aventura for different reasons. A careful evaluation is always first. Fully guided sessions are available. See our{" "}
       <Link href="/location" className="text-[#C9A66B] font-semibold hover:underline">Aventura location page</Link>
-      {" "}for parking, a map, and how to get here.</p>
+      {" "}for parking, a map, and how to get here. Coming from Broward? See our guide to <Link href="/ketamine-therapy-fort-lauderdale" className="text-[#C9A66B] font-semibold hover:underline">ketamine therapy near Fort Lauderdale</Link>.</p>
     </div>
     <h2 className="text-2xl md:text-3xl font-bold text-[#0B1D36] mt-14 mb-5">Conditions people often ask about</h2>
     <div className="text-[#444] space-y-5 text-lg leading-relaxed">

@@ -12,7 +12,7 @@ export default function KetamineInfusionNearMePage() {
  {/* HERO */}
 <section className="bg-[#0B1D36] text-white py-20 px-6 text-center">
   <p className="text-[#C9A66B] font-semibold tracking-wide mb-3">AVENTURA • SOUTH FLORIDA</p>
-  <h1 className="text-3xl md:text-5xl font-bold mb-6">Ketamine Infusion Near Me: Aventura Clinic Serving North Miami and Miami</h1>
+  <h1 className="text-3xl md:text-5xl font-bold mb-6">Ketamine Infusion Near Me: Aventura Clinic, Address, and Parking</h1>
   <p className="text-lg md:text-xl text-white/80 max-w-3xl mx-auto mb-6">
     Fully guided IV sessions at our locally owned clinic. Convenient for patients from North Miami Beach, Miami, and Fort Lauderdale.
   </p>
@@ -22,7 +22,7 @@ export default function KetamineInfusionNearMePage() {
 <section id="main-content" className="py-16 px-6 bg-white">
   <div className="max-w-3xl mx-auto prose prose-lg text-[#444]">
     <p>
-      If you searched “ketamine infusion near me” or “ketamine near me” from North Miami, Miami, or Fort Lauderdale, our clinic is in Aventura. Rewired Ketamine is locally owned and offers fully guided IV ketamine sessions in a private treatment room. Fully guided sessions are available.
+      If you searched “ketamine infusion near me” or “ketamine near me” from North Miami, Miami, or Fort Lauderdale, our clinic is in Aventura. Rewired Ketamine is locally owned and offers fully guided IV ketamine sessions in a private treatment room. Fully guided sessions are available. Learn more about our <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic in Aventura, serving Miami</Link>.
     </p>
 
     <h2>Exact address and parking</h2>
@@ -41,7 +41,7 @@ export default function KetamineInfusionNearMePage() {
 
     <h2>Who travels from nearby areas</h2>
     <p>
-      Patients regularly come from North Miami Beach, Miami, Sunny Isles, Hallandale, and Fort Lauderdale. The Aventura location is a short drive for many people searching “ketamine infusion near me” in the Miami metro.
+      Patients regularly come from North Miami Beach, Miami, Sunny Isles, Hallandale, and Fort Lauderdale. The Aventura location is a short drive for many people searching “ketamine infusion near me” in the Miami metro. If you are coming from Broward, see our guide to <Link href="/ketamine-therapy-fort-lauderdale" className="text-[#C9A66B] font-semibold hover:underline">ketamine therapy near Fort Lauderdale</Link>.
     </p>
 
     <h2>What a typical visit looks like</h2>
