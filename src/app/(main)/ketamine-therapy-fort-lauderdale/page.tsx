@@ -11,9 +11,9 @@ import { SITE, CLINIC_REF } from "@/data/medical-review";
 
 const PATH = "/ketamine-therapy-fort-lauderdale";
 const URL = `${SITE}${PATH}`;
-const TITLE = "Ketamine Therapy for Fort Lauderdale & Broward | IV & Spravato in Aventura";
+const TITLE = "Ketamine Therapy Near Fort Lauderdale | Aventura Clinic";
 const DESCRIPTION =
-  "Looking for ketamine therapy in Fort Lauderdale or Broward? Our clinic is in Aventura, just south of the county line — not a Fort Lauderdale office. IV ketamine and Spravato, a free consultation, and Spanish-speaking care.";
+  "Ketamine therapy for Fort Lauderdale and Broward at our Aventura clinic, right at the county line. IV ketamine and Spravato, a free consultation, and Spanish-speaking care.";
 const OG_IMAGE = {
   url: `${SITE}/og/og-home.png`,
   width: 1200,
@@ -22,7 +22,7 @@ const OG_IMAGE = {
 };
 
 export const metadata: Metadata = {
-  title: { absolute: `${TITLE} | Rewired` },
+  title: { absolute: `${TITLE} | Rewired Ketamine` },
   description: DESCRIPTION,
   openGraph: {
     title: TITLE,
@@ -46,8 +46,8 @@ export const metadata: Metadata = {
 
 const FAQ: { q: string; a: string }[] = [
   {
-    q: "Do you have a ketamine clinic in Fort Lauderdale?",
-    a: "No. We have one office, in Aventura, at 2820 NE 214th St, Suite 1002 — just south of the Broward County line, in the northeast corner of Miami-Dade. We regularly see people who live in Fort Lauderdale, Hollywood, Hallandale Beach, Pembroke Pines, Pompano Beach, and other parts of Broward. We do not have a second office in Fort Lauderdale.",
+    q: "Where is your clinic, and how close is it to Fort Lauderdale?",
+    a: "Our clinic is in Aventura, at 2820 NE 214th St, Suite 1002, right at the Broward County line in the northeast corner of Miami-Dade. It is an easy drive from Fort Lauderdale, Hollywood, and Hallandale Beach, and we regularly see people from Pembroke Pines, Pompano Beach, and other parts of Broward as well.",
   },
   {
     q: "How do I get to your office from Fort Lauderdale, Hollywood, or Hallandale?",
@@ -109,7 +109,7 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE },
-        { "@type": "ListItem", position: 2, name: "Ketamine Therapy for Fort Lauderdale & Broward", item: URL },
+        { "@type": "ListItem", position: 2, name: "Ketamine Therapy Near Fort Lauderdale", item: URL },
       ],
     },
     {
@@ -142,9 +142,9 @@ export default function KetamineTherapyFortLauderdalePage() {
             Ketamine Therapy for Fort Lauderdale and Broward, at Our Clinic in Aventura
           </h1>
           <p className="text-lg text-white/85 max-w-2xl mx-auto leading-relaxed mb-8">
-            We don’t have an office in Fort Lauderdale. People from Hallandale, Hollywood, Fort Lauderdale, and the rest
-            of Broward come to our Aventura clinic for in-person IV ketamine and Spravato — care that may help with
-            treatment-resistant depression, anxiety, PTSD, and chronic pain.
+            Our clinic is in Aventura, right at the Broward line, an easy drive from Fort Lauderdale, Hollywood, and
+            Hallandale Beach. People from across Broward come here for in-person IV ketamine and Spravato — care that
+            may help with treatment-resistant depression, anxiety, PTSD, and chronic pain.
           </p>
           <div className="w-full max-w-sm mx-auto flex flex-col gap-3">
             <Link
@@ -204,13 +204,12 @@ export default function KetamineTherapyFortLauderdalePage() {
 
         <section className="py-16 px-6 bg-white" aria-labelledby="where-heading">
           <div className="max-w-3xl mx-auto">
-            <h2 id="where-heading" className={H2}>One clinic, just south of the Broward line</h2>
+            <h2 id="where-heading" className={H2}>Our clinic is in Aventura, right at the Broward line</h2>
             <div className={BODY}>
               <p>
-                Rewired Ketamine is in Aventura, in the northeast corner of Miami-Dade County, immediately south of
-                Broward. The county line runs between Aventura and Hallandale Beach, so this is not a long trip across
-                the metro for many people in southern Broward — and it is also not a Fort Lauderdale office. We have a
-                single, locally owned clinic, and you can see the building and a map on our{" "}
+                Our clinic is in Aventura, right at the Broward line, in the northeast corner of Miami-Dade County. The
+                county line runs between Aventura and Hallandale Beach, so for many people in southern Broward it is an
+                easy drive. You can see the building and a map on our{" "}
                 <Link href="/location" className={A}>location page</Link>.
               </p>
               <p>

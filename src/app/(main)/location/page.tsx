@@ -123,10 +123,10 @@ export default function LocationPage() {
     </h2>
     <div className="text-[#555] text-lg leading-relaxed space-y-5">
       <p>
-        We do not have a Fort Lauderdale office. Our only clinic is in Aventura, just south of the Broward County line,
-        next to Hallandale Beach. People regularly travel to us from Hallandale, Hollywood, Fort Lauderdale, Pembroke
-        Pines, Pompano Beach, Deerfield Beach, and other parts of Broward. Travel time varies with where you start and
-        with traffic, and you will need someone to drive you home after each session.
+        Our clinic is in Aventura, right at the Broward County line, next to Hallandale Beach. It is an easy drive from
+        Fort Lauderdale, Hollywood, and Hallandale Beach, and people also come to us from Pembroke Pines, Pompano Beach,
+        Deerfield Beach, and other parts of Broward. Travel time varies with where you start and with traffic, and you
+        will need someone to drive you home after each session.
       </p>
       <p>
         For drive guidance, IV ketamine versus Spravato, cost, and what a first visit looks like, read our{" "}
