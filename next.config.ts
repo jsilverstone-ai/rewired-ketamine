@@ -165,6 +165,29 @@ const OLD_URLS: Array<[string, string]> = [
   ["/ketamine-infusion-therapy-for-migraines-is-it-effective", "/content/blog/ketamine-for-migraines-and-chronic-headaches"],
   ["/migraine-and-mental-health-is-there-a-connection", "/content/blog/migraine-and-mental-health-connection"],
   ["/how-does-ketamine-therapy-work-inside-rewired-ketamines-breakthrough-treatment-mechanisms", "/content/blog/how-does-ketamine-therapy-work"],
+  // Root-level WordPress blog URLs still 404ing in Search Console (Dec 7, 2026).
+  // Casino, LinkedIn, numeric, and wp-content junk is left as 404 on purpose.
+  // Destinations are final 200 pages (no hop through a /content/blog/ merge).
+  ["/what-conditions-can-ketamine-therapy-help-treat", "/content/blog/what-conditions-can-ketamine-therapy-help-treat"],
+  ["/is-ketamine-therapy-right-for-you", "/content/blog/is-ketamine-therapy-right-for-you"],
+  ["/what-makes-a-ketamine-clinic-trustworthy", "/content/blog/what-makes-a-ketamine-clinic-trustworthy"],
+  ["/is-ketamine-therapy-safe-for-long-term-ptsd-management", "/content/blog/is-ketamine-therapy-safe-for-long-term-ptsd-management"],
+  ["/how-ketamine-clinics-treat-treatment-resistant-depression", "/content/blog/how-ketamine-clinics-treat-treatment-resistant-depression"],
+  ["/what-makes-ketamine-different-from-other-depression-treatments", "/content/blog/how-ketamine-therapy-differs-from-traditional-antidepressants"],
+  ["/is-ketamine-infusion-a-new-option-for-migraine-treatment", "/content/blog/ketamine-for-migraines-and-chronic-headaches"],
+  ["/what-happens-during-your-first-visit-to-a-ketamine-clinic", "/content/blog/what-to-expect-during-your-first-ketamine-session"],
+  ["/how-many-ketamine-sessions-are-needed-for-depression-relief", "/content/blog/how-many-ketamine-sessions-do-most-people-need"],
+  ["/what-does-ketamine-therapy-feel-like-a-guide-for-first-timers", "/content/blog/what-does-ketamine-therapy-feel-like"],
+  ["/is-ketamine-therapy-different-from-traditional-therapy", "/content/blog/what-makes-ketamine-therapy-different-from-traditional-talk-therapy"],
+  ["/can-ketamine-help-reduce-suicidal-thoughts", "/treatments/depression"],
+  ["/signs-you-may-need-ketamine-therapy-for-depression", "/content/blog/who-may-be-a-good-candidate-for-ketamine-therapy"],
+  ["/breaking-the-cycle-of-depression-with-ketamine-treatment-in-florida", "/content/blog/why-ketamine-is-a-breakthrough-in-depression-treatment"],
+  ["/how-ketamine-therapy-restores-hope-for-those-struggling-with-ptsd", "/content/blog/can-ketamine-therapy-help-with-ptsd"],
+  ["/safety-protocols-at-ketamine-clinics-what-patients-should-know", "/services/ketamine-infusion"],
+  ["/safest-and-most-effective-iv-ketamine-treatment-available", "/content/blog/what-makes-a-ketamine-clinic-trustworthy"],
+  ["/the-role-of-ketamine-clinics-in-modern-mental-health-care", "/content/blog/what-makes-a-ketamine-clinic-trustworthy"],
+  ["/how-ketamine-clinics-differ-from-regular-mental-health-practices", "/content/blog/what-makes-a-ketamine-clinic-trustworthy"],
+  ["/why-more-people-are-turning-to-ketamine-therapy-for-mental-health", "/treatments"],
 ];
 
 // Thin template FAQ pages merged into the main page for the same topic.
