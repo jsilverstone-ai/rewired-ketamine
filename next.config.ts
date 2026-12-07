@@ -50,7 +50,6 @@ const OLD_URLS: Array<[string, string]> = [
   ["/surfside", "/location"],
   ["/fisher-island", "/location"],
   ["/hallandale-beach", "/location"],
-  ["/ketamine-therapy-fort-lauderdale", "/location"],
   ["/ketamine-clinic-florida", "/location"],
   ["/florida-ketamine-clinic", "/location"],
   // Old /conditions pages

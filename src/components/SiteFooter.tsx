@@ -22,6 +22,9 @@ const QUICK_LINKS = [
   { href: "/tools", label: "Free Screening Tools" },
   { href: "/tools/ketamine-cost-calculator", label: "Cost Calculator" },
   { href: "/#contact", label: "Contact" },
+  { href: "/ketamine-therapy-miami", label: "Ketamine Therapy in Miami" },
+  { href: "/ketamine-therapy-fort-lauderdale", label: "Ketamine Therapy in Fort Lauderdale" },
+  { href: "/location", label: "Location" },
   { href: "/#contact", label: "Free Consultation" },
   { href: "/privacy", label: "Privacy Policy" },
 ];
