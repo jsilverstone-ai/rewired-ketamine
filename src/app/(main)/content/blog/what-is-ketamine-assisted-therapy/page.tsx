@@ -63,9 +63,11 @@ export default function WhatIsKetamineAssistedTherapyPage() {
               As a locally owned practice, we focus on thoughtful, clinically supervised care. Every session is monitored, and plans are individualized based on each person’s needs and response.
             </p>
             <p>
-              Rewired Ketamine is a locally owned{" "}
-              <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic serving Miami</Link>
-              {" "}from our office in Aventura. We also see people from Fort Lauderdale and the rest of South Florida. Parking, a map, and arrival instructions are on our{" "}
+              Rewired Ketamine offers{" "}
+              <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine therapy in Miami at our Aventura clinic</Link>
+              . We also see people from Fort Lauderdale and the rest of South Florida. For a plain-language overview of IV ketamine, Spravato, cost, and a first visit, read our{" "}
+              <Link href="/ketamine-therapy-miami" className="text-[#C9A66B] font-semibold hover:underline">guide to ketamine therapy in Miami</Link>
+              . Parking, a map, and arrival instructions are on our{" "}
               <Link href="/location" className="text-[#C9A66B] font-semibold hover:underline">location page</Link>.
             </p>
           </div>

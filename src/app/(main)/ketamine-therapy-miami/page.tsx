@@ -233,6 +233,11 @@ export default function KetamineTherapyMiamiPage() {
                 Brickell and Downtown Miami are a longer drive. Travel time depends on where you start and on traffic,
                 so if distance is a concern, call or text us and we’ll talk through what the visits would look like.
               </p>
+              <p>
+                If you live in Broward — Hallandale Beach, Hollywood, Fort Lauderdale, Pembroke Pines, or farther north
+                — see our guide to{" "}
+                <Link href="/ketamine-therapy-fort-lauderdale" className={A}>ketamine therapy for Fort Lauderdale and Broward</Link>.
+              </p>
             </div>
           </div>
         </section>
