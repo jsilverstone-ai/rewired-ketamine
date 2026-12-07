@@ -4,7 +4,7 @@ import { CallLink, TextLink } from "@/components/ClinicContact";
 /**
  * Mobile-only sticky Call / Text / Free Consultation bar (English).
  * Same look as the bar on the homepage; use on pages that do not already have one.
- * Pages that include it should add `pb-24 lg:pb-0` to their wrapper so it never covers content.
+ * Pages that include it should add bottom padding on small screens so content clears the bar. Use `pb-60 lg:pb-0` when Dr. Agon is also on the page (bar + launcher clearance); `pb-24 lg:pb-0` is enough for the bar alone.
  */
 export default function StickyContactBar() {
   return (

@@ -98,6 +98,23 @@ export function DragonIcon({ size = 64, className }: { size?: number; className?
   );
 }
 
+/** Tiny gold/orange flame for the launcher puff. Decorative only. */
+function FlamePuff({ puffing }: { puffing: boolean }) {
+  return (
+    <svg
+      viewBox="0 0 32 40"
+      role="presentation"
+      aria-hidden="true"
+      focusable="false"
+      className={`agon-flame ${puffing ? "is-puffing" : ""}`}
+    >
+      <path d="M16 38 C7 28 8 16 16 2 C24 16 25 28 16 38 Z" fill="#E39B2E" />
+      <path d="M16 34 C10 26 11 18 16 8 C21 18 22 26 16 34 Z" fill="#F4C56A" />
+      <path d="M16 28 C13 23 13.5 19 16 14 C18.5 19 19 23 16 28 Z" fill="#FBE7B0" />
+    </svg>
+  );
+}
+
 type Option = { value: string; label: string };
 type Question = { id: string; prompt: string; hint?: string; options: Option[] };
 
@@ -237,6 +254,8 @@ export default function GuideDragon() {
   const [step, setStep] = useState(-1); // -1 intro, 0..n-1 questions, n result
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [bubbleVisible, setBubbleVisible] = useState(true);
+  const [puffing, setPuffing] = useState(false);
+  const puffCountRef = useRef(0);
 
   const dialogRef = useRef<HTMLDivElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -308,6 +327,49 @@ export default function GuideDragon() {
     if (open) headingRef.current?.focus();
   }, [open, step]);
 
+
+  // Cute flame puff on the launcher: first at ~3s, then every 10–12s, at most 4 times.
+  // Fully skipped when the visitor prefers reduced motion.
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    let cancelled = false;
+    const timers: ReturnType<typeof setTimeout>[] = [];
+    const MAX_PUFFS = 4;
+    const PUFF_MS = 1150;
+
+    function puff() {
+      if (cancelled || puffCountRef.current >= MAX_PUFFS) return;
+      puffCountRef.current += 1;
+      setPuffing(true);
+      timers.push(
+        setTimeout(() => {
+          if (!cancelled) setPuffing(false);
+        }, PUFF_MS),
+      );
+    }
+
+    function schedule(delay: number) {
+      timers.push(
+        setTimeout(() => {
+          if (cancelled || puffCountRef.current >= MAX_PUFFS) return;
+          puff();
+          if (puffCountRef.current < MAX_PUFFS) {
+            schedule(10000 + Math.random() * 2000);
+          }
+        }, delay),
+      );
+    }
+
+    schedule(3000);
+
+    return () => {
+      cancelled = true;
+      timers.forEach(clearTimeout);
+    };
+  }, []);
+
   const progress = question ? `Question ${step + 1} of ${total}` : null;
 
   return (
@@ -319,7 +381,7 @@ export default function GuideDragon() {
       {!open && (
         <div className="fixed right-3 bottom-[7.25rem] lg:bottom-6 lg:right-6 z-40 flex items-end gap-2 max-w-[calc(100vw-1.5rem)] pointer-events-none">
           {bubbleVisible && (
-            <div className="pointer-events-auto relative bg-white border border-[#e6e0d6] shadow-md rounded-2xl px-4 py-3 w-[11.5rem] sm:w-[15rem] text-sm text-[#0B1D36] leading-snug">
+            <div className="pointer-events-auto relative bg-white border border-[#e6e0d6] shadow-md rounded-2xl px-4 py-3 w-[12.25rem] sm:w-[16.5rem] text-sm text-[#0B1D36] leading-snug">
               <button
                 type="button"
                 onClick={() => setBubbleVisible(false)}
@@ -328,13 +390,16 @@ export default function GuideDragon() {
               >
                 <span aria-hidden="true">×</span>
               </button>
-              <p className="font-semibold pr-1">Hi! I’ll be your personal guide!</p>
+              <p className="font-semibold pr-1 sm:hidden">Take my 1-minute quiz, and I’ll guide you!</p>
+              <p className="font-semibold pr-1 hidden sm:block">
+                Hi, I’m Dr. Agon! Take my 1-minute quiz, and I’ll guide you.
+              </p>
               <button
                 type="button"
                 onClick={openGuide}
                 className="mt-2.5 w-full bg-[#C9A66B] text-[#0B1D36] py-2 px-3 text-sm font-semibold"
               >
-                Click here
+                Start the quiz
               </button>
             </div>
           )}
@@ -342,11 +407,20 @@ export default function GuideDragon() {
             type="button"
             onClick={openGuide}
             aria-haspopup="dialog"
-            aria-label="Open the guide with Dr. Agon. Hi! I’ll be your personal guide. Click here for a short self-check."
-            className="pointer-events-auto rio-wave flex items-center justify-center rounded-full bg-[#0B1D36] shadow-lg border-2 border-[#C9A66B] p-1.5 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A66B]"
+            aria-label="Open the guide with Dr. Agon. Take my 1-minute quiz, and I’ll guide you. Start the quiz."
+            className="pointer-events-auto rio-wave relative overflow-visible flex items-center justify-center rounded-full bg-[#0B1D36] shadow-lg border-2 border-[#C9A66B] p-1.5 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A66B]"
           >
-            <DragonIcon size={72} className="w-16 h-16 lg:w-[4.5rem] lg:h-[4.5rem]" />
-            <span className="sr-only">Dr. Agon, your guide. Click here.</span>
+            <span className="relative inline-flex overflow-visible">
+              <DragonIcon size={72} className="w-16 h-16 lg:w-[4.5rem] lg:h-[4.5rem]" />
+              {/* Flame sits at the mouth and puffs up and to the right, away from the bubble (left) and the sticky bar (below). */}
+              <span
+                className="absolute pointer-events-none"
+                style={{ left: "48%", top: "42%" }}
+              >
+                <FlamePuff puffing={puffing} />
+              </span>
+            </span>
+            <span className="sr-only">Dr. Agon, your guide. Start the quiz.</span>
           </button>
         </div>
       )}
