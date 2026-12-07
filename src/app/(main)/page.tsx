@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Home from "./HomeClient";
 
-const TITLE = "Ketamine Therapy in Miami & Aventura | IV & Spravato | Rewired";
+const TITLE = "Ketamine Therapy in Miami & Aventura | Rewired Ketamine";
 const DESCRIPTION =
   "Fully guided IV ketamine and Spravato at our Aventura clinic in northeast Miami-Dade. Care that may help with treatment-resistant depression, anxiety, PTSD, and chronic pain. Spanish-speaking staff. Free consultation.";
 const OG_IMAGE = {
