@@ -135,7 +135,7 @@ export default function KetamineTherapyMiamiPage() {
   return (
     <>
       <JsonLd data={jsonLd} />
-      <main className="min-h-screen bg-[#F8F5F0] text-[#1a1a1a] pb-24 lg:pb-0">
+      <main className="min-h-screen bg-[#F8F5F0] text-[#1a1a1a] pb-60 lg:pb-0">
         <SiteHeader />
 
         {/* Hero */}
@@ -395,14 +395,14 @@ export default function KetamineTherapyMiamiPage() {
         <section className="py-16 px-6" aria-labelledby="guide-heading">
           <div className="max-w-3xl mx-auto text-center">
             <h2 id="guide-heading" className="font-serif text-3xl font-bold text-[#0B1D36] mb-4">
-              Not sure where to start? Dr. Agon can walk you through it.
+              Not sure where to start? Take Dr. Agon’s 1-minute quiz.
             </h2>
             <p className="text-[#444] text-lg leading-relaxed mb-6">
-              Four short questions to help you think about what to ask. It’s educational, not a diagnosis, and your
+              Take Dr. Agon’s 1-minute quiz — four short questions to help you think about what to ask. It’s educational, not a diagnosis, and your
               answers aren’t saved.
             </p>
             <OpenGuideButton className="inline-block bg-[#0B1D36] text-white px-6 py-3 text-sm font-semibold">
-              Take the 1-minute guided self-check
+              Start the quiz
             </OpenGuideButton>
           </div>
         </section>

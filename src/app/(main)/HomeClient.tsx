@@ -15,7 +15,7 @@ const pathname = usePathname();
 
 
   return (
-   <main className="min-h-screen bg-[#F6F1E8] text-[#1a1a1a] pb-24 lg:pb-0">
+   <main className="min-h-screen bg-[#F6F1E8] text-[#1a1a1a] pb-60 lg:pb-0">
 {/* LocalBusiness Schema for SEO */}
 <script
   type="application/ld+json"
@@ -493,7 +493,7 @@ const pathname = usePathname();
 </section>
 
 {/* ===== GOOGLE REVIEWS ===== */}
-<section className="py-20 px-6 bg-white" aria-labelledby="google-reviews-heading">
+<section className="pt-20 px-6 pb-60 lg:pb-20 bg-white" aria-labelledby="google-reviews-heading">
   <div className="max-w-6xl mx-auto">
     <div className="text-center mb-10">
       <h2 id="google-reviews-heading" className="font-serif text-3xl md:text-4xl font-bold text-[#0B1D36] mb-4">
