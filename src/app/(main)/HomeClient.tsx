@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import HeardAboutUsField from "@/components/HeardAboutUsField";
 import Link from "next/link";
 import Script from "next/script";
 import { useState } from "react";
@@ -586,6 +587,8 @@ const pathname = usePathname();
                 placeholder="you@example.com"
               />
             </div>
+
+            <HeardAboutUsField lang="en" />
 
             <div className="mb-6">
               <label className="flex items-start gap-3 cursor-pointer">
