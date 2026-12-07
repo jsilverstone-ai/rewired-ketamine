@@ -243,6 +243,13 @@ export default function KetamineTherapyMiamiPage() {
                 — see our guide to{" "}
                 <Link href="/ketamine-therapy-fort-lauderdale" className={A}>ketamine therapy for Fort Lauderdale and Broward</Link>.
               </p>
+              <p>
+                We also have local pages with directions and parking notes for{" "}
+                <Link href="/ketamine-therapy-north-miami-beach" className={A}>North Miami Beach</Link>,{" "}
+                <Link href="/ketamine-therapy-sunny-isles-beach" className={A}>Sunny Isles Beach</Link>,{" "}
+                <Link href="/ketamine-therapy-hallandale-beach" className={A}>Hallandale Beach</Link>, and{" "}
+                <Link href="/ketamine-therapy-hollywood" className={A}>Hollywood</Link>.
+              </p>
             </div>
           </div>
         </section>

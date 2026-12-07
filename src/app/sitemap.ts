@@ -118,6 +118,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // English-only landing page (no Spanish twin, so no hreflang pair)
     { url: `${baseUrl}/ketamine-therapy-miami`, lastModified: new Date("2026-12-04"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/ketamine-therapy-fort-lauderdale`, lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.9 },
+    // Local area pages (EN + ES twins, added 2026-12-07)
+    { url: `${baseUrl}/ketamine-therapy-north-miami-beach`, lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/es/ketamine-therapy-north-miami-beach`, lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/ketamine-therapy-sunny-isles-beach`, lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/es/ketamine-therapy-sunny-isles-beach`, lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/ketamine-therapy-hallandale-beach`, lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/es/ketamine-therapy-hallandale-beach`, lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/ketamine-therapy-hollywood`, lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/es/ketamine-therapy-hollywood`, lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.8 },
+    // "How to choose a ketamine clinic in South Florida" guide (EN + ES)
+    { url: `${baseUrl}/how-to-choose-a-ketamine-clinic-in-south-florida`, lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.7 },
+    { url: `${baseUrl}/es/how-to-choose-a-ketamine-clinic-in-south-florida`, lastModified: new Date("2026-12-07"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/location`, lastModified, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/es/location`, lastModified, changeFrequency: "monthly", priority: 0.9 },
     { url: `${baseUrl}/faq`, lastModified, changeFrequency: "monthly", priority: 0.6 },

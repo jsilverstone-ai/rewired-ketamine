@@ -253,6 +253,11 @@ export default function KetamineTherapyFortLauderdalePage() {
                 is the better starting point. Either way, plan a ride home after every visit — you should not drive
                 yourself.
               </p>
+              <p>
+                If you are coming from Hollywood or Hallandale Beach, our local pages cover routes and landmarks for{" "}
+                <Link href="/ketamine-therapy-hollywood" className={A}>Hollywood</Link> and{" "}
+                <Link href="/ketamine-therapy-hallandale-beach" className={A}>Hallandale Beach</Link>.
+              </p>
             </div>
           </div>
         </section>

@@ -22,6 +22,11 @@ const QUICK_LINKS = [
   { href: "/es/tools", label: "Pruebas Gratuitas" },
   { href: "/es/tools/ketamine-cost-calculator", label: "Calculadora de Costos" },
   { href: "/es#contact", label: "Contacto" },
+  { href: "/es/ketamine-therapy-north-miami-beach", label: "Terapia de ketamina cerca de North Miami Beach" },
+  { href: "/es/ketamine-therapy-sunny-isles-beach", label: "Terapia de ketamina cerca de Sunny Isles Beach" },
+  { href: "/es/ketamine-therapy-hallandale-beach", label: "Terapia de ketamina cerca de Hallandale Beach" },
+  { href: "/es/ketamine-therapy-hollywood", label: "Terapia de ketamina cerca de Hollywood, FL" },
+  { href: "/es/how-to-choose-a-ketamine-clinic-in-south-florida", label: "Cómo elegir una clínica de ketamina" },
   { href: "/es#contact", label: "Consulta Gratuita" },
   { href: "/es/privacy", label: "Aviso de privacidad" },
 ];
