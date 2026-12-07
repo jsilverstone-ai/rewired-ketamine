@@ -10,7 +10,7 @@ import {
 } from "@/data/medical-review";
 
 /**
- * "Medically reviewed by ..." strip rendered by the shared site headers (SiteHeader / SiteHeaderEs)
+ * "Reviewed by ..." strip rendered by the shared site headers (SiteHeader / SiteHeaderEs)
  * on treatment pages and blog posts only. Name, role and date come from src/data/medical-review.ts.
  */
 export default function MedicalDirectorByline({ lang }: { lang: "en" | "es" }) {
@@ -20,7 +20,7 @@ export default function MedicalDirectorByline({ lang }: { lang: "en" | "es" }) {
   return (
     <div className="bg-[#F8F5F0] border-b border-[#e6dfd2]">
       <p className="max-w-5xl mx-auto px-6 py-2 text-xs sm:text-sm text-[#444] text-center">
-        {es ? "Revisado médicamente por " : "Medically reviewed by "}
+        {es ? "Revisado por " : "Reviewed by "}
         <Link href={es ? "/es/providers" : "/providers"} className="font-semibold text-[#0B1D36] hover:text-[#C9A66B]">
           {MEDICAL_DIRECTOR.name}
         </Link>

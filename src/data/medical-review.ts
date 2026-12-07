@@ -33,7 +33,7 @@ export type Source = { label: string; href: string; site: string };
 // change the providers page first, then mirror it.
 // ---------------------------------------------------------------------------
 
-/** Byline shown on treatment pages and blog posts (site header strip). */
+/** Byline shown on treatment pages and blog posts (site header strip). Wording is "Reviewed by" / "Revisado por", not "Medically reviewed by". */
 export const MEDICAL_DIRECTOR = {
   name: "Jacob Silverstone, DPM",
   roleEn: "Medical Director",
