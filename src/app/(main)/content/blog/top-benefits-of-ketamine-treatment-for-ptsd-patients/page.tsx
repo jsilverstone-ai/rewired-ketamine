@@ -24,7 +24,7 @@ export default function KetamineBenefitsPTSDPatientsPage() {
   <div className="max-w-3xl mx-auto">
     <div className="text-[#444] space-y-6 text-lg leading-relaxed">
       <p>Some people explore ketamine when traditional approaches have not provided enough relief. Possible benefits people discuss include a different pathway than many standard medications, a monitored session setting, and the chance to pair treatment with integration or therapy.</p>
-      <p>None of this is a guarantee. Read more on our <Link href="/treatments/ptsd" className="text-[#C9A66B] hover:underline">PTSD treatment page</Link>.</p>
+      <p>None of this is a guarantee. Read more on our <Link href="/treatments/ptsd" className="text-[#C9A66B] hover:underline">PTSD treatment page</Link>, or learn about our <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic in Aventura, serving Miami</Link>.</p>
     </div>
     <h2 className="font-serif text-2xl md:text-3xl font-bold text-[#0B1D36] mt-14 mb-5">What we can say carefully</h2>
     <div className="text-[#444] space-y-5 text-lg leading-relaxed">

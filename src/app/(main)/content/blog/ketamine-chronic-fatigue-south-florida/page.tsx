@@ -56,7 +56,7 @@ export default function KetamineChronicFatiguePage() {
 
           <h2 className="text-2xl font-bold text-[#0B1D36] mt-12 mb-4">Local Care in South Florida</h2>
           <p className="text-[#555] leading-relaxed mb-6">
-            Rewired Ketamine is a locally owned clinic serving Aventura, Miami, Fort Lauderdale, and the greater South Florida community. We offer fully guided sessions when desired, and we speak Spanish.
+            Rewired Ketamine is a locally owned clinic serving Aventura, Miami, Fort Lauderdale, and the greater South Florida community. We offer fully guided sessions when desired, and we speak Spanish. Coming from Broward? See our guide to <Link href="/ketamine-therapy-fort-lauderdale" className="text-[#C9A66B] font-semibold hover:underline">ketamine therapy near Fort Lauderdale</Link>, or learn about our <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic in Aventura, serving Miami</Link>.
           </p>
           <p className="text-[#555] leading-relaxed mb-10">
             If you are looking for ketamine treatment in Florida and want to understand whether it may be appropriate for you, we invite you to start with a free consultation. There is no pressure — just a clear, compassionate conversation about your options.

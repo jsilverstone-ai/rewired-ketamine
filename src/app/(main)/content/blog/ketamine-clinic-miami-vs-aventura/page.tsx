@@ -13,7 +13,7 @@ export default function KetamineClinicMiamiVsAventuraPage() {
   <div className="max-w-4xl mx-auto text-center">
     <p className="text-[#C9A66B] font-semibold tracking-widest uppercase text-sm mb-4">Aventura • South Florida</p>
     <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-      Ketamine Clinic in Miami vs Aventura: How to Choose a Local Provider
+      How to Choose a Local Ketamine Provider: Is Aventura the Right Drive?
     </h1>
     <p className="text-xl text-white/85 max-w-2xl mx-auto mb-8">
       Most “ketamine miami” searches mean the metro area. Here is how to decide whether an Aventura clinic is the right local fit.
@@ -35,7 +35,7 @@ export default function KetamineClinicMiamiVsAventuraPage() {
         <Link href="/ketamine-therapy-miami" className="text-[#C9A66B] font-semibold hover:underline">guide to ketamine therapy in Miami</Link>.
       </p>
       <p>
-  We are a locally owned <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic south florida</Link> serving Aventura, Miami, and Fort Lauderdale.
+  We are a locally owned <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic south florida</Link> serving Aventura, Miami, and Fort Lauderdale. If you are coming from Broward, see our guide to <Link href="/ketamine-therapy-fort-lauderdale" className="text-[#C9A66B] font-semibold hover:underline">ketamine therapy near Fort Lauderdale</Link>.
 </p>
     </div>
 

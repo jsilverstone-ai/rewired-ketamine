@@ -11,7 +11,7 @@ export default function IVKetamineCostPage() {
       {/* HERO */}
       <section className="bg-[#0B1D36] text-white py-20 px-6 text-center">
         <p className="text-[#C9A66B] font-semibold tracking-wide mb-3">AVENTURA • SOUTH FLORIDA</p>
-        <h1 className="text-3xl md:text-5xl font-bold mb-6">What Does a Full Course of IV Ketamine Cost in Aventura and Miami?</h1>
+        <h1 className="text-3xl md:text-5xl font-bold mb-6">What Does a Full Course of IV Ketamine Cost in Aventura?</h1>
         <p className="text-lg md:text-xl text-white/80 max-w-3xl mx-auto mb-6">
           See real package pricing and what is included at our locally owned clinic. Fully guided sessions available.
         </p>
@@ -43,7 +43,7 @@ export default function IVKetamineCostPage() {
             Rewired publishes its pricing openly because the goal is for people to compare total care, not just the sticker price of one infusion. If you are looking at both local IV options and national at-home programs, the practical difference is usually the setting and the level of in-person clinical presence. Both approaches exist for a reason. The right fit depends on what you need during the session itself.
           </p>
           <p>
-            You can see the current package pricing and what is included on the <Link href="/services/ketamine-therapy-cost" className="text-[#C9A66B] font-semibold hover:underline">cost page</Link>, or schedule a free consultation to walk through which option matches your situation. Patients from Miami, Fort Lauderdale, and South Florida are welcome. ¡Hablamos Español!
+            You can see the current package pricing and what is included on the <Link href="/services/ketamine-therapy-cost" className="text-[#C9A66B] font-semibold hover:underline">cost page</Link>, or schedule a free consultation to walk through which option matches your situation. Patients from Miami, Fort Lauderdale, and South Florida are welcome at our <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">ketamine clinic in Aventura, serving Miami</Link>. Coming from Broward? See our guide to <Link href="/ketamine-therapy-fort-lauderdale" className="text-[#C9A66B] font-semibold hover:underline">ketamine therapy near Fort Lauderdale</Link>. ¡Hablamos Español!
           </p>
           <div className="mt-10 text-center">
             <Link href="/#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-bold px-8 py-4 rounded hover:bg-[#0B1D36] hover:text-white transition">Book a Free Consult</Link>

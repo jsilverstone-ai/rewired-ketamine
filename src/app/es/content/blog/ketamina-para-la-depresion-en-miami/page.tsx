@@ -31,7 +31,7 @@ export default function Page() {
         Cada semana platicamos con personas de Miami, Hialeah, North Miami y Fort Lauderdale que llevan años con depresión, que ya
         probaron uno, dos o tres antidepresivos, y que buscan información sobre la ketamina en español. Lo que encuentran casi
         siempre está en inglés o suena a publicidad. Por eso escribimos esta guía: para explicarle, sin rodeos y sin promesas,
-        qué es la terapia con ketamina, para quién puede ser una opción y cómo es el proceso en nuestra clínica de Aventura.
+        qué es la terapia con ketamina, para quién puede ser una opción y cómo es el proceso en nuestra <A href="/es">clínica de ketamina en Aventura, al servicio de Miami</A>.
       </P>
 
       <H2>Primero lo primero: la depresión es una condición médica</H2>

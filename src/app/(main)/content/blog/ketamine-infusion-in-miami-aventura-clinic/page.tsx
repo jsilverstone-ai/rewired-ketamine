@@ -13,7 +13,7 @@ export default function KetamineLongTermPTSDPage() {
   <div className="max-w-4xl mx-auto text-center">
     <p className="text-[#C9A66B] font-semibold tracking-widest uppercase text-sm mb-4">Aventura • South Florida</p>
     <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-      Ketamine Infusion in Miami: What Treatment Looks Like at Our Aventura Clinic
+      Ketamine Infusion: What Treatment Looks Like at Our Aventura Clinic
     </h1>
     <p className="text-xl text-white/85 max-w-2xl mx-auto mb-8">
       A straightforward look at IV ketamine infusion for Miami-area patients treated in Aventura.
@@ -70,7 +70,7 @@ export default function KetamineLongTermPTSDPage() {
     <div className="text-[#444] space-y-5 text-lg leading-relaxed">
       <p>
         2820 NE 214th Street, Suite 1002, Aventura, FL 33180. That is the clinic behind most of our ketamine infusion South Florida visits. Start at the{" "}
-        <Link href="/" className="text-[#C9A66B] hover:underline">homepage</Link> if you still need the broader clinic overview.
+        <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">our ketamine clinic in Aventura, serving Miami</Link> if you still need the broader clinic overview.
       </p>
     </div>
 
