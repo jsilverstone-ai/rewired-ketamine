@@ -99,14 +99,14 @@ export function DragonIcon({ size = 64, className }: { size?: number; className?
 }
 
 /** Tiny gold/orange flame for the launcher puff. Decorative only. */
-function FlamePuff({ puffing }: { puffing: boolean }) {
+function FlamePuff() {
   return (
     <svg
       viewBox="0 0 32 40"
       role="presentation"
       aria-hidden="true"
       focusable="false"
-      className={`agon-flame ${puffing ? "is-puffing" : ""}`}
+      className="agon-flame"
     >
       <path d="M16 38 C7 28 8 16 16 2 C24 16 25 28 16 38 Z" fill="#E39B2E" />
       <path d="M16 34 C10 26 11 18 16 8 C21 18 22 26 16 34 Z" fill="#F4C56A" />
@@ -254,8 +254,6 @@ export default function GuideDragon() {
   const [step, setStep] = useState(-1); // -1 intro, 0..n-1 questions, n result
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [bubbleVisible, setBubbleVisible] = useState(true);
-  const [puffing, setPuffing] = useState(false);
-  const puffCountRef = useRef(0);
 
   const dialogRef = useRef<HTMLDivElement>(null);
   const headingRef = useRef<HTMLHeadingElement>(null);
@@ -328,48 +326,6 @@ export default function GuideDragon() {
   }, [open, step]);
 
 
-  // Cute flame puff on the launcher: first at ~3s, then every 10–12s, at most 4 times.
-  // Fully skipped when the visitor prefers reduced motion.
-  useEffect(() => {
-    if (typeof window === "undefined") return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-    let cancelled = false;
-    const timers: ReturnType<typeof setTimeout>[] = [];
-    const MAX_PUFFS = 4;
-    const PUFF_MS = 1150;
-
-    function puff() {
-      if (cancelled || puffCountRef.current >= MAX_PUFFS) return;
-      puffCountRef.current += 1;
-      setPuffing(true);
-      timers.push(
-        setTimeout(() => {
-          if (!cancelled) setPuffing(false);
-        }, PUFF_MS),
-      );
-    }
-
-    function schedule(delay: number) {
-      timers.push(
-        setTimeout(() => {
-          if (cancelled || puffCountRef.current >= MAX_PUFFS) return;
-          puff();
-          if (puffCountRef.current < MAX_PUFFS) {
-            schedule(10000 + Math.random() * 2000);
-          }
-        }, delay),
-      );
-    }
-
-    schedule(3000);
-
-    return () => {
-      cancelled = true;
-      timers.forEach(clearTimeout);
-    };
-  }, []);
-
   const progress = question ? `Question ${step + 1} of ${total}` : null;
 
   return (
@@ -403,25 +359,25 @@ export default function GuideDragon() {
               </button>
             </div>
           )}
-          <button
-            type="button"
-            onClick={openGuide}
-            aria-haspopup="dialog"
-            aria-label="Open the guide with Dr. Agon. Take my 1-minute quiz, and I’ll guide you. Start the quiz."
-            className="pointer-events-auto rio-wave relative overflow-visible flex items-center justify-center rounded-full bg-[#0B1D36] shadow-lg border-2 border-[#C9A66B] p-1.5 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A66B]"
-          >
-            <span className="relative inline-flex overflow-visible">
+          <div className="pointer-events-auto rio-wave relative">
+            <button
+              type="button"
+              onClick={openGuide}
+              aria-haspopup="dialog"
+              aria-label="Open the guide with Dr. Agon. Take my 1-minute quiz, and I’ll guide you. Start the quiz."
+              className="flex items-center justify-center rounded-full bg-[#0B1D36] shadow-lg border-2 border-[#C9A66B] p-1.5 text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A66B]"
+            >
               <DragonIcon size={72} className="w-16 h-16 lg:w-[4.5rem] lg:h-[4.5rem]" />
-              {/* Flame sits at the mouth and puffs up and to the right, away from the bubble (left) and the sticky bar (below). */}
-              <span
-                className="absolute pointer-events-none"
-                style={{ left: "48%", top: "42%" }}
-              >
-                <FlamePuff puffing={puffing} />
-              </span>
+              <span className="sr-only">Dr. Agon, your guide. Start the quiz.</span>
+            </button>
+            {/* Flame is a sibling of the rounded button so it is not clipped. It sits at the mouth and puffs up and to the right, away from the bubble (left) and the sticky bar (below). */}
+            <span
+              className="absolute z-10 pointer-events-none"
+              style={{ left: "52%", top: "40%" }}
+            >
+              <FlamePuff />
             </span>
-            <span className="sr-only">Dr. Agon, your guide. Start the quiz.</span>
-          </button>
+          </div>
         </div>
       )}
 
