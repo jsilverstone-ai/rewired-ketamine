@@ -198,7 +198,7 @@ function EnglishBody() {
 
       <h2 className={H2}>Reviews widget</h2>
       <p className={P}>
-        The Spanish homepage loads an Elfsight reviews widget. Widget providers
+        The English and Spanish homepages load an Elfsight reviews widget. Widget providers
         like Elfsight generally collect technical or usage data, and may set cookies, so
         the widget can load and display reviews. See{" "}
         <PolicyLink href={ELFSIGHT_PRIVACY}>Elfsight’s privacy policy</PolicyLink>.
@@ -463,7 +463,7 @@ function SpanishBody() {
 
       <h2 className={H2}>Widget de reseñas</h2>
       <p className={P}>
-        La página de inicio en español carga un widget de reseñas de
+        Las páginas de inicio en inglés y en español cargan un widget de reseñas de
         Elfsight. Los proveedores de widgets como Elfsight suelen recopilar datos técnicos
         o de uso, y pueden establecer cookies, para que el widget pueda cargarse y mostrar
         las reseñas. Consulte la{" "}

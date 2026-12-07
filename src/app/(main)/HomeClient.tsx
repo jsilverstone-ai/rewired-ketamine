@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import Script from "next/script";
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 import SiteHeader from "@/components/SiteHeader";
@@ -490,6 +491,42 @@ const pathname = usePathname();
     </p>
   </div>
 </section>
+
+{/* ===== GOOGLE REVIEWS ===== */}
+<section className="py-20 px-6 bg-white" aria-labelledby="google-reviews-heading">
+  <div className="max-w-6xl mx-auto">
+    <div className="text-center mb-10">
+      <h2 id="google-reviews-heading" className="font-serif text-3xl md:text-4xl font-bold text-[#0B1D36] mb-4">
+        What patients say on Google
+      </h2>
+    </div>
+
+    {/* Same Elfsight Google Reviews widget as before PR #12 (app ID 00d35db3-…). Lazy-loaded: Next.js Script after the page is idle, plus Elfsight first-activity lazy init. No review filter is configured. */}
+    <Script src="https://elfsightcdn.com/platform.js" strategy="lazyOnload" />
+    <div
+      className="elfsight-app-00d35db3-e7e4-417e-8a0b-dbc5664993a2"
+      data-elfsight-app-lazy="first-activity"
+    ></div>
+
+    <div className="text-center mt-10">
+      <a
+        href="https://www.google.com/maps/place/Rewired+Ketamine/@25.9730993,-80.1475594,17z/data=!3m1!4b1!4m6!3m5!1s0x88d9ad36917b816d:0x35046cce92dab559!8m2!3d25.9730993!4d-80.1449845!16s%2Fg%2F11srrh9xgl?entry=ttu"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="inline-flex items-center gap-2 text-[#0B1D36] font-semibold hover:text-[#C9A66B] transition"
+      >
+        Read all reviews on Google
+        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+        </svg>
+      </a>
+      <p className="text-sm text-[#555] mt-4 max-w-xl mx-auto">
+        Individual experiences vary. Results are not guaranteed.
+      </p>
+    </div>
+  </div>
+</section>
+
       {/* ===== FINAL CTA + CONTACT FORM ===== */}
       <section id="contact" className="py-28 px-6 bg-[#0B1D36] text-white">
         <div className="max-w-3xl mx-auto">
