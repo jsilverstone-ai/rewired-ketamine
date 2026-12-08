@@ -94,7 +94,7 @@ export default function PostpartumDepressionPage() {
           <div className="max-w-3xl mx-auto">
             <p className="text-lg text-[#555] mb-6">Postpartum depression can make the early months of parenthood feel overwhelming, isolating, and exhausting. Traditional treatments such as SSRIs or therapy can take weeks or months to show benefit — antidepressants commonly take 4–8 weeks to work. For some new parents, that timeline feels too long during a critical bonding window.</p>
             <p className="text-lg text-[#555] mb-6">At Rewired Ketamine in Aventura, we offer medically supervised IV ketamine as one supportive option alongside existing care. Sessions take place in a private, monitored treatment room. A clinical team member is present throughout. Fully guided sessions are available.</p>
-            <p className="text-lg text-[#555] mb-8">We do not claim ketamine is right for everyone. A free consultation and medical screening determine whether it is appropriate. Individual results vary.</p>
+            <p className="text-lg text-[#555] mb-8">We do not claim ketamine is right for everyone. A free consultation* and medical screening determine whether it is appropriate. Individual results vary.</p>
 
             <h2 className="text-2xl font-bold text-[#0B1D36] mb-4">What postpartum depression can look like</h2>
             <p className="text-[#555] mb-4">Feeling tired or overwhelmed after a baby arrives is common. Postpartum depression is different: symptoms last longer, feel heavier, and can interfere with daily life and with bonding. The U.S. Office on Women’s Health reports that 1 in 8 new mothers experience symptoms of postpartum depression in the year after childbirth.</p>
@@ -118,7 +118,7 @@ export default function PostpartumDepressionPage() {
               <li><strong>Childcare.</strong> You will need a trusted person to care for your baby during the visit and while you recover afterward. We cannot provide childcare on site.</li>
               <li><strong>Breastfeeding or nursing.</strong> If you are breastfeeding, pumping, or considering it, bring that up during your consultation. Questions about timing, feeding plans, and infant monitoring belong in a conversation with your Rewired clinician and, as appropriate, your obstetrician or pediatrician. Do not change a feeding plan based on this page alone.</li>
             </ul>
-            <p className="text-[#555] mb-8">A free consultation and medical screening come first. That visit is the time to review your history, current medications, and logistics so you can decide whether to proceed.</p>
+            <p className="text-[#555] mb-8">A free consultation* and medical screening come first. That visit is the time to review your history, current medications, and logistics so you can decide whether to proceed.</p>
 
             <h2 className="text-2xl font-bold text-[#0B1D36] mb-4">What a course actually costs</h2>
             <p className="text-[#555] mb-4">Unlike clinics that require a consultation just to learn pricing, Rewired publishes package rates so the total cost of a typical course is visible before booking.</p>
@@ -152,7 +152,7 @@ export default function PostpartumDepressionPage() {
             <h2 className="text-2xl font-bold text-[#0B1D36] mb-4">Local care in Aventura</h2>
             <p className="text-[#555] mb-4">Our clinic is located at 2820 NE 214th Street, Suite 1002, Aventura, FL 33180 — about 25–45 minutes from the Miami area and about 20–35 minutes from Fort Lauderdale, depending on traffic. Spanish-language support is available. We are a locally owned practice, not part of a multi-location corporate chain.</p>
             <p className="text-[#555] mb-6">Rewired Ketamine is listed as the #1 ketamine clinic in Miami on HealingMaps’ 2026 review of clinics in the area. You can read the list here: <a href="https://healingmaps.com/the-best-ketamine-clinics-in-miami/" target="_blank" rel="noopener noreferrer" className="text-[#C9A66B] font-semibold hover:underline">8 Best Ketamine Clinics in Miami (2026)</a>.</p>
-            <p className="text-[#555]">Start with a free consultation, or visit our <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">homepage</Link> to learn how care begins.</p>
+            <p className="text-[#555]">Start with a free consultation*, or visit our <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">homepage</Link> to learn how care begins.</p>
 
             <h2 className="text-2xl font-bold text-[#0B1D36] mt-12 mb-6">Frequently asked questions</h2>
             <div className="space-y-6">
@@ -187,7 +187,7 @@ export default function PostpartumDepressionPage() {
         {/* CTA */}
         <section className="py-16 px-6 bg-[#F8F5F0] text-center">
           <h2 className="text-3xl font-bold text-[#0B1D36] mb-4">Ready to take the next step?</h2>
-          <p className="text-lg text-[#555] mb-6">Book a free consultation. No pressure — just honest answers and a clear path forward.</p>
+          <p className="text-lg text-[#555] mb-6">Book a free consultation*. No pressure — just honest answers and a clear path forward.</p>
           <Link href="/#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-semibold px-8 py-3 rounded-lg hover:bg-[#b8955e] transition">Book Free Consultation</Link>
         </section>
 

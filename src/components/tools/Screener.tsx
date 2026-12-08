@@ -45,7 +45,7 @@ const UI = {
     privacy: "Sus respuestas se quedan en este dispositivo. No se envían, no se guardan y no se rastrean; se borran al salir o recargar la página.",
     ctaTitle: "¿Quiere hablar sobre su puntaje?",
     ctaBody:
-      "Una consulta gratuita y sin presión es un buen lugar para hacer preguntas. Podemos hablar de lo que pueden significar sus respuestas y de si algún tratamiento que ofrecemos podría ayudarle, o indicarle otras opciones.",
+      "Una consulta gratuita* y sin presión es un buen lugar para hacer preguntas. Podemos hablar de lo que pueden significar sus respuestas y de si algún tratamiento que ofrecemos podría ayudarle, o indicarle otras opciones.",
     ctaButton: "Reserve una consulta gratuita",
     ctaHref: "/es#contact",
     difficultyNote: "Esta pregunta no forma parte del puntaje.",

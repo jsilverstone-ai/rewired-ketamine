@@ -158,14 +158,14 @@ export default function InsurerPage({ ins, lang }: { ins: Insurer; lang: "en" | 
       <ol className="list-decimal pl-5 space-y-2 text-[#555] mb-4">
         {es ? (
           <>
-            <li><strong>Consulta gratuita.</strong> Revisamos su historial, sus medicamentos y si Spravato corresponde a un uso aprobado.</li>
+            <li><strong>Consulta gratuita*.</strong> Revisamos su historial, sus medicamentos y si Spravato corresponde a un uso aprobado.</li>
             <li><strong>Expedientes.</strong> Reunimos lo que pide su plan.</li>
             <li><strong>Autorización previa.</strong> La enviamos a su plan. La aprobación no está garantizada, y el tiempo depende de la aseguradora.</li>
             <li><strong>Primera visita,</strong> solo después de la autorización.</li>
           </>
         ) : (
           <>
-            <li><strong>Free consultation.</strong> We review your history, medications, and whether Spravato matches an approved use.</li>
+            <li><strong>Free consultation*.</strong> We review your history, medications, and whether Spravato matches an approved use.</li>
             <li><strong>Records.</strong> We gather what your plan asks for.</li>
             <li><strong>Prior authorization.</strong> We submit it to your plan. Approval is not guaranteed, and timing depends on the insurer.</li>
             <li><strong>First visit,</strong> only after authorization.</li>

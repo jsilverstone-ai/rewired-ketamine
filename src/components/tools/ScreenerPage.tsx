@@ -143,14 +143,14 @@ export default function ScreenerPage({
           <>
             <li>Comparta su puntaje con su médico de cabecera, psiquiatra o terapeuta. Puede anotarlo o tomar una captura de pantalla; nosotros no lo guardamos.</li>
             <li>Repetir el cuestionario cada pocas semanas puede mostrar si sus síntomas están cambiando.</li>
-            <li>Si quiere hablar de opciones, incluida {" "}<Link href={copy.treatment.href} className="text-[#C9A66B] font-semibold hover:underline">{copy.treatment.label}</Link>, puede reservar una consulta gratuita.</li>
+            <li>Si quiere hablar de opciones, incluida {" "}<Link href={copy.treatment.href} className="text-[#C9A66B] font-semibold hover:underline">{copy.treatment.label}</Link>, puede reservar una consulta gratuita*.</li>
             <li>También puede hacer la <Link href={copy.other.href} className="text-[#C9A66B] font-semibold hover:underline">{copy.other.label}</Link>.</li>
           </>
         ) : (
           <>
             <li>Share your score with your primary care doctor, psychiatrist, or therapist. You can write it down or take a screenshot; we do not keep it.</li>
             <li>Repeating the questionnaire every few weeks can show whether your symptoms are changing.</li>
-            <li>If you want to talk through options, including <Link href={copy.treatment.href} className="text-[#C9A66B] font-semibold hover:underline">{copy.treatment.label}</Link>, you can book a free consultation.</li>
+            <li>If you want to talk through options, including <Link href={copy.treatment.href} className="text-[#C9A66B] font-semibold hover:underline">{copy.treatment.label}</Link>, you can book a free consultation*.</li>
             <li>You can also take the <Link href={copy.other.href} className="text-[#C9A66B] font-semibold hover:underline">{copy.other.label}</Link>.</li>
           </>
         )}

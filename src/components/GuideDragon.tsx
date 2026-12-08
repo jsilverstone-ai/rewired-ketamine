@@ -425,7 +425,7 @@ export default function GuideDragon() {
                   </p>
                   <p className="text-sm text-[#555]">
                     I’m a cartoon guide, not a real doctor, so this isn’t medical advice. Our clinicians will answer
-                    your questions at your free consultation.
+                    your questions at your free consultation*.
                   </p>
                   <button
                     type="button"

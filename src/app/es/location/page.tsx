@@ -175,7 +175,7 @@ info@rewiredketamine.com`;
       {/* CTA */}
       <section className="py-20 px-6 bg-[#0B1D36] text-white text-center">
         <h2 className="text-3xl md:text-4xl font-bold mb-6">¿Listo para visitarnos?</h2>
-        <p className="text-lg text-white/80 mb-8">Reserve una consulta gratuita en nuestra clínica de propiedad local en Aventura. ¡Hablamos Español!</p>
+        <p className="text-lg text-white/80 mb-8">Reserve una consulta gratuita* en nuestra clínica de propiedad local en Aventura. ¡Hablamos Español!</p>
         <Link href="/es/#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-semibold px-8 py-4 rounded-lg hover:bg-[#b8955e] transition">Reservar Consulta Gratuita</Link>
       </section>
 

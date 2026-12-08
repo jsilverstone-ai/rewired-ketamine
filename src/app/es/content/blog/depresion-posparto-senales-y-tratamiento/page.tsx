@@ -117,7 +117,7 @@ export default function Page() {
             a: (
               <>
                 Hable con su ginecólogo, partera o médico de cabecera, y si quiere platicar sobre la ketamina, reserve una{" "}
-                <A href="/es#contact">consulta gratuita</A> con nosotros, en español.
+                <A href="/es#contact">consulta gratuita</A>* con nosotros, en español.
               </>
             ),
           },

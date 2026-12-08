@@ -313,7 +313,7 @@ export default function SpravatoPage() {
         <section className="py-16 px-6 bg-[#F8F5F0] text-center">
           <h2 className="text-3xl font-bold text-[#0B1D36] mb-4">Ready to take the next step?</h2>
           <p className="text-lg text-[#555] mb-6 max-w-3xl mx-auto">
-            Book a free consultation. No pressure — just honest answers. We will tell you if Spravato is an option and what
+            Book a free consultation*. No pressure — just honest answers. We will tell you if Spravato is an option and what
             your plan needs. ¡Hablamos Español!
           </p>
           <Link

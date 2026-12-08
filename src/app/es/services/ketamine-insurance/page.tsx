@@ -6,7 +6,7 @@ import SiteFooterEs from "@/components/es/SiteFooterEs";
 
 const faqs: { q: string; a: string; link?: { text: string; href: string } }[] = [
   { q: "¿El seguro cubre la terapia con ketamina?", a: "Depende del tratamiento. Spravato (esketamina) está aprobado por la FDA para la depresión resistente al tratamiento en adultos, solo o junto con un antidepresivo oral, y a menudo se cubre con autorización previa. La ketamina IV no está aprobada por la FDA para la depresión, y los planes generalmente no la cubren. La cobertura nunca está garantizada y la establece su póliza." },
-  { q: "¿Con qué planes de seguro factura Rewired Spravato?", a: "Facturamos Spravato dentro de la red con UnitedHealthcare, Cigna y Aetna. Otros planes pueden revisarse en su consulta gratuita. La aprobación depende de su evaluación médica y de la autorización previa de su aseguradora." },
+  { q: "¿Con qué planes de seguro factura Rewired Spravato?", a: "Facturamos Spravato dentro de la red con UnitedHealthcare, Cigna y Aetna. Otros planes pueden revisarse en su consulta gratuita*. La aprobación depende de su evaluación médica y de la autorización previa de su aseguradora." },
   { q: "¿Se acepta Florida Blue o BCBS para Spravato?", a: "Los planes de Blue Cross Blue Shield, incluido Florida Blue, están fuera de la red para Spravato en Rewired. Algunos planes ofrecen beneficios fuera de la red, pero lo que pagan varía y no está garantizado. Llame al número de su tarjeta y pídanos que revisemos su plan en su consulta." },
   { q: "¿El seguro cubre la ketamina IV?", a: "Generalmente no. La ketamina IV para la depresión es fuera de indicación, y las aseguradoras normalmente no la pagan, por lo que es de pago en efectivo en Rewired. Algunos pacientes presentan nuestra superfactura para solicitar un posible reembolso fuera de la red." },
   { q: "¿Qué es una superfactura de ketamina y me reembolsará mi aseguradora?", a: "Una superfactura es un estado de cuenta detallado de los servicios que usted recibió y lo que pagó. Se la entregamos a los pacientes que pagan en efectivo para que la presenten a su aseguradora. El reembolso no está garantizado y depende de los beneficios fuera de la red y del deducible de su plan." },
@@ -108,7 +108,7 @@ export default function KetamineInsuranceEsPage() {
           <p className="text-[#555] mb-4"><strong>Autorización previa.</strong> Significa que su plan debe aprobar un servicio antes de que usted lo reciba <sup><a href="#source-2" className="text-[#C9A66B] hover:underline">[2]</a></sup>. Las políticas de cobertura publicadas por UnitedHealthcare, Aetna y Cigna exigen autorización previa o precertificación para Spravato <sup><a href="#source-3" className="text-[#C9A66B] hover:underline">[3]</a></sup><sup><a href="#source-4" className="text-[#C9A66B] hover:underline">[4]</a></sup><sup><a href="#source-5" className="text-[#C9A66B] hover:underline">[5]</a></sup>. Sus criterios suelen incluir un diagnóstico de depresión mayor resistente al tratamiento o grave, antecedentes de respuesta inadecuada a al menos dos antidepresivos, una escala de depresión documentada y un prescriptor que sea psiquiatra o consulte con uno <sup><a href="#source-3" className="text-[#C9A66B] hover:underline">[3]</a></sup><sup><a href="#source-4" className="text-[#C9A66B] hover:underline">[4]</a></sup><sup><a href="#source-5" className="text-[#C9A66B] hover:underline">[5]</a></sup>. Los detalles varían según la aseguradora y el plan, y cambian con el tiempo; considere esto una descripción general, no una promesa sobre su plan. Medicare y Medicaid siguen reglas distintas.</p>
           <p className="text-[#555] mb-4"><strong>Qué sucede en Rewired.</strong></p>
           <ol className="list-decimal pl-5 space-y-2 text-[#555] mb-4">
-            <li><strong>Consulta gratuita.</strong> Revisamos su historial, sus medicamentos y si Spravato corresponde a un uso aprobado.</li>
+            <li><strong>Consulta gratuita*.</strong> Revisamos su historial, sus medicamentos y si Spravato corresponde a un uso aprobado.</li>
             <li><strong>Registros.</strong> Reunimos lo que su plan solicita.</li>
             <li><strong>Autorización previa.</strong> La enviamos a su plan. La aprobación no está garantizada, y el tiempo depende de la aseguradora.</li>
             <li><strong>Primera visita,</strong> solo después de la autorización.</li>
@@ -165,7 +165,7 @@ export default function KetamineInsuranceEsPage() {
           <p className="text-[#555] mb-4">Pida un número de referencia de la llamada.</p>
           <h2 className="text-2xl font-bold text-[#0B1D36] mt-12 mb-4">Cómo verificar sus beneficios con Rewired</h2>
           <ol className="list-decimal pl-5 space-y-2 text-[#555] mb-4">
-            <li><strong>Reserve una consulta gratuita</strong> e indíquenos su plan de seguro.</li>
+            <li><strong>Reserve una consulta gratuita*</strong> e indíquenos su plan de seguro.</li>
             <li><strong>Traiga su tarjeta.</strong> Usamos los datos de su plan para iniciar el proceso de autorización previa de Spravato.</li>
             <li><strong>Revisemos juntos sus cifras.</strong> Su aseguradora, no la clínica, establece su copago, coseguro y deducible. Si sus costos parecen mayores de lo esperado, o si Spravato no está cubierto, se lo diremos.</li>
           </ol>
@@ -221,7 +221,7 @@ export default function KetamineInsuranceEsPage() {
       {/* CTA */}
       <section className="py-16 px-6 bg-[#F8F5F0] text-center">
         <h2 className="text-3xl font-bold text-[#0B1D36] mb-4">¿Listo para dar el siguiente paso?</h2>
-        <p className="text-lg text-[#555] mb-6">Reserve una consulta gratuita. Le diremos si Spravato es una opción, qué necesita su plan y cuánto cuesta la ketamina IV. Sin presión: solo respuestas honestas.</p>
+        <p className="text-lg text-[#555] mb-6">Reserve una consulta gratuita*. Le diremos si Spravato es una opción, qué necesita su plan y cuánto cuesta la ketamina IV. Sin presión: solo respuestas honestas.</p>
         <Link href="/es#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-semibold px-8 py-3 rounded-lg hover:bg-[#b8955e] transition">
           Reservar Consulta Gratuita
         </Link>

@@ -216,7 +216,7 @@ export default function SpanishHome() {
         <div className="max-w-3xl mx-auto text-center">
           <p className="text-sm tracking-widest text-[#C9A66B] font-semibold mb-2">UN PUNTO DE PARTIDA SIMPLE</p>
           <h2 className="text-3xl md:text-4xl font-bold text-[#0B1D36] mb-4">¿Vale la pena explorar la terapia de ketamina?</h2>
-          <p className="text-[#555] mb-8">Esto no está destinado como un diagnóstico. Úselo como una lista de verificación para ayudarle a reservar una consulta gratuita en nuestra clínica de Aventura.</p>
+          <p className="text-[#555] mb-8">Esto no está destinado como un diagnóstico. Úselo como una lista de verificación para ayudarle a reservar una consulta gratuita* en nuestra clínica de Aventura.</p>
           <ul className="text-left space-y-3 text-[#444] mb-10">
             <li>• ¿Ha probado el tratamiento tradicional y aún no siente suficiente alivio, o está buscando cuidado alternativo?</li>
             <li>• ¿La depresión, la ansiedad, el TEPT o síntomas relacionados están afectando su calidad de vida?</li>
@@ -285,7 +285,7 @@ export default function SpanishHome() {
             </div>
             <div>
               <h3 className="text-lg font-semibold mb-2">¿Cómo empiezo?</h3>
-              <p className="text-[#555]">Reserve una consulta gratuita. Revisamos el historial, los medicamentos y los objetivos, y solo entonces programamos el tratamiento si es candidato. ¡Hablamos Español!</p>
+              <p className="text-[#555]">Reserve una consulta gratuita*. Revisamos el historial, los medicamentos y los objetivos, y solo entonces programamos el tratamiento si es candidato. ¡Hablamos Español!</p>
             </div>
           </div>
         </div>
@@ -334,7 +334,7 @@ export default function SpanishHome() {
         <div className="max-w-3xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">¿Listo para dar el primer paso?</h2>
-            <p className="text-xl text-white/80">Reserve una consulta gratuita. Sin presión, solo respuestas honestas y un camino claro hacia adelante.</p>
+            <p className="text-xl text-white/80">Reserve una consulta gratuita*. Sin presión, solo respuestas honestas y un camino claro hacia adelante.</p>
           </div>
           <form action="https://formspree.io/f/mkjwgjzj" method="POST" className="bg-white rounded-2xl p-8 md:p-10 text-[#1a1a1a] shadow-xl">
             <input type="hidden" name="_next" value="https://rewiredketamine.com/thank-you" />

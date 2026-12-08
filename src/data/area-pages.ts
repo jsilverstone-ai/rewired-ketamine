@@ -118,7 +118,7 @@ const northMiamiBeach: AreaPage = {
     nearbyHeading: "Other areas we serve",
     ctaHeading: "Ready to ask your questions?",
     ctaText:
-      "Book a free consultation, or call or text us. We’ll listen first, whether you’re coming from North Miami Beach or somewhere nearby.",
+      "Book a free consultation*, or call or text us. We’ll listen first, whether you’re coming from North Miami Beach or somewhere nearby.",
     breadcrumb: "Ketamine Therapy Near North Miami Beach",
   },
   es: {
@@ -128,7 +128,7 @@ const northMiamiBeach: AreaPage = {
     eyebrow: "Aventura • A unas 3–4 millas al norte de North Miami Beach",
     h1: "Terapia de ketamina cerca de North Miami Beach, en nuestra clínica de Aventura",
     hero:
-      "Nuestra clínica está en Aventura, a poca distancia al norte de North Miami Beach por Biscayne Boulevard. Ofrecemos ketamina IV presencial, una primera consulta gratuita y atención en español.",
+      "Nuestra clínica está en Aventura, a poca distancia al norte de North Miami Beach por Biscayne Boulevard. Ofrecemos ketamina IV presencial, una primera consulta gratuita* y atención en español.",
     localHeading: "Una clínica cercana para quienes buscan desde North Miami Beach",
     local: [
       "Si usted vive en North Miami Beach y buscó una clínica de ketamina cerca, nuestro consultorio está a unas cuantas millas al norte, en el extremo noreste del condado Miami-Dade. No tiene que cruzar a otro condado ni manejar hasta el centro de Miami para venir a su cita.",
@@ -183,7 +183,7 @@ const northMiamiBeach: AreaPage = {
     nearbyHeading: "Otras zonas que atendemos",
     ctaHeading: "¿Listo para hacer sus preguntas?",
     ctaText:
-      "Reserve una consulta gratuita, o llámenos o envíenos un mensaje de texto. Primero le escuchamos, ya sea que venga de North Miami Beach o de algún lugar cercano.",
+      "Reserve una consulta gratuita*, o llámenos o envíenos un mensaje de texto. Primero le escuchamos, ya sea que venga de North Miami Beach o de algún lugar cercano.",
     breadcrumb: "Terapia de ketamina cerca de North Miami Beach",
   },
 };
@@ -255,7 +255,7 @@ const sunnyIslesBeach: AreaPage = {
     nearbyHeading: "Other areas we serve",
     ctaHeading: "Ready to ask your questions?",
     ctaText:
-      "Book a free consultation, or call or text us. We’ll listen first, whether you’re coming from Sunny Isles Beach or somewhere nearby.",
+      "Book a free consultation*, or call or text us. We’ll listen first, whether you’re coming from Sunny Isles Beach or somewhere nearby.",
     breadcrumb: "Ketamine Therapy Near Sunny Isles Beach",
   },
   es: {
@@ -265,7 +265,7 @@ const sunnyIslesBeach: AreaPage = {
     eyebrow: "Aventura • A unas 4 millas de Sunny Isles Beach",
     h1: "Terapia de ketamina cerca de Sunny Isles Beach, en nuestra clínica de Aventura",
     hero:
-      "Nuestra clínica está en Aventura, a poca distancia de Sunny Isles Beach cruzando el William Lehman Causeway. Ofrecemos ketamina IV presencial, una primera consulta gratuita y atención en español.",
+      "Nuestra clínica está en Aventura, a poca distancia de Sunny Isles Beach cruzando el William Lehman Causeway. Ofrecemos ketamina IV presencial, una primera consulta gratuita* y atención en español.",
     localHeading: "Si viene de la costa de Sunny Isles Beach",
     local: [
       "Sunny Isles Beach está en la isla barrera justo al sur de Aventura, al otro lado del Intracoastal Waterway. Si usted buscó terapia de ketamina cerca de Sunny Isles, nuestro consultorio está del lado de tierra firme, en las Oficinas del Serena Hotel, en NE 214th Street, en Aventura.",
@@ -320,7 +320,7 @@ const sunnyIslesBeach: AreaPage = {
     nearbyHeading: "Otras zonas que atendemos",
     ctaHeading: "¿Listo para hacer sus preguntas?",
     ctaText:
-      "Reserve una consulta gratuita, o llámenos o envíenos un mensaje de texto. Primero le escuchamos, ya sea que venga de Sunny Isles Beach o de algún lugar cercano.",
+      "Reserve una consulta gratuita*, o llámenos o envíenos un mensaje de texto. Primero le escuchamos, ya sea que venga de Sunny Isles Beach o de algún lugar cercano.",
     breadcrumb: "Terapia de ketamina cerca de Sunny Isles Beach",
   },
 };
@@ -392,7 +392,7 @@ const hallandaleBeach: AreaPage = {
     nearbyHeading: "Other areas we serve",
     ctaHeading: "Ready to ask your questions?",
     ctaText:
-      "Book a free consultation, or call or text us. We’ll listen first, whether you’re coming from Hallandale Beach or somewhere nearby.",
+      "Book a free consultation*, or call or text us. We’ll listen first, whether you’re coming from Hallandale Beach or somewhere nearby.",
     breadcrumb: "Ketamine Therapy Near Hallandale Beach",
   },
   es: {
@@ -402,7 +402,7 @@ const hallandaleBeach: AreaPage = {
     eyebrow: "Aventura • Cruzando la línea del condado desde Hallandale Beach",
     h1: "Terapia de ketamina cerca de Hallandale Beach, en nuestra clínica de Aventura",
     hero:
-      "Nuestra clínica está en Aventura, justo al sur de la línea con el condado Broward, a unas 3 millas de Hallandale Beach. Ofrecemos ketamina IV presencial, una primera consulta gratuita y atención en español.",
+      "Nuestra clínica está en Aventura, justo al sur de la línea con el condado Broward, a unas 3 millas de Hallandale Beach. Ofrecemos ketamina IV presencial, una primera consulta gratuita* y atención en español.",
     localHeading: "Cruzando la línea del condado desde Hallandale Beach",
     local: [
       "Hallandale Beach es nuestro vecino más cercano hacia el norte. La línea del condado Broward pasa entre Hallandale Beach y Aventura, así que para muchas personas de Hallandale nuestro consultorio es uno de los lugares más cercanos para preguntar en persona sobre la terapia con ketamina.",
@@ -457,7 +457,7 @@ const hallandaleBeach: AreaPage = {
     nearbyHeading: "Otras zonas que atendemos",
     ctaHeading: "¿Listo para hacer sus preguntas?",
     ctaText:
-      "Reserve una consulta gratuita, o llámenos o envíenos un mensaje de texto. Primero le escuchamos, ya sea que venga de Hallandale Beach o de algún lugar cercano.",
+      "Reserve una consulta gratuita*, o llámenos o envíenos un mensaje de texto. Primero le escuchamos, ya sea que venga de Hallandale Beach o de algún lugar cercano.",
     breadcrumb: "Terapia de ketamina cerca de Hallandale Beach",
   },
 };
@@ -534,7 +534,7 @@ const hollywood: AreaPage = {
     nearbyHeading: "Other areas we serve",
     ctaHeading: "Ready to ask your questions?",
     ctaText:
-      "Book a free consultation, or call or text us. We’ll listen first, whether you’re coming from Hollywood or somewhere nearby.",
+      "Book a free consultation*, or call or text us. We’ll listen first, whether you’re coming from Hollywood or somewhere nearby.",
     breadcrumb: "Ketamine Therapy Near Hollywood, FL",
   },
   es: {
@@ -544,7 +544,7 @@ const hollywood: AreaPage = {
     eyebrow: "Aventura • A unas 5–7 millas al sur de Hollywood, FL",
     h1: "Terapia de ketamina cerca de Hollywood, FL, en nuestra clínica de Aventura",
     hero:
-      "Nuestra clínica está en Aventura, justo al sur de la línea con el condado Broward y a poca distancia de Hollywood pasando por Hallandale Beach. Ofrecemos ketamina IV presencial, una primera consulta gratuita y atención en español.",
+      "Nuestra clínica está en Aventura, justo al sur de la línea con el condado Broward y a poca distancia de Hollywood pasando por Hallandale Beach. Ofrecemos ketamina IV presencial, una primera consulta gratuita* y atención en español.",
     localHeading: "De Hollywood, FL, a nuestro consultorio en Aventura",
     local: [
       "Hollywood está en el sur de Broward, entre Fort Lauderdale y Hallandale Beach. Si usted vive en Hollywood, cerca del Broadwalk o del centro, y buscó una clínica de ketamina cerca, nuestro consultorio está a unas cuantas millas al sur, cruzando la línea del condado, en Aventura.",
@@ -604,7 +604,7 @@ const hollywood: AreaPage = {
     nearbyHeading: "Otras zonas que atendemos",
     ctaHeading: "¿Listo para hacer sus preguntas?",
     ctaText:
-      "Reserve una consulta gratuita, o llámenos o envíenos un mensaje de texto. Primero le escuchamos, ya sea que venga de Hollywood o de algún lugar cercano.",
+      "Reserve una consulta gratuita*, o llámenos o envíenos un mensaje de texto. Primero le escuchamos, ya sea que venga de Hollywood o de algún lugar cercano.",
     breadcrumb: "Terapia de ketamina cerca de Hollywood, FL",
   },
 };

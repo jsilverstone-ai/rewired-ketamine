@@ -50,8 +50,8 @@ export default function PageShell({
           <h2 className="text-3xl font-bold text-[#0B1D36] mb-4">{es ? "¿Listo(a) para el siguiente paso?" : "Ready to take the next step?"}</h2>
           <p className="text-lg text-[#555] mb-6 max-w-3xl mx-auto">
             {es
-              ? "Reserve una consulta gratuita. Sin presión, solo respuestas honestas."
-              : "Book a free consultation. No pressure — just honest answers."}
+              ? "Reserve una consulta gratuita*. Sin presión, solo respuestas honestas."
+              : "Book a free consultation*. No pressure — just honest answers."}
           </p>
           <Link
             href={es ? "/es#contact" : "/#contact"}

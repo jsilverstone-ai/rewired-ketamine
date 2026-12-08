@@ -226,7 +226,7 @@ export default function HomeKetamineEsPage() {
           <h2 className="text-2xl md:text-3xl font-bold text-[#0B1D36] mt-14 mb-5">Cómo funciona el tratamiento en casa</h2>
           <div className="text-[#444] space-y-5 text-lg leading-relaxed">
             <ul className="list-disc pl-6 space-y-2">
-              <li><strong>1. Consulta gratuita.</strong> Cuéntenos qué está viviendo y qué ha intentado hasta ahora.</li>
+              <li><strong>1. Consulta gratuita*.</strong> Cuéntenos qué está viviendo y qué ha intentado hasta ahora.</li>
               <li><strong>2. Evaluación médica.</strong> Revisamos su historial de salud, sus medicamentos, su presión arterial y su historial de consumo de sustancias. El tratamiento en casa no es para todos.</li>
               <li><strong>3. Su plan.</strong> Si es una buena opción, elegimos la vía y la dosis, y le explicamos con detalle cómo y cuándo tomarla.</li>
               <li><strong>4. Seguimiento.</strong> Estamos en contacto, ajustamos el plan cuando hace falta y le acompañamos en la integración para que el trabajo se refleje en su vida diaria.</li>
@@ -304,7 +304,7 @@ export default function HomeKetamineEsPage() {
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">¿Quiere saber si la ketamina en casa es para usted?</h2>
           <p className="text-xl text-white/80 mb-10">
-            Reserve una consulta gratuita con nuestra clínica de propiedad local en Aventura. Sin presión — solo respuestas honestas y un plan claro.
+            Reserve una consulta gratuita* con nuestra clínica de propiedad local en Aventura. Sin presión — solo respuestas honestas y un plan claro.
           </p>
           <Link
             href="/es#contact"

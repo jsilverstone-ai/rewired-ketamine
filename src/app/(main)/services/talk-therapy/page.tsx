@@ -64,7 +64,7 @@ export default function Home() {
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to take the next step?</h2>
           <p className="text-xl text-white/80 mb-10">
-            Book a free consultation. No pressure — just honest answers and a clear path forward.
+            Book a free consultation*. No pressure — just honest answers and a clear path forward.
           </p>
           <Link
             href="/#contact"

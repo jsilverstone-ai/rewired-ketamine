@@ -81,7 +81,7 @@ export default function KetamineInfusionEsPage() {
       {/* CTA */}
       <section className="py-16 px-6 bg-white text-center">
         <h2 className="text-3xl font-bold text-[#0B1D36] mb-4">¿Listo para dar el siguiente paso?</h2>
-        <p className="text-lg text-[#555] mb-6">Reserve una consulta gratuita. Sin presión — solo respuestas honestas y un camino claro hacia adelante.</p>
+        <p className="text-lg text-[#555] mb-6">Reserve una consulta gratuita*. Sin presión — solo respuestas honestas y un camino claro hacia adelante.</p>
         <Link href="/es#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-semibold px-8 py-3 rounded-lg hover:bg-[#b8955e] transition">
           Reservar Consulta Gratuita
         </Link>

@@ -52,7 +52,7 @@ export default function WhoMayBeAGoodCandidatePage() {
           <h2 className="text-2xl md:text-3xl font-bold text-[#0B1D36] mt-14 mb-5">Care at our Aventura clinic</h2>
           <div className="text-[#444] space-y-5 text-lg leading-relaxed">
             <p>
-              Rewired Ketamine is locally owned and focused on clear communication. If you have been searching for ketamine Miami options or asking who may be a candidate for ketamine, a free consultation is a calm place to start.
+              Rewired Ketamine is locally owned and focused on clear communication. If you have been searching for ketamine Miami options or asking who may be a candidate for ketamine, a free consultation* is a calm place to start.
             </p>
           </div>
 
@@ -78,7 +78,7 @@ export default function WhoMayBeAGoodCandidatePage() {
       <section className="py-20 px-6 bg-[#0B1D36] text-white">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to take the next step?</h2>
-          <p className="text-xl text-white/80 mb-10">Book a free consultation at our locally owned Aventura clinic. No pressure — just honest answers and a clear path forward. ¡Hablamos Español!</p>
+          <p className="text-xl text-white/80 mb-10">Book a free consultation* at our locally owned Aventura clinic. No pressure — just honest answers and a clear path forward. ¡Hablamos Español!</p>
           <Link href="/#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-bold px-10 py-4 rounded-full text-lg hover:bg-white transition">Book Free Consultation</Link>
         </div>
       </section>
