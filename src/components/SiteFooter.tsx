@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { FREE_OFFER_DISCLAIMER_EN } from "@/data/free-offer-disclaimer";
+import { FREE_OFFER_DISCLAIMER_CLASS, FREE_OFFER_DISCLAIMER_EN } from "@/data/free-offer-disclaimer";
 
 // Shared English site footer. The English and Spanish footers are generated
 // from one template, so they always have the same structure and classes.
@@ -106,13 +106,8 @@ export default function SiteFooter() {
           </div>
         </div>
 
-        <div className="border-t border-white/10 pt-8 mb-8">
-          <p
-            lang="en"
-            className="max-w-5xl mx-auto rounded-lg border border-white/20 bg-white/5 px-4 py-4 sm:px-6 text-center text-sm sm:text-[15px] leading-relaxed font-medium text-white/90"
-          >
-            {FREE_OFFER_DISCLAIMER_EN}
-          </p>
+        <div className={FREE_OFFER_DISCLAIMER_CLASS}>
+          <p lang="en">{FREE_OFFER_DISCLAIMER_EN}</p>
         </div>
 
         <div className="border-t border-white/10 pt-8 text-center text-white/50 text-sm">

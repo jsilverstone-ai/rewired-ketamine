@@ -9,3 +9,9 @@ export const FREE_OFFER_DISCLAIMER_EN =
 // English text. For Jacob's review (native Mexican Spanish speaker).
 export const FREE_OFFER_DISCLAIMER_ES =
   "*EL PACIENTE Y CUALQUIER OTRA PERSONA RESPONSABLE DEL PAGO TIENEN DERECHO A NEGARSE A PAGAR, CANCELAR EL PAGO O SER REEMBOLSADOS POR CUALQUIER OTRO SERVICIO, EXAMEN O TRATAMIENTO QUE SE REALICE COMO RESULTADO DE, Y DENTRO DE LAS 72 HORAS POSTERIORES A, RESPONDER AL ANUNCIO DEL SERVICIO, EXAMEN O TRATAMIENTO GRATUITO, CON DESCUENTO O A TARIFA REDUCIDA.";
+
+// Shared styling for the statement in both footers: matches the copyright /
+// fine-print block (text-sm, text-white/50), normal weight, no box. The text
+// itself is in capital letters, which keeps it distinguishable.
+export const FREE_OFFER_DISCLAIMER_CLASS =
+  "border-t border-white/10 pt-6 mb-6 max-w-4xl mx-auto text-center text-sm font-normal leading-relaxed text-white/50";
