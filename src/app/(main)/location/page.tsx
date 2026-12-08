@@ -29,7 +29,7 @@ export default function LocationPage() {
     {/* Contact Info */}
     <div className="grid md:grid-cols-3 gap-8 mb-16 text-center">
       <div>
-        <h3 className="font-bold text-[#0B1D36] mb-2">Address</h3>
+        <h2 className="h-plain font-bold text-[#0B1D36] mb-2">Address</h2>
         <a 
           href="https://www.google.com/maps/place/Rewired+Ketamine/@25.9730993,-80.1475594,17z/data=!3m1!4b1!4m6!3m5!1s0x88d9ad36917b816d:0x35046cce92dab559!8m2!3d25.9730993!4d-80.1449845!16s%2Fg%2F11srrh9xgl?entry=ttu"
           target="_blank"
@@ -41,13 +41,13 @@ export default function LocationPage() {
         </a>
       </div>
       <div>
-        <h3 className="font-bold text-[#0B1D36] mb-2">Phone</h3>
+        <h2 className="h-plain font-bold text-[#0B1D36] mb-2">Phone</h2>
         <a href="tel:+13056766070" className="text-[#555] hover:text-[#C9A66B] transition">
           (305) 676-6070
         </a>
       </div>
       <div>
-        <h3 className="font-bold text-[#0B1D36] mb-2">Email</h3>
+        <h2 className="h-plain font-bold text-[#0B1D36] mb-2">Email</h2>
         <a href="mailto:info@rewiredketamine.com" className="text-[#555] hover:text-[#C9A66B] transition">
           info@rewiredketamine.com
         </a>

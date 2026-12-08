@@ -84,9 +84,9 @@ export default function Screener({ config }: { config: ScreenerConfig }) {
           <li key={i}>
             <fieldset className="bg-white rounded-xl p-5 border border-[#eee]">
               <legend className="sr-only">
-                {t.question} {i + 1} {t.of} {config.items.length}
+                {t.question} {i + 1} {t.of} {config.items.length}: {item}
               </legend>
-              <p className="font-semibold text-[#0B1D36] mb-4">
+              <p className="font-semibold text-[#0B1D36] mb-4" aria-hidden="true">
                 <span className="text-[#C9A66B] mr-2">{i + 1}.</span>
                 {item}
               </p>
@@ -109,7 +109,7 @@ export default function Screener({ config }: { config: ScreenerConfig }) {
                         className="accent-[#C9A66B]"
                       />
                       <span>
-                        {opt} <span className={selected ? "text-white/70" : "text-[#888]"}>({v})</span>
+                        {opt} <span className={selected ? "text-white/70" : "text-[#666]"}>({v})</span>
                       </span>
                     </label>
                   );
@@ -129,7 +129,7 @@ export default function Screener({ config }: { config: ScreenerConfig }) {
         <fieldset className="bg-white rounded-xl p-5 border border-[#eee] mt-6">
           <legend className="sr-only">{config.difficultyQuestion}</legend>
           <p className="font-semibold text-[#0B1D36] mb-1">{config.difficultyQuestion}</p>
-          <p className="text-xs text-[#777] mb-4">{t.difficultyNote}</p>
+          <p className="text-xs text-[#666] mb-4">{t.difficultyNote}</p>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2">
             {config.difficultyOptions.map((opt, v) => (
               <label
@@ -201,7 +201,7 @@ export default function Screener({ config }: { config: ScreenerConfig }) {
         </section>
       )}
 
-      <p className="text-xs text-[#777] mt-10">{config.attribution}</p>
+      <p className="text-xs text-[#666] mt-10">{config.attribution}</p>
     </div>
   );
 }

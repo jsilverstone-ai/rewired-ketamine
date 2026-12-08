@@ -59,11 +59,11 @@ export default function Page() {
       </P>
 
       <H2>Las diferencias, lado a lado</H2>
-      <div className="overflow-x-auto mb-6">
+      <div className="overflow-x-auto mb-6" tabIndex={0} role="region" aria-label="Ketamina y antidepresivos tradicionales, lado a lado">
         <table className="w-full text-left border border-[#eee] text-sm md:text-base">
           <thead className="bg-[#F8F5F0] text-[#0B1D36]">
             <tr>
-              <th className="p-2 md:p-3"></th>
+              <th className="p-2 md:p-3"><span className="sr-only">Tema</span></th>
               <th className="p-2 md:p-3">Antidepresivos orales</th>
               <th className="p-2 md:p-3">Ketamina / esketamina</th>
             </tr>

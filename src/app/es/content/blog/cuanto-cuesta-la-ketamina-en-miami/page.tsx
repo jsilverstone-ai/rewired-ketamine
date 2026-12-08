@@ -35,7 +35,7 @@ export default function Page() {
 
       <H2>Precios de la ketamina IV en nuestra clínica de Aventura</H2>
       <P>Estos son los precios publicados de nuestras infusiones. Todos requieren una consulta antes del tratamiento.</P>
-      <div className="overflow-x-auto mb-6">
+      <div className="overflow-x-auto mb-6" tabIndex={0} role="region" aria-label="Costos de la ketamina en Miami">
         <table className="w-full text-left border border-[#eee] text-sm md:text-base">
           <thead className="bg-[#F8F5F0] text-[#0B1D36]">
             <tr>

@@ -115,7 +115,7 @@ export default function SpravatoEsPage() {
 
             <h2 className="text-2xl md:text-3xl font-bold text-[#0B1D36] mt-14 mb-5">Historia de las aprobaciones de la FDA</h2>
             <p className="text-[#555] mb-4">Esta es la historia de las aprobaciones. La etiqueta actual está resumida arriba.</p>
-            <div className="overflow-x-auto rounded-2xl border border-[#eee] mb-10">
+            <div className="overflow-x-auto rounded-2xl border border-[#eee] mb-10" tabIndex={0} role="region" aria-label="Historia de las aprobaciones de la FDA">
               <table className="w-full text-left text-sm md:text-base">
                 <thead className="bg-[#0B1D36] text-white">
                   <tr>
@@ -171,7 +171,7 @@ export default function SpravatoEsPage() {
               1 a 4, una vez por semana en las semanas 5 a 8, y luego cada 1 o 2 semanas si sigue siendo apropiado. Su
               profesional de salud confirma la dosis y el plan. Spravato no está aprobado para uso en casa.
             </p>
-            <div className="overflow-x-auto rounded-2xl border border-[#eee] mb-10">
+            <div className="overflow-x-auto rounded-2xl border border-[#eee] mb-10" tabIndex={0} role="region" aria-label="Calendario de tratamiento con Spravato">
               <table className="w-full text-left text-sm md:text-base">
                 <thead className="bg-[#0B1D36] text-white">
                   <tr>
@@ -231,7 +231,7 @@ export default function SpravatoEsPage() {
                 <Link href="/es/services/iv-ketamine-vs-spravato" className={A}>Ketamina IV vs. Spravato</Link>
               </li>
             </ul>
-            <div className="overflow-x-auto rounded-2xl border border-[#eee] mb-6">
+            <div className="overflow-x-auto rounded-2xl border border-[#eee] mb-6" tabIndex={0} role="region" aria-label="Pasos de la visita para Spravato">
               <table className="w-full text-left text-sm md:text-base">
                 <thead className="bg-[#0B1D36] text-white">
                   <tr>

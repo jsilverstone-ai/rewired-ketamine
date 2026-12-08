@@ -28,11 +28,11 @@ export default function IVKetamineVsSpravatoPage() {
     </p>
 
     <h3 className="text-2xl font-bold text-[#0B1D36] mb-6">Quick comparison</h3>
-    <div className="overflow-x-auto mb-10">
+    <div className="overflow-x-auto mb-10" tabIndex={0} role="region" aria-label="Comparison of IV ketamine and Spravato">
       <table className="w-full border border-gray-200 text-sm">
         <thead className="bg-[#0B1D36] text-white">
           <tr>
-            <th className="p-4 text-left"></th>
+            <th className="p-4 text-left"><span className="sr-only">Topic</span></th>
             <th className="p-4 text-left">IV Ketamine</th>
             <th className="p-4 text-left">Spravato (esketamine)</th>
           </tr>

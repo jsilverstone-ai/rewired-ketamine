@@ -124,7 +124,7 @@ export default function SpravatoPage() {
 
             <h2 className="text-2xl md:text-3xl font-bold text-[#0B1D36] mt-14 mb-5">FDA approval history</h2>
             <p className="text-[#555] mb-4">This is the approval history. The current label is summarized above.</p>
-            <div className="overflow-x-auto rounded-2xl border border-[#eee] mb-10">
+            <div className="overflow-x-auto rounded-2xl border border-[#eee] mb-10" tabIndex={0} role="region" aria-label="FDA approval history">
               <table className="w-full text-left text-sm md:text-base">
                 <thead className="bg-[#0B1D36] text-white">
                   <tr>
@@ -180,7 +180,7 @@ export default function SpravatoPage() {
               then every 1–2 weeks if it is still appropriate. Your clinician confirms the dose and the plan. Spravato is not
               approved for use at home.
             </p>
-            <div className="overflow-x-auto rounded-2xl border border-[#eee] mb-10">
+            <div className="overflow-x-auto rounded-2xl border border-[#eee] mb-10" tabIndex={0} role="region" aria-label="Spravato treatment schedule">
               <table className="w-full text-left text-sm md:text-base">
                 <thead className="bg-[#0B1D36] text-white">
                   <tr>
@@ -247,7 +247,7 @@ export default function SpravatoPage() {
                 <Link href="/services/iv-ketamine-vs-spravato" className={A}>IV ketamine vs. Spravato</Link>
               </li>
             </ul>
-            <div className="overflow-x-auto rounded-2xl border border-[#eee] mb-6">
+            <div className="overflow-x-auto rounded-2xl border border-[#eee] mb-6" tabIndex={0} role="region" aria-label="Spravato visit steps">
               <table className="w-full text-left text-sm md:text-base">
                 <thead className="bg-[#0B1D36] text-white">
                   <tr>

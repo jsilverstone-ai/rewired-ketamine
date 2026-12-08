@@ -222,7 +222,7 @@ export default function AreaLandingPage({ areaKey, lang }: { areaKey: AreaPageKe
   return (
     <>
       <JsonLd data={jsonLd} />
-      <main className="min-h-screen bg-[#F8F5F0] text-[#1a1a1a] pb-24 lg:pb-0">
+      <main id="main-content" className="min-h-screen bg-[#F8F5F0] text-[#1a1a1a] pb-24 lg:pb-0">
         <Header />
 
         <section className="bg-[#0B1D36] text-white py-20 px-6 text-center">

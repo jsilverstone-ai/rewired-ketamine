@@ -72,7 +72,7 @@ export default function KetamineNeuroplasticityMicrogliaPage() {
             </p>
           </div>
 
-          <p className="text-sm text-[#888] mt-12">
+          <p className="text-sm text-[#666] mt-12">
             Source: <a href="https://www.news-medical.net/news/20260731/Ketamine-boosts-neuroplasticity-through-microglia-in-female-brains.aspx" target="_blank" rel="noopener noreferrer" className="text-[#C9A66B] hover:underline">News-Medical.net – Ketamine boosts neuroplasticity through microglia in female brains</a>
           </p>
 

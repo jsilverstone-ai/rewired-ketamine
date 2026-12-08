@@ -113,6 +113,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Other pages
     { url: `${baseUrl}/privacy`, lastModified: new Date("2026-12-02"), changeFrequency: "yearly", priority: 0.3 },
     { url: `${baseUrl}/es/privacy`, lastModified: new Date("2026-12-02"), changeFrequency: "yearly", priority: 0.3 },
+    { url: `${baseUrl}/accessibility`, lastModified: new Date("2026-12-08"), changeFrequency: "yearly", priority: 0.3 },
+    { url: `${baseUrl}/es/accesibilidad`, lastModified: new Date("2026-12-08"), changeFrequency: "yearly", priority: 0.3 },
     { url: `${baseUrl}/providers`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${baseUrl}/es/providers`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     // English-only landing page (no Spanish twin, so no hreflang pair)

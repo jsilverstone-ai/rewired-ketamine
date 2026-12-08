@@ -16,7 +16,7 @@ const btn =
 export default function ThankYouPage({ lang }: { lang: "en" | "es" }) {
   const es = lang === "es";
   return (
-    <main className="min-h-screen bg-[#F8F5F0] text-[#1a1a1a]">
+    <main id="main-content" className="min-h-screen bg-[#F8F5F0] text-[#1a1a1a]">
       {es ? <SiteHeaderEs /> : <SiteHeader />}
 
       <section className="py-24 px-6">

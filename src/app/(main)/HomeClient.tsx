@@ -281,7 +281,7 @@ const pathname = usePathname();
       >
         Book a Free Consultation
       </Link>
-      <p className="text-sm text-[#777] mt-4">
+      <p className="text-sm text-[#666] mt-4">
         Or <a href="tel:+13056766070" data-contact="phone" className="text-[#0B1D36] underline">call</a> or <a href="sms:+13056766070" data-contact="sms" className="text-[#0B1D36] underline">text</a> (305) 676-6070
       </p>
     </div>
