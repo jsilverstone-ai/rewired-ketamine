@@ -46,7 +46,7 @@ export default function MentalFogginessPage() {
 
     <div className="mt-14 bg-[#0B1D36] text-white rounded-2xl p-8 text-center">
       <h3 className="text-2xl font-bold mb-4">Ready to take the next step?</h3>
-      <p className="text-white/80 mb-6">Book a free consultation at our Aventura clinic.</p>
+      <p className="text-white/80 mb-6">Book a free consultation* at our Aventura clinic.</p>
       <Link href="/#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-bold px-8 py-3 rounded-full hover:bg-white transition">
         Book Free Consultation
       </Link>
@@ -85,7 +85,7 @@ export default function MentalFogginessPage() {
       <section className="py-20 px-6 bg-[#0B1D36] text-white">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to take the next step?</h2>
-          <p className="text-xl text-white/80 mb-10">Book a free consultation. No pressure — just honest answers and a clear path forward.</p>
+          <p className="text-xl text-white/80 mb-10">Book a free consultation*. No pressure — just honest answers and a clear path forward.</p>
           <Link href="/#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-bold px-10 py-4 rounded-full text-lg hover:bg-white transition">Book Free Consultation</Link>
         </div>
       </section>

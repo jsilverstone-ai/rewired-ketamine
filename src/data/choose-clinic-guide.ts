@@ -166,7 +166,7 @@ export const GUIDE_EN: GuideCopy = {
     },
   ],
   ctaHeading: "Have questions for us?",
-  ctaText: "Book a free consultation, or call or text us. We’ll listen first.",
+  ctaText: "Book a free consultation*, or call or text us. We’ll listen first.",
   consult: "Free Consultation",
   disclaimer:
     "This guide is for general education and is not medical advice. Individual responses vary, and nothing here is a promise of results. A licensed clinician decides whether treatment is appropriate for you.",
@@ -294,7 +294,7 @@ export const GUIDE_ES: GuideCopy = {
   ],
   usHeading: "Sobre nuestra clínica",
   us: [
-    "Rewired Ketamine es una clínica de propiedad local en Aventura, en 2820 NE 214th St, Suite 1002. Nuestro liderazgo clínico incluye a Jacob Silverstone, DPM, Director Médico, y a Kelsey Vivatson, PMHNP-BC, APRN, Directora Clínica. Ofrecemos ketamina IV presencial, una primera consulta gratuita y atención en español. El Dr. Silverstone habla español mexicano como lengua materna.",
+    "Rewired Ketamine es una clínica de propiedad local en Aventura, en 2820 NE 214th St, Suite 1002. Nuestro liderazgo clínico incluye a Jacob Silverstone, DPM, Director Médico, y a Kelsey Vivatson, PMHNP-BC, APRN, Directora Clínica. Ofrecemos ketamina IV presencial, una primera consulta gratuita* y atención en español. El Dr. Silverstone habla español mexicano como lengua materna.",
   ],
   faqHeading: "Preguntas comunes",
   faq: [
@@ -312,7 +312,7 @@ export const GUIDE_ES: GuideCopy = {
     },
   ],
   ctaHeading: "¿Tiene preguntas para nosotros?",
-  ctaText: "Reserve una consulta gratuita, o llámenos o envíenos un mensaje de texto. Primero le escuchamos.",
+  ctaText: "Reserve una consulta gratuita*, o llámenos o envíenos un mensaje de texto. Primero le escuchamos.",
   consult: "Consulta Gratuita",
   disclaimer:
     "Esta guía es solo para fines educativos y no es un consejo médico. Las respuestas individuales varían, y nada de lo aquí escrito es una promesa de resultados. Un clínico con licencia decide si el tratamiento es apropiado para usted.",

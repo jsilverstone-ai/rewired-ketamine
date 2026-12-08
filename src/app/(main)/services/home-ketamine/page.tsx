@@ -226,7 +226,7 @@ export default function HomeKetaminePage() {
           <h2 className="text-2xl md:text-3xl font-bold text-[#0B1D36] mt-14 mb-5">How at-home treatment works</h2>
           <div className="text-[#444] space-y-5 text-lg leading-relaxed">
             <ul className="list-disc pl-6 space-y-2">
-              <li><strong>1. Free consultation.</strong> Tell us what you are dealing with and what you have already tried.</li>
+              <li><strong>1. Free consultation*.</strong> Tell us what you are dealing with and what you have already tried.</li>
               <li><strong>2. Medical screening.</strong> We review your health history, medications, blood pressure, and substance-use history. At-home care is not right for everyone.</li>
               <li><strong>3. Your plan.</strong> If it is a good fit, we choose the route and dose and walk you through exactly how and when to take it.</li>
               <li><strong>4. Check-ins and follow-up.</strong> We stay in touch, adjust the plan when needed, and support integration so the work carries into daily life.</li>
@@ -305,7 +305,7 @@ export default function HomeKetaminePage() {
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to see if at-home ketamine is right for you?</h2>
           <p className="text-xl text-white/80 mb-10">
-            Book a free consultation with our locally owned Aventura clinic. No pressure — just honest answers and a clear plan.
+            Book a free consultation* with our locally owned Aventura clinic. No pressure — just honest answers and a clear plan.
           </p>
           <Link
             href="/#contact"

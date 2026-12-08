@@ -131,7 +131,7 @@ export default function Page() {
             a: (
               <>
                 Usted, junto con nuestro equipo clínico, después de una evaluación. Puede empezar con una{" "}
-                <A href="/es#contact">consulta gratuita</A>.
+                <A href="/es#contact">consulta gratuita</A>*.
               </>
             ),
           },

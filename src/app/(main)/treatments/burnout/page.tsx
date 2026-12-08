@@ -92,7 +92,7 @@ export default function BurnoutPage() {
           <div className="max-w-3xl mx-auto">
             <p className="text-lg text-[#555] mb-6">Burnout and clinical depression are not the same. Burnout often shows up as exhaustion, cynicism, and reduced performance under sustained high stress — common among executives, entrepreneurs, and professionals in competitive fields. When it overlaps with depression or anxiety that has not responded well to usual care, some people explore medically supervised ketamine.</p>
             <p className="text-lg text-[#555] mb-6">At Rewired Ketamine in Aventura, guided IV sessions take place in a private, monitored room. A clinical team member stays with you. Sessions are typically about an hour, with time afterward to settle. Fully guided options are available for those who want additional support during the process.</p>
-            <p className="text-lg text-[#555] mb-8">Integration support helps translate insights into practical changes. Care is individualized. A free consultation and screening determine whether ketamine is appropriate. We do not claim it is superior for everyone. Individual results vary.</p>
+            <p className="text-lg text-[#555] mb-8">Integration support helps translate insights into practical changes. Care is individualized. A free consultation* and screening determine whether ketamine is appropriate. We do not claim it is superior for everyone. Individual results vary.</p>
 
             <h2 className="text-2xl font-bold text-[#0B1D36] mb-4">Burnout is not automatically a reason to start ketamine</h2>
             <p className="text-[#555] mb-4">The World Health Organization includes burnout in ICD-11 as an occupational phenomenon: a syndrome of chronic workplace stress that has not been successfully managed. It is described along three dimensions — energy depletion or exhaustion, mental distance or cynicism related to work, and reduced professional efficacy — and it refers specifically to the occupational context.</p>
@@ -103,7 +103,7 @@ export default function BurnoutPage() {
             <h2 className="text-2xl font-bold text-[#0B1D36] mb-4">How guided IV sessions are structured</h2>
             <p className="text-[#555] mb-4">Guided IV sessions take place in a private, monitored room. A clinical team member stays with you. Sessions are typically about an hour, with time afterward to settle before you leave. You should not drive yourself after a session; plan for a driver or a ride.</p>
             <p className="text-[#555] mb-4">Fully guided options are available if you want additional support during the infusion. Integration support helps turn whatever comes up in a session into practical changes in daily life. Integration is included with guided options, or it can be arranged separately.</p>
-            <p className="text-[#555] mb-8">A free consultation and medical screening come first. That visit reviews your history, current medications, and symptoms so we can determine whether a supervised course is appropriate.</p>
+            <p className="text-[#555] mb-8">A free consultation* and medical screening come first. That visit reviews your history, current medications, and symptoms so we can determine whether a supervised course is appropriate.</p>
 
             <h2 className="text-2xl font-bold text-[#0B1D36] mb-4">When burnout overlaps with depression or anxiety</h2>
             <p className="text-[#555] mb-4">High-functioning professionals often continue working even when exhaustion, cynicism, and reduced performance have been present for months. In some cases those symptoms sit alongside clinical depression or anxiety that has not improved with therapy, medication, or time off. When that overlap is present, a clinician may consider whether a medically supervised course of IV ketamine could be one supportive option.</p>
@@ -143,7 +143,7 @@ export default function BurnoutPage() {
             <h2 className="text-2xl font-bold text-[#0B1D36] mb-4">Convenient for professionals in the area</h2>
             <p className="text-[#555] mb-4">Our Aventura clinic at 2820 NE 214th Street, Suite 1002, Aventura, FL 33180 is about 25–45 minutes from the Miami area and about 20–35 minutes from Fort Lauderdale, depending on traffic. Spanish-language support is available. We are a locally owned clinic focused on mental health, not a multi-location wellness chain.</p>
             <p className="text-[#555] mb-6">Rewired Ketamine is listed as the #1 ketamine clinic in Miami on HealingMaps’ 2026 review of clinics in the area. You can read the list here: <a href="https://healingmaps.com/the-best-ketamine-clinics-in-miami/" target="_blank" rel="noopener noreferrer" className="text-[#C9A66B] font-semibold hover:underline">8 Best Ketamine Clinics in Miami (2026)</a>.</p>
-            <p className="text-[#555]">Learn more about how care begins on our <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">homepage</Link>, or book a free consultation.</p>
+            <p className="text-[#555]">Learn more about how care begins on our <Link href="/" className="text-[#C9A66B] font-semibold hover:underline">homepage</Link>, or book a free consultation*.</p>
 
             <h2 className="text-2xl font-bold text-[#0B1D36] mt-12 mb-6">Frequently asked questions</h2>
             <div className="space-y-6">
@@ -178,7 +178,7 @@ export default function BurnoutPage() {
         {/* CTA */}
         <section className="py-16 px-6 bg-[#F8F5F0] text-center">
           <h2 className="text-3xl font-bold text-[#0B1D36] mb-4">Ready to take the next step?</h2>
-          <p className="text-lg text-[#555] mb-6">Book a free consultation. No pressure — just honest answers and a clear path forward.</p>
+          <p className="text-lg text-[#555] mb-6">Book a free consultation*. No pressure — just honest answers and a clear path forward.</p>
           <Link href="/#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-semibold px-8 py-3 rounded-lg hover:bg-[#b8955e] transition">Book Free Consultation</Link>
         </section>
 

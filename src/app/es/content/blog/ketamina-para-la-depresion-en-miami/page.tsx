@@ -102,7 +102,7 @@ export default function Page() {
 
       <H2>¿Cómo es el proceso en Rewired Ketamine?</H2>
       <UL>
-        <li><strong>Consulta gratuita.</strong> Nos cuenta qué está viviendo y qué ha probado. Puede ser completamente en español.</li>
+        <li><strong>Consulta gratuita*.</strong> Nos cuenta qué está viviendo y qué ha probado. Puede ser completamente en español.</li>
         <li><strong>Evaluación médica.</strong> Historial, medicamentos, presión arterial y metas.</li>
         <li>
           <strong>Sesiones en sala privada.</strong> La infusión de salud mental dura alrededor de una hora, con monitoreo

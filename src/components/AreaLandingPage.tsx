@@ -71,7 +71,7 @@ const UI = {
         link: "Learn about IV ketamine →",
       },
       {
-        t: "Free consultation",
+        t: "Free consultation*",
         d: "Your first consultation is free. We listen to what you have tried, answer questions about cost, and a clinician reviews whether ketamine therapy may be appropriate for you. You do not have to decide anything on the spot.",
         href: "/#contact",
         link: "Request a free consultation →",
@@ -113,7 +113,7 @@ const UI = {
         link: "Conozca la ketamina IV →",
       },
       {
-        t: "Consulta gratuita",
+        t: "Consulta gratuita*",
         d: "Su primera consulta es gratuita. Le escuchamos sobre lo que ya ha probado, respondemos sus preguntas sobre el costo, y un clínico revisa si la terapia con ketamina puede ser apropiada para usted. No tiene que decidir nada en ese momento.",
         href: "/es#contact",
         link: "Solicite una consulta gratuita →",

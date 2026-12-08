@@ -6,7 +6,7 @@ import SiteFooter from "@/components/SiteFooter";
 
 const faqs: { q: string; a: string; link?: { text: string; href: string } }[] = [
   { q: "Does insurance cover ketamine therapy?", a: "It depends on the treatment. Spravato (esketamine) is FDA-approved for treatment-resistant depression in adults, used on its own or with an oral antidepressant, and is often covered with prior authorization. IV ketamine is not FDA-approved for depression, and plans generally do not cover it. Coverage is never guaranteed and is set by your policy." },
-  { q: "Which insurance plans does Rewired bill for Spravato?", a: "We bill Spravato in-network with UnitedHealthcare, Cigna, and Aetna. Other plans can be reviewed at your free consultation. Approval depends on your medical evaluation and your insurer’s prior authorization." },
+  { q: "Which insurance plans does Rewired bill for Spravato?", a: "We bill Spravato in-network with UnitedHealthcare, Cigna, and Aetna. Other plans can be reviewed at your free consultation*. Approval depends on your medical evaluation and your insurer’s prior authorization." },
   { q: "Is Florida Blue or BCBS accepted for Spravato?", a: "Blue Cross Blue Shield plans, including Florida Blue, are out-of-network for Spravato at Rewired. Some plans offer out-of-network benefits, but what they pay varies and is not guaranteed. Call the number on your card and ask us to review your plan at your consultation." },
   { q: "Does insurance cover IV ketamine?", a: "Generally no. IV ketamine for depression is off-label, and insurers typically do not pay for it, so it is cash-pay at Rewired. Some patients submit our superbill for possible out-of-network reimbursement." },
   { q: "What is a ketamine superbill, and will my insurer reimburse me?", a: "A superbill is a detailed statement of the services you received and what you paid. We give one to cash-pay patients so they can submit it to their insurer. Reimbursement is not guaranteed and depends on your plan’s out-of-network benefits and deductible." },
@@ -108,7 +108,7 @@ export default function KetamineInsurancePage() {
           <p className="text-[#555] mb-4"><strong>Prior authorization.</strong> This means your plan must approve a service before you receive it <sup><a href="#source-2" className="text-[#C9A66B] hover:underline">[2]</a></sup>. Published coverage policies from UnitedHealthcare, Aetna, and Cigna each require prior authorization or precertification for Spravato <sup><a href="#source-3" className="text-[#C9A66B] hover:underline">[3]</a></sup><sup><a href="#source-4" className="text-[#C9A66B] hover:underline">[4]</a></sup><sup><a href="#source-5" className="text-[#C9A66B] hover:underline">[5]</a></sup>. Their criteria typically include a diagnosis of treatment-resistant or severe major depression, a history of inadequate response to at least two antidepressants, a documented depression rating, and a prescriber who is, or consults with, a psychiatrist <sup><a href="#source-3" className="text-[#C9A66B] hover:underline">[3]</a></sup><sup><a href="#source-4" className="text-[#C9A66B] hover:underline">[4]</a></sup><sup><a href="#source-5" className="text-[#C9A66B] hover:underline">[5]</a></sup>. Details differ by insurer and plan and change over time, so treat this as a general picture, not a promise about your plan. Medicare and Medicaid follow separate rules.</p>
           <p className="text-[#555] mb-4"><strong>What happens at Rewired.</strong></p>
           <ol className="list-decimal pl-5 space-y-2 text-[#555] mb-4">
-            <li><strong>Free consultation.</strong> We review your history, medications, and whether Spravato matches an approved use.</li>
+            <li><strong>Free consultation*.</strong> We review your history, medications, and whether Spravato matches an approved use.</li>
             <li><strong>Records.</strong> We gather what your plan asks for.</li>
             <li><strong>Prior authorization.</strong> We submit it to your plan. Approval is not guaranteed, and timing depends on the insurer.</li>
             <li><strong>First visit,</strong> only after authorization.</li>
@@ -165,7 +165,7 @@ export default function KetamineInsurancePage() {
           <p className="text-[#555] mb-4">Ask for a call reference number.</p>
           <h2 className="text-2xl font-bold text-[#0B1D36] mt-12 mb-4">How to verify your benefits with Rewired</h2>
           <ol className="list-decimal pl-5 space-y-2 text-[#555] mb-4">
-            <li><strong>Book a free consultation</strong> and tell us your insurance plan.</li>
+            <li><strong>Book a free consultation*</strong> and tell us your insurance plan.</li>
             <li><strong>Bring your card.</strong> We use your plan details to start the Spravato prior authorization process.</li>
             <li><strong>Review your numbers together.</strong> Your insurer, not the clinic, sets your copay, coinsurance, and deductible. If your costs look higher than expected, or Spravato is not covered, we will tell you.</li>
           </ol>
@@ -220,7 +220,7 @@ export default function KetamineInsurancePage() {
       {/* CTA */}
       <section className="py-16 px-6 bg-[#F8F5F0] text-center">
         <h2 className="text-3xl font-bold text-[#0B1D36] mb-4">Ready to take the next step?</h2>
-        <p className="text-lg text-[#555] mb-6 max-w-3xl mx-auto">Book a free consultation. We will tell you if Spravato is an option, what your plan needs, and what IV costs. No pressure — just honest answers.</p>
+        <p className="text-lg text-[#555] mb-6 max-w-3xl mx-auto">Book a free consultation*. We will tell you if Spravato is an option, what your plan needs, and what IV costs. No pressure — just honest answers.</p>
         <Link href="/#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-bold px-8 py-4 rounded hover:bg-[#0B1D36] hover:text-white transition">
           Book Free Consultation
         </Link>

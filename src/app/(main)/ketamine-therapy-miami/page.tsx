@@ -342,7 +342,7 @@ export default function KetamineTherapyMiamiPage() {
             <ol className="space-y-6">
               {[
                 {
-                  t: "1. A free consultation",
+                  t: "1. A free consultation*",
                   d: "You talk with our team about what you’ve been going through, what you’ve tried, and what you’re hoping for. You can ask anything, including about cost and insurance. There’s no pressure to decide that day.",
                 },
                 {
@@ -500,7 +500,7 @@ export default function KetamineTherapyMiamiPage() {
             <div className="bg-[#0B1D36] text-white rounded-xl p-8 text-center">
               <h2 className="font-serif text-2xl md:text-3xl font-bold mb-3">Ready to ask your questions?</h2>
               <p className="text-white/85 leading-relaxed mb-6">
-                Book a free consultation, or call or text us. We’ll listen first.
+                Book a free consultation*, or call or text us. We’ll listen first.
               </p>
               <div className="w-full max-w-sm mx-auto flex flex-col gap-3">
                 <Link

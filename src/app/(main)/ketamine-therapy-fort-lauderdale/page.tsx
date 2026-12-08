@@ -489,7 +489,7 @@ export default function KetamineTherapyFortLauderdalePage() {
             <div className="bg-[#0B1D36] text-white rounded-xl p-8 text-center">
               <h2 className="font-serif text-2xl md:text-3xl font-bold mb-3">Ready to ask your questions?</h2>
               <p className="text-white/85 leading-relaxed mb-6">
-                Book a free consultation, or call or text us. We’ll listen first — whether you’re coming from
+                Book a free consultation*, or call or text us. We’ll listen first — whether you’re coming from
                 Hallandale, Hollywood, Fort Lauderdale, or farther into Broward.
               </p>
               <div className="w-full max-w-sm mx-auto flex flex-col gap-3">

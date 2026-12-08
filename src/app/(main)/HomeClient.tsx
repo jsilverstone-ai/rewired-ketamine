@@ -259,7 +259,7 @@ const pathname = usePathname();
       Is ketamine therapy worth exploring?
     </h2>
     <p className="text-[#555] text-center max-w-2xl mx-auto mb-10 leading-relaxed">
-      This is not intended as a diagnosis. Use this as a checklist to help you book a free consultation at our Aventura clinic.
+      This is not intended as a diagnosis. Use this as a checklist to help you book a free consultation* at our Aventura clinic.
     </p>
 
     <ul className="space-y-4 text-[#444] text-lg leading-relaxed">
@@ -538,7 +538,7 @@ const pathname = usePathname();
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-bold mb-6">Ready to take the first step?</h2>
             <p className="text-xl text-white/80">
-              Book a free consultation. No pressure — just honest answers and a clear path forward.
+              Book a free consultation*. No pressure — just honest answers and a clear path forward.
             </p>
           </div>
 

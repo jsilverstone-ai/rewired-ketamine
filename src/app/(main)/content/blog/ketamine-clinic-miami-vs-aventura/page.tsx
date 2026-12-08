@@ -78,7 +78,7 @@ export default function KetamineClinicMiamiVsAventuraPage() {
       </div>
       <div className="py-6">
         <h3 className="font-semibold text-[#0B1D36] text-lg mb-2">Where do I start?</h3>
-        <p className="text-[#555] leading-relaxed">Read the homepage, then book a free consultation or <a href="tel:+13056766070" data-contact="phone" className="font-semibold hover:text-[#C9A66B] transition">call</a> or <a href="sms:+13056766070" data-contact="sms" className="font-semibold hover:text-[#C9A66B] transition">text</a> (305) 676-6070. ¡Hablamos Español!</p>
+        <p className="text-[#555] leading-relaxed">Read the homepage, then book a free consultation* or <a href="tel:+13056766070" data-contact="phone" className="font-semibold hover:text-[#C9A66B] transition">call</a> or <a href="sms:+13056766070" data-contact="sms" className="font-semibold hover:text-[#C9A66B] transition">text</a> (305) 676-6070. ¡Hablamos Español!</p>
       </div>
     </div>
   </div>
@@ -88,7 +88,7 @@ export default function KetamineClinicMiamiVsAventuraPage() {
       <section className="py-20 px-6 bg-[#0B1D36] text-white">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">Ready to take the next step?</h2>
-          <p className="text-xl text-white/80 mb-10">Book a free consultation at our locally owned Aventura clinic. No pressure — just honest answers and a clear path forward. ¡Hablamos Español!</p>
+          <p className="text-xl text-white/80 mb-10">Book a free consultation* at our locally owned Aventura clinic. No pressure — just honest answers and a clear path forward. ¡Hablamos Español!</p>
           <Link href="/#contact" className="inline-block bg-[#C9A66B] text-[#0B1D36] font-bold px-10 py-4 rounded-full text-lg hover:bg-white transition">Book Free Consultation</Link>
         </div>
       </section>

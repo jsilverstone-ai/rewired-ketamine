@@ -297,7 +297,7 @@ export default function SpravatoEsPage() {
         <section className="py-16 px-6 bg-[#F8F5F0] text-center">
           <h2 className="text-3xl font-bold text-[#0B1D36] mb-4">¿Listo para dar el siguiente paso?</h2>
           <p className="text-lg text-[#555] mb-6 max-w-3xl mx-auto">
-            Reserve una consulta gratuita. Sin presión, solo respuestas honestas. Le diremos si Spravato es una opción y qué
+            Reserve una consulta gratuita*. Sin presión, solo respuestas honestas. Le diremos si Spravato es una opción y qué
             necesita su plan. ¡Hablamos Español!
           </p>
           <Link
