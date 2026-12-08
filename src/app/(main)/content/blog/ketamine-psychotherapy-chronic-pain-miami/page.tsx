@@ -88,7 +88,7 @@ export default function KetaminePsychotherapyChronicPainPage() {
             </p>
           </div>
 
-          <p className="text-sm text-[#888] mt-12">
+          <p className="text-sm text-[#666] mt-12">
             Source: <a href="https://medicalxpress.com/news/2026-08-ketamine-psychotherapy-combined-approach-chronic.html" target="_blank" rel="noopener noreferrer" className="text-[#C9A66B] hover:underline">Medical Xpress – Ketamine and psychotherapy as a combined approach to chronic pain</a>
           </p>
         </div>

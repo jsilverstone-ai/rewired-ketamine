@@ -66,11 +66,11 @@ export default function Page() {
           </div>
 
           <h2 className="text-2xl md:text-3xl font-bold text-[#0B1D36] mt-14 mb-5">Side by side</h2>
-          <div className="overflow-x-auto mb-6">
+          <div className="overflow-x-auto mb-6" tabIndex={0} role="region" aria-label="TMS, Spravato and IV ketamine side by side">
             <table className="w-full text-left border border-[#eee] text-sm md:text-base">
               <thead className="bg-[#F8F5F0] text-[#0B1D36]">
                 <tr>
-                  <th className="p-2 md:p-3"></th>
+                  <th className="p-2 md:p-3"><span className="sr-only">Topic</span></th>
                   <th className="p-2 md:p-3">TMS</th>
                   <th className="p-2 md:p-3">Spravato</th>
                   <th className="p-2 md:p-3">IV ketamine</th>
@@ -133,7 +133,7 @@ export default function Page() {
             </p>
           </div>
 
-          <p className="text-sm text-[#777] mt-12 leading-relaxed">
+          <p className="text-sm text-[#666] mt-12 leading-relaxed">
             This article is for general education and is not medical advice. Ketamine, Spravato, and TMS are not right for everyone. A medical evaluation decides whether any of them is appropriate for you. If you are in crisis, call or text 988 (Suicide &amp; Crisis Lifeline) or call 911.
           </p>
         </div>

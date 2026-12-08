@@ -88,7 +88,7 @@ export default function VideosPage() {
                   />
                 </div>
                 <div className="p-6">
-                  <h3 className="text-xl font-bold text-[#0B1D36] mb-2">{video.title}</h3>
+                  <h2 className="h-plain text-xl font-bold text-[#0B1D36] mb-2">{video.title}</h2>
                   <p className="text-[#555] text-sm leading-relaxed">{video.description}</p>
                 </div>
               </div>

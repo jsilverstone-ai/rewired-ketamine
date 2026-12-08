@@ -244,10 +244,10 @@ export default function HomeKetamineEsPage() {
           </div>
 
           <h2 className="text-2xl md:text-3xl font-bold text-[#0B1D36] mt-14 mb-5">¿En casa o en la clínica?</h2>
-          <div className="overflow-x-auto rounded-2xl border border-[#eee] bg-white">
+          <div className="overflow-x-auto rounded-2xl border border-[#eee] bg-white" tabIndex={0} role="region" aria-label="Comparación de la atención en casa y en la clínica">
             <table className="w-full text-left text-[#444]">
               <thead className="bg-[#0B1D36] text-white">
-                <tr><th className="text-left p-4 font-semibold"></th><th className="text-left p-4 font-semibold">En casa</th><th className="text-left p-4 font-semibold">En la clínica (IV)</th></tr>
+                <tr><th className="text-left p-4 font-semibold"><span className="sr-only">Tema</span></th><th className="text-left p-4 font-semibold">En casa</th><th className="text-left p-4 font-semibold">En la clínica (IV)</th></tr>
               </thead>
               <tbody>
                 <tr className="border-t border-[#eee]"><td className="p-4 align-top font-semibold text-[#0B1D36]">Lugar</td><td className="p-4 align-top">Su casa, con un adulto de confianza cerca</td><td className="p-4 align-top">Sala privada de tratamiento en Aventura</td></tr>
@@ -293,7 +293,7 @@ export default function HomeKetamineEsPage() {
             </div>
           </div>
 
-          <p className="text-sm text-[#777] mt-12 leading-relaxed">
+          <p className="text-sm text-[#666] mt-12 leading-relaxed">
             La ketamina no es para todos y los resultados varían. Muchos usos de la ketamina en salud mental son fuera de indicación (off-label). Una evaluación médica decide si el tratamiento, y en qué lugar, es adecuado para usted. Si está en crisis, llame o envíe un mensaje al 988 (oprima 2 para español) o llame al 911.
           </p>
         </div>

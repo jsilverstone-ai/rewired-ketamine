@@ -150,8 +150,8 @@ export default function CostCalculator({ lang }: { lang: "en" | "es" }) {
       </fieldset>
 
       <div>
-        <h3 className="text-xl font-bold text-[#0B1D36] mb-4">{t.compare}</h3>
-        <div className="overflow-x-auto">
+        <h2 className="h-plain text-xl font-bold text-[#0B1D36] mb-4">{t.compare}</h2>
+        <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={t.compare}>
           <table className="w-full text-left text-[#444] border border-gray-200">
             <thead className="bg-[#0B1D36] text-white text-sm">
               <tr>
@@ -206,7 +206,7 @@ export default function CostCalculator({ lang }: { lang: "en" | "es" }) {
       </div>
 
       <div className="border-t border-gray-200 pt-8">
-        <h3 className="text-xl font-bold text-[#0B1D36] mb-3">{t.spravatoTitle}</h3>
+        <h2 className="h-plain text-xl font-bold text-[#0B1D36] mb-3">{t.spravatoTitle}</h2>
         <p className="text-[#555] mb-4">{t.spravatoBody}</p>
         <label htmlFor="copay" className="block text-sm font-semibold text-[#0B1D36] mb-2">{t.spravatoInput}</label>
         <div className="flex items-center gap-2 max-w-xs">
@@ -229,7 +229,7 @@ export default function CostCalculator({ lang }: { lang: "en" | "es" }) {
       </div>
 
       <div className="border-t border-gray-200 pt-8">
-        <h3 className="text-xl font-bold text-[#0B1D36] mb-3">{t.atHomeTitle}</h3>
+        <h2 className="h-plain text-xl font-bold text-[#0B1D36] mb-3">{t.atHomeTitle}</h2>
         <p className="text-[#555] mb-4">{t.atHomeBody}</p>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
           {AT_HOME_STARTING.map((a) => (

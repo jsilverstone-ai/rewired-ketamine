@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import MedicalDirectorByline from "@/components/MedicalDirectorByline";
 
 // Shared English site header: skip link, top bar, desktop nav with dropdowns
@@ -90,7 +90,7 @@ function SocialIcons() {
   return (
     <>
       {SOCIAL.map((s) => (
-        <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" className={NAV_LINK} aria-label={s.label}>
+        <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" className={NAV_LINK} aria-label={`${s.label} (opens in a new tab)`}>
           <svg aria-hidden="true" className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d={s.d} /></svg>
         </a>
       ))}
@@ -98,14 +98,42 @@ function SocialIcons() {
   );
 }
 
+/** Skip link: moves keyboard focus to the main content, even on pages whose main region has no #main-content anchor. */
+function skipToMain(e: React.MouseEvent<HTMLAnchorElement>) {
+  const target = document.getElementById("main-content") ?? document.querySelector<HTMLElement>("main");
+  if (!target) return;
+  e.preventDefault();
+  if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+  target.focus();
+  target.scrollIntoView();
+}
+
 function DesktopDropdown({ label, items, width, scroll }: { label: string; items: { href: string; label: string }[]; width: string; scroll?: boolean }) {
+  // Esc closes an open dropdown and returns focus to its button (WCAG 1.4.13 "dismissible").
+  const [dismissed, setDismissed] = useState(false);
+  const panelBase = `absolute left-0 top-full mt-2 ${width} bg-white text-[#0B1D36] rounded-lg shadow-lg opacity-0 invisible transition-all duration-200 z-50`;
+  const panelOpen = "group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible";
   return (
-    <div className="relative group">
-      <button className="hover:text-[#C9A66B] transition flex items-center gap-1">
+    <div
+      className="relative group"
+      onMouseEnter={() => setDismissed(false)}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setDismissed(false);
+      }}
+      onKeyDown={(e) => {
+        if (e.key === "Escape") {
+          setDismissed(true);
+          e.currentTarget.querySelector("button")?.focus();
+        } else if (e.target instanceof HTMLButtonElement && (e.key === "ArrowDown" || e.key === "Enter" || e.key === " ")) {
+          setDismissed(false);
+        }
+      }}
+    >
+      <button type="button" className="hover:text-[#C9A66B] transition flex items-center gap-1">
         {label}
         <Chevron />
       </button>
-      <div className={`absolute left-0 top-full mt-2 ${width} bg-white text-[#0B1D36] rounded-lg shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 z-50`}>
+      <div className={`${panelBase} ${dismissed ? "" : panelOpen}`}>
         <div className={scroll ? "py-2 max-h-80 overflow-y-auto" : "py-2"}>
           {items.map((item) => (
             <Link key={item.href} href={item.href} className={DROPDOWN_LINK}>{item.label}</Link>
@@ -119,7 +147,7 @@ function DesktopDropdown({ label, items, width, scroll }: { label: string; items
 function MobileGroup({ label, items, open, onToggle, onNavigate }: { label: string; items: { href: string; label: string }[]; open: boolean; onToggle: () => void; onNavigate: () => void }) {
   return (
     <div>
-      <button onClick={onToggle} className="flex items-center justify-between w-full hover:text-[#C9A66B] transition" aria-expanded={open}>
+      <button type="button" onClick={onToggle} className="flex items-center justify-between w-full hover:text-[#C9A66B] transition" aria-expanded={open}>
         <span>{label}</span>
         <Chevron className={`w-4 h-4 transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
@@ -143,12 +171,27 @@ export default function SiteHeader({ spanishHref: altOverride }: { spanishHref?:
   const [isContentOpen, setIsContentOpen] = useState(false);
   const [isToolsOpen, setIsToolsOpen] = useState(false);
   const closeMenu = () => setIsMenuOpen(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+
+  // Esc closes the mobile menu and returns focus to the menu button.
+  useEffect(() => {
+    if (!isMenuOpen) return;
+    function onKeyDown(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        setIsMenuOpen(false);
+        menuButtonRef.current?.focus();
+      }
+    }
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [isMenuOpen]);
 
   return (
     <>
       {/* Skip to content */}
       <a
         href="#main-content"
+        onClick={skipToMain}
         className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:bg-[#C9A66B] focus:text-[#0B1D36] focus:px-4 focus:py-2 focus:rounded focus:font-semibold"
       >
         Skip to main content
@@ -199,7 +242,7 @@ export default function SiteHeader({ spanishHref: altOverride }: { spanishHref?:
       {/* MAIN NAVIGATION */}
       <header className="bg-[#0B1D36] text-white sticky top-0 z-50">
         <div className="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
-          <nav className="hidden xl:flex items-center gap-3.5 text-[15px] font-medium whitespace-nowrap">
+          <nav aria-label="Main menu" className="hidden xl:flex items-center gap-3.5 text-[15px] font-medium whitespace-nowrap">
             <Link href="/" className={NAV_LINK}>Home</Link>
             <DesktopDropdown label="Our Services" items={SERVICES} width="w-56" />
             <DesktopDropdown label="Treatments" items={TREATMENTS} width="w-64" scroll />
@@ -211,7 +254,7 @@ export default function SiteHeader({ spanishHref: altOverride }: { spanishHref?:
             <Link href="/#contact" className={NAV_LINK}>Contact</Link>
           </nav>
 
-          <button className="xl:hidden p-2" onClick={() => setIsMenuOpen(!isMenuOpen)} aria-label={isMenuOpen ? "Close menu" : "Open menu"} aria-expanded={isMenuOpen}>
+          <button ref={menuButtonRef} type="button" aria-controls="mobile-menu" className="xl:hidden p-2" onClick={() => setIsMenuOpen(!isMenuOpen)} aria-label={isMenuOpen ? "Close menu" : "Open menu"} aria-expanded={isMenuOpen}>
             {isMenuOpen ? (
               <svg aria-hidden="true" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" /></svg>
             ) : (
@@ -228,8 +271,8 @@ export default function SiteHeader({ spanishHref: altOverride }: { spanishHref?:
         </div>
 
         {isMenuOpen && (
-          <div className="xl:hidden bg-[#0B1D36] border-t border-white/10">
-            <nav className="flex flex-col px-6 py-4 space-y-4">
+          <div id="mobile-menu" className="xl:hidden bg-[#0B1D36] border-t border-white/10">
+            <nav aria-label="Main menu" className="flex flex-col px-6 py-4 space-y-4">
               <Link href="/" className={NAV_LINK} onClick={closeMenu}>Home</Link>
               <MobileGroup label="Our Services" items={SERVICES} open={isServicesOpen} onToggle={() => setIsServicesOpen(!isServicesOpen)} onNavigate={closeMenu} />
               <MobileGroup label="Treatments" items={TREATMENTS} open={isTreatmentsOpen} onToggle={() => setIsTreatmentsOpen(!isTreatmentsOpen)} onNavigate={closeMenu} />

@@ -39,7 +39,7 @@ export default function SiteFooterEs() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
 
           <div>
-            <h3 className="font-semibold text-lg mb-5 text-[#C9A66B]">Contáctenos</h3>
+            <h2 className="h-plain font-semibold text-lg mb-5 text-[#C9A66B]">Contáctenos</h2>
             <ul className="space-y-3 text-white/80 text-sm">
               <li>Abierto: Lunes - Viernes</li>
               <li>9:00AM - 5:00PM</li>
@@ -71,7 +71,7 @@ export default function SiteFooterEs() {
 
             <div className="flex gap-4 mb-6">
               {SOCIAL.map((s) => (
-                <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" className="hover:text-[#C9A66B] transition" aria-label={s.label}>
+                <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" className="hover:text-[#C9A66B] transition" aria-label={`${s.label} (se abre en una pestaña nueva)`}>
                   <svg aria-hidden="true" className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24"><path d={s.d} /></svg>
                 </a>
               ))}
@@ -94,7 +94,7 @@ export default function SiteFooterEs() {
           </div>
 
           <div>
-            <h3 className="font-semibold text-lg mb-5 text-[#C9A66B]">Enlaces Rápidos</h3>
+            <h2 className="h-plain font-semibold text-lg mb-5 text-[#C9A66B]">Enlaces Rápidos</h2>
             <ul className="space-y-3 text-white/80 text-sm">
               {QUICK_LINKS.map((l) => (
                 <li key={l.label}><Link href={l.href} className="hover:text-[#C9A66B] transition">{l.label}</Link></li>
@@ -114,6 +114,8 @@ export default function SiteFooterEs() {
           </p>
           © {new Date().getFullYear()} Rewired Ketamine · Aventura, Florida ·{" "}
           <Link href="/es/privacy" className="hover:text-[#C9A66B] transition">Aviso de privacidad</Link>
+          {" · "}
+          <Link href="/es/accesibilidad" className="hover:text-[#C9A66B] transition">Accesibilidad</Link>
           {" · "}Todos los Derechos Reservados
         </div>
       </div>

@@ -55,17 +55,17 @@ info@rewiredketamine.com`;
       <section className="py-12 px-6 bg-white">
         <div className="max-w-4xl mx-auto grid md:grid-cols-3 gap-8 text-center">
           <div>
-            <h3 className="text-lg font-semibold text-[#0B1D36] mb-2">Dirección</h3>
+            <h2 className="h-plain text-lg font-semibold text-[#0B1D36] mb-2">Dirección</h2>
             <a href="https://www.google.com/maps/place/Rewired+Ketamine/@25.9730993,-80.1475594,17z" target="_blank" rel="noopener noreferrer" className="text-[#555] hover:text-[#C9A66B]">
               2820 NE 214th St #1002<br />Aventura, FL 33180
             </a>
           </div>
           <div>
-            <h3 className="text-lg font-semibold text-[#0B1D36] mb-2">Teléfono</h3>
+            <h2 className="h-plain text-lg font-semibold text-[#0B1D36] mb-2">Teléfono</h2>
             <a href="tel:+13056766070" className="text-[#555] hover:text-[#C9A66B]">(305) 676-6070</a>
           </div>
           <div>
-            <h3 className="text-lg font-semibold text-[#0B1D36] mb-2">Correo</h3>
+            <h2 className="h-plain text-lg font-semibold text-[#0B1D36] mb-2">Correo</h2>
             <a href="mailto:info@rewiredketamine.com" className="text-[#555] hover:text-[#C9A66B]">info@rewiredketamine.com</a>
           </div>
         </div>

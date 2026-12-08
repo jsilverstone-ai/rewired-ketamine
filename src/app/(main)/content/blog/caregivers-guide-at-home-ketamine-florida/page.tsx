@@ -149,7 +149,7 @@ export default function CaregiversGuideAtHomeKetaminePage() {
             </div>
           </div>
 
-          <p className="text-sm text-[#777] mt-12 leading-relaxed">
+          <p className="text-sm text-[#666] mt-12 leading-relaxed">
             This article is for general education and is not medical advice. Ketamine is not right for everyone. A medical evaluation decides whether it is appropriate for you. If you are in crisis, call or text 988 (Suicide &amp; Crisis Lifeline) or call 911.
           </p>
         </div>

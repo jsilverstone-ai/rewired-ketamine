@@ -245,10 +245,10 @@ export default function HomeKetaminePage() {
           </div>
 
           <h2 className="text-2xl md:text-3xl font-bold text-[#0B1D36] mt-14 mb-5">At home or in the clinic?</h2>
-          <div className="overflow-x-auto rounded-2xl border border-[#eee] bg-white">
+          <div className="overflow-x-auto rounded-2xl border border-[#eee] bg-white" tabIndex={0} role="region" aria-label="Comparison of at-home and in-clinic care">
             <table className="w-full text-left text-[#444]">
               <thead className="bg-[#0B1D36] text-white">
-                <tr><th className="text-left p-4 font-semibold"></th><th className="text-left p-4 font-semibold">At home</th><th className="text-left p-4 font-semibold">In the clinic (IV)</th></tr>
+                <tr><th className="text-left p-4 font-semibold"><span className="sr-only">Topic</span></th><th className="text-left p-4 font-semibold">At home</th><th className="text-left p-4 font-semibold">In the clinic (IV)</th></tr>
               </thead>
               <tbody>
                 <tr className="border-t border-[#eee]"><td className="p-4 align-top font-semibold text-[#0B1D36]">Setting</td><td className="p-4 align-top">Your home, with a trusted adult nearby</td><td className="p-4 align-top">Private treatment room in Aventura</td></tr>
@@ -294,7 +294,7 @@ export default function HomeKetaminePage() {
             </div>
           </div>
 
-          <p className="text-sm text-[#777] mt-12 leading-relaxed">
+          <p className="text-sm text-[#666] mt-12 leading-relaxed">
             Ketamine is not right for everyone, and results vary. Many uses of ketamine for mental health are off-label. A medical evaluation decides whether treatment, and which setting, is appropriate for you. If you are in crisis, call or text 988 or call 911.
           </p>
         </div>

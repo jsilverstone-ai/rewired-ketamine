@@ -154,6 +154,7 @@ export default function SpanishHome() {
                 aria-label="Video de bienvenida del Dr. Jacob Silverstone, en español."
               >
                 <source src="/videos/bienvenida-dr-silverstone.mp4" type="video/mp4" />
+                <track kind="captions" src="/videos/bienvenida-es.vtt" srcLang="es" label="Español" default />
                 Su navegador no puede reproducir este video. Puede descargarlo en{" "}
                 <a href="/videos/bienvenida-dr-silverstone.mp4" className="underline">este enlace</a>.
               </video>

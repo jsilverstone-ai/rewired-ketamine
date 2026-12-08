@@ -29,11 +29,11 @@ export default function IvVsSpravatoEsPage() {
           </p>
 
           <h3 className="text-xl font-semibold text-[#0B1D36] mb-4">Comparación rápida</h3>
-          <div className="overflow-x-auto mb-10">
+          <div className="overflow-x-auto mb-10" tabIndex={0} role="region" aria-label="Comparación de ketamina IV y Spravato">
             <table className="min-w-full border border-gray-200 text-sm">
               <thead className="bg-[#F8F5F0]">
                 <tr>
-                  <th className="border border-gray-200 px-4 py-2 text-left"></th>
+                  <th className="border border-gray-200 px-4 py-2 text-left"><span className="sr-only">Tema</span></th>
                   <th className="border border-gray-200 px-4 py-2 text-left">Ketamina IV</th>
                   <th className="border border-gray-200 px-4 py-2 text-left">Spravato (esketamina)</th>
                 </tr>

@@ -38,7 +38,7 @@ const GOOGLE_ANALYTICS_OPTOUT = "https://tools.google.com/dlpage/gaoptout";
 export default function PrivacyPolicy({ lang }: { lang: Lang }) {
   const es = lang === "es";
   return (
-    <main className="min-h-screen bg-[#F8F5F0] text-[#1a1a1a]">
+    <main id="main-content" className="min-h-screen bg-[#F8F5F0] text-[#1a1a1a]">
       {es ? <SiteHeaderEs /> : <SiteHeader />}
 
       <section className="bg-[#0B1D36] text-white py-16 px-6 text-center">
@@ -307,7 +307,7 @@ function EnglishBody() {
         <br />
         {CLINIC_PHONE_DISPLAY}
       </p>
-      <p className="text-sm text-[#777] mt-8">
+      <p className="text-sm text-[#666] mt-8">
         Looking for Spanish? See our{" "}
         <Link href="/es/privacy" className="underline font-semibold text-[#0B1D36]" hrefLang="es">
           aviso de privacidad del sitio web
@@ -582,7 +582,7 @@ function SpanishBody() {
         <br />
         {CLINIC_PHONE_DISPLAY}
       </p>
-      <p className="text-sm text-[#777] mt-8">
+      <p className="text-sm text-[#666] mt-8">
         English:{" "}
         <Link href="/privacy" className="underline font-semibold text-[#0B1D36]" hrefLang="en">
           Privacy Policy
