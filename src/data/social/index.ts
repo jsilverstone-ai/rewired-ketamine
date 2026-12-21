@@ -9,6 +9,7 @@ import week20261126 from "./2026-11-26.json";
 import week20261130 from "./2026-11-30.json";
 import week20261207 from "./2026-12-07.json";
 import week20261214 from "./2026-12-14.json";
+import week20261221 from "./2026-12-21.json";
 // AUTOMATION: add new week imports above this line.
 
 export const WEEKS: SocialWeek[] = [
@@ -16,5 +17,6 @@ export const WEEKS: SocialWeek[] = [
   week20261130 as SocialWeek,
   week20261207 as SocialWeek,
   week20261214 as SocialWeek,
+  week20261221 as SocialWeek,
   // AUTOMATION: add new week entries above this line.
 ];
