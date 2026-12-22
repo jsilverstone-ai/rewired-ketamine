@@ -115,6 +115,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/es/privacy`, lastModified: new Date("2026-12-02"), changeFrequency: "yearly", priority: 0.3 },
     { url: `${baseUrl}/accessibility`, lastModified: new Date("2026-12-08"), changeFrequency: "yearly", priority: 0.3 },
     { url: `${baseUrl}/es/accesibilidad`, lastModified: new Date("2026-12-08"), changeFrequency: "yearly", priority: 0.3 },
+    // Scholarship fund (EN /scholarship, ES /es/beca: different slugs, paired explicitly below)
+    { url: `${baseUrl}/scholarship`, lastModified: new Date("2026-12-22"), changeFrequency: "monthly", priority: 0.7 },
+    { url: `${baseUrl}/es/beca`, lastModified: new Date("2026-12-22"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/providers`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${baseUrl}/es/providers`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     // English-only landing page (no Spanish twin, so no hreflang pair)
@@ -159,12 +162,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   // hreflang: pair each English URL with its /es counterpart when both are listed.
+  const CUSTOM_PAIRS: Record<string, string> = {
+    "/scholarship": "/es/beca",
+    "/es/beca": "/scholarship",
+  };
   const listed = new Set(entries.map((e) => e.url));
   return entries.map((entry) => {
     const path = entry.url.slice(baseUrl.length);
     const enPath = path === "/es" ? "" : path.startsWith("/es/") ? path.slice(3) : path;
-    const enUrl = `${baseUrl}${enPath}`;
-    const esUrl = `${baseUrl}/es${enPath}`;
+    let enUrl = `${baseUrl}${enPath}`;
+    let esUrl = `${baseUrl}/es${enPath}`;
+    // Pages whose Spanish slug differs from the English one.
+    const custom = CUSTOM_PAIRS[path];
+    if (custom) {
+      const isEs = path.startsWith("/es");
+      enUrl = isEs ? `${baseUrl}${custom}` : entry.url;
+      esUrl = isEs ? entry.url : `${baseUrl}${custom}`;
+    }
     if (!listed.has(enUrl) || !listed.has(esUrl)) return entry;
     return {
       ...entry,

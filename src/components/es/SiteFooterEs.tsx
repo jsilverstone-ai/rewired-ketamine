@@ -22,6 +22,7 @@ const QUICK_LINKS = [
   { href: "/es#experience", label: "La Experiencia" },
   { href: "/es/tools", label: "Pruebas Gratuitas" },
   { href: "/es/tools/ketamine-cost-calculator", label: "Calculadora de Costos" },
+  { href: "/es/beca", label: "Fondo de Becas" },
   { href: "/es#contact", label: "Contacto" },
   { href: "/es/ketamine-therapy-north-miami-beach", label: "Terapia de ketamina cerca de North Miami Beach" },
   { href: "/es/ketamine-therapy-sunny-isles-beach", label: "Terapia de ketamina cerca de Sunny Isles Beach" },
