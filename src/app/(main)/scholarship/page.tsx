@@ -4,7 +4,7 @@ import ScholarshipPage, { scholarshipJsonLd } from "@/components/ScholarshipPage
 const BASE = "https://www.rewiredketamine.com";
 const TITLE = "Ketamine Therapy Scholarship & Financial Assistance | Aventura, Miami";
 const DESCRIPTION =
-  "Selective, sliding-scale scholarship fund for self-pay patients seeking in-clinic IV or IM ketamine therapy at Rewired Ketamine in Aventura, serving Miami and South Florida.";
+  "Selective, sliding-scale scholarship fund for self-pay patients seeking in-clinic IV ketamine therapy at Rewired Ketamine in Aventura, serving Miami and South Florida.";
 
 export const metadata: Metadata = {
   title: { absolute: `${TITLE} | Rewired Ketamine` },

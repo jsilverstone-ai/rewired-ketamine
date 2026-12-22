@@ -65,12 +65,10 @@ type Copy = {
   fLang: string;
   fLangDefault: string;
   fLangOptions: Opt[];
-  fTreatment: string;
-  fTreatmentOptions: Opt[];
-  fSelect: string;
   fNote: string;
   fNoteHelp: string;
   fAck: string;
+  fSms: string;
   fSubmit: string;
   fRespond: string;
   fAlt: string;
@@ -90,12 +88,12 @@ const COPY: Record<Lang, Copy> = {
     eyebrow: "AVENTURA • MIAMI • SOUTH FLORIDA",
     h1: "Ketamine Therapy Scholarship Fund",
     hero:
-      "Selective, sliding-scale financial assistance for self-pay patients seeking in-clinic IV or IM ketamine therapy at Rewired Ketamine in Aventura, made possible by a generous anonymous donor.",
+      "Selective, sliding-scale financial assistance for self-pay patients seeking in-clinic IV ketamine therapy at Rewired Ketamine in Aventura, made possible by a generous anonymous donor.",
     ctaApply: "Apply with the inquiry form",
     ctaTerms: "Read the program terms",
     answerH: "What is the Rewired Ketamine Scholarship Fund?",
     answer: [
-      "The Rewired Ketamine Scholarship Fund is a private financial assistance program that may help self-pay patients in Miami, Aventura, and across South Florida who cannot afford the full cost of in-clinic IV or IM ketamine therapy. Assistance is selective and based on a sliding scale: the amount of help, if any, depends on each applicant's financial situation and on the funds available at the time.",
+      "The Rewired Ketamine Scholarship Fund is a private financial assistance program that may help self-pay patients in Miami, Aventura, and across South Florida who cannot afford the full cost of in-clinic IV ketamine therapy. Assistance is selective and based on a sliding scale: the amount of help, if any, depends on each applicant's financial situation and on the funds available at the time.",
       "The fund applies only to ketamine therapy given in person at our Aventura clinic. It does not apply to at-home ketamine programs or to insurance-billed care such as Spravato. Submitting an inquiry does not guarantee approval, funding, or a specific discount.",
     ],
     donorH: "Made possible by a generous donor",
@@ -111,7 +109,7 @@ const COPY: Record<Lang, Copy> = {
       },
       {
         t: "Private review",
-        d: "Our team reviews each inquiry privately and may contact you by phone or email if we need more information. If anything else is needed, we will explain a private way to share it.",
+        d: "Our team reviews each inquiry privately and may contact you by phone, text, or email if we need more information. If anything else is needed, we will explain a private way to share it.",
       },
       {
         t: "Separate medical evaluation",
@@ -126,7 +124,7 @@ const COPY: Record<Lang, Copy> = {
     eligIntro: "Every inquiry is reviewed individually. In general, the fund is intended for people who:",
     eligYes: [
       "Are self-pay (paying out of pocket) and are not using insurance, Medicare, Medicaid, or TRICARE for the treatment",
-      "Are seeking in-clinic IV or IM ketamine therapy at Rewired Ketamine, 2820 NE 214th St #1002, Aventura, FL 33180",
+      "Are seeking in-clinic IV ketamine therapy at Rewired Ketamine, 2820 NE 214th St #1002, Aventura, FL 33180",
       "Have a financial hardship that makes the full cost of care difficult to afford",
       "Live in or can travel to Miami, Aventura, or elsewhere in South Florida for in-clinic sessions",
     ],
@@ -153,18 +151,12 @@ const COPY: Record<Lang, Copy> = {
       { value: "English", label: "English" },
       { value: "Spanish", label: "Spanish" },
     ],
-    fTreatment: "Treatment you are asking about",
-    fTreatmentOptions: [
-      { value: "In-clinic IV ketamine", label: "In-clinic IV ketamine" },
-      { value: "In-clinic IM ketamine", label: "In-clinic IM ketamine" },
-      { value: "Not sure yet", label: "Not sure yet" },
-    ],
-    fSelect: "Select an option",
     fNote: "Brief note about your financial situation (optional)",
     fNoteHelp:
       "A sentence or two is enough, for example a recent job loss or a fixed income. Please leave out medical details.",
     fAck:
-      "I have read the Program Terms and Disclosures on this page. I understand that assistance is selective, sliding-scale, and awarded solely at Rewired Ketamine's discretion, that submitting this form does not guarantee approval or funding, and that I should not include medical records, Social Security numbers, or detailed health information. I agree that Rewired Ketamine may contact me by phone or email about this inquiry. *",
+      "I have read the Program Terms and Disclosures on this page. I understand that assistance is selective, sliding-scale, and awarded solely at Rewired Ketamine's discretion, that submitting this form does not guarantee approval or funding, and that I should not include medical records, Social Security numbers, or detailed health information. I agree that Rewired Ketamine may contact me by phone or email about this inquiry, and that text messages are covered by the separate text-message consent below. *",
+    fSms: "By submitting this form I agree to receive text messages from Rewired Ketamine",
     fSubmit: "Send Scholarship Inquiry",
     fRespond: "We'll respond within 1 business day.",
     fAlt: "Prefer to talk? Call or text",
@@ -172,11 +164,11 @@ const COPY: Record<Lang, Copy> = {
     faq: [
       {
         q: "Is there affordable or sliding-scale ketamine therapy in Miami, Aventura, or South Florida?",
-        a: "Rewired Ketamine in Aventura offers a selective, sliding-scale Scholarship Fund that may help self-pay patients who cannot afford the full cost of in-clinic IV or IM ketamine therapy. Assistance depends on financial need and available funds, and it is not guaranteed.",
+        a: "Rewired Ketamine in Aventura offers a selective, sliding-scale Scholarship Fund that may help self-pay patients who cannot afford the full cost of in-clinic IV ketamine therapy. Assistance depends on financial need and available funds, and it is not guaranteed.",
       },
       {
         q: "Who can apply for ketamine therapy financial assistance?",
-        a: "Self-pay patients who are seeking in-clinic IV or IM ketamine therapy at our Aventura clinic and who have a financial hardship may send an inquiry. The fund is not available for at-home ketamine, Spravato, or care billed to insurance, Medicare, Medicaid, or TRICARE.",
+        a: "Self-pay patients who are seeking in-clinic IV ketamine therapy at our Aventura clinic and who have a financial hardship may send an inquiry. The fund is not available for at-home ketamine, Spravato, or care billed to insurance, Medicare, Medicaid, or TRICARE.",
       },
       {
         q: "How do I apply for the scholarship fund?",
@@ -216,8 +208,8 @@ const COPY: Record<Lang, Copy> = {
         d: "Clinical candidacy for ketamine therapy is determined separately by a licensed medical provider after an appropriate evaluation. Scholarship approval does not guarantee clinical eligibility for treatment, and clinical eligibility does not guarantee scholarship assistance. Ketamine therapy may help some patients, but individual responses vary, treatment outcomes are not guaranteed, and nothing on this page is a promise of a cure or a specific result.",
       },
       {
-        t: "Self-pay patients and in-clinic IV or IM ketamine only.",
-        d: "The fund is available only to self-pay patients for in-clinic IV or IM ketamine therapy at Rewired Ketamine in Aventura, Florida. It does not apply to at-home ketamine programs, Spravato, or other insurance-billed care, and it cannot be applied to or combined with copays, coinsurance, deductibles, or other cost-sharing owed under insurance, Medicare, Medicaid, TRICARE, or any other third-party payer.",
+        t: "Self-pay patients and in-clinic IV ketamine only.",
+        d: "The fund is available only to self-pay patients for in-clinic IV ketamine therapy at Rewired Ketamine in Aventura, Florida. It does not apply to at-home ketamine programs, Spravato, or other insurance-billed care, and it cannot be applied to or combined with copays, coinsurance, deductibles, or other cost-sharing owed under insurance, Medicare, Medicaid, TRICARE, or any other third-party payer.",
       },
       {
         t: "Not a charity.",
@@ -251,12 +243,12 @@ const COPY: Record<Lang, Copy> = {
     eyebrow: "AVENTURA • MIAMI • SUR DE FLORIDA",
     h1: "Fondo de Becas para Terapia de Ketamina",
     hero:
-      "Apoyo económico selectivo, con escala según sus posibilidades, para pacientes que pagan por su cuenta y buscan terapia de ketamina IV o IM en nuestra clínica de Aventura. Este fondo es posible gracias a un generoso donante anónimo.",
+      "Apoyo económico selectivo, con escala según sus posibilidades, para pacientes que pagan por su cuenta y buscan terapia de ketamina IV en nuestra clínica de Aventura. Este fondo es posible gracias a un generoso donante anónimo.",
     ctaApply: "Enviar mi solicitud",
     ctaTerms: "Leer los términos del programa",
     answerH: "¿Qué es el Fondo de Becas de Rewired Ketamine?",
     answer: [
-      "El Fondo de Becas de Rewired Ketamine es un programa privado de apoyo económico que puede ayudar a pacientes de Miami, Aventura y todo el sur de Florida que pagan por su cuenta y no pueden cubrir el costo completo de la terapia de ketamina IV o IM en la clínica. El apoyo es selectivo y se ajusta según la situación económica de cada persona: el monto, si se otorga, depende de la situación de cada solicitante y de los fondos disponibles en ese momento.",
+      "El Fondo de Becas de Rewired Ketamine es un programa privado de apoyo económico que puede ayudar a pacientes de Miami, Aventura y todo el sur de Florida que pagan por su cuenta y no pueden cubrir el costo completo de la terapia de ketamina IV en la clínica. El apoyo es selectivo y se ajusta según la situación económica de cada persona: el monto, si se otorga, depende de la situación de cada solicitante y de los fondos disponibles en ese momento.",
       "El fondo aplica únicamente a la terapia de ketamina que se realiza en persona en nuestra clínica de Aventura. No aplica a programas de ketamina en casa ni a tratamientos que se facturan al seguro, como Spravato. Enviar una solicitud no garantiza la aprobación, el apoyo económico ni un descuento específico.",
     ],
     donorH: "Gracias a un generoso donante",
@@ -272,7 +264,7 @@ const COPY: Record<Lang, Copy> = {
       },
       {
         t: "Revisión confidencial",
-        d: "Nuestro equipo revisa cada solicitud de manera confidencial y puede comunicarse con usted por teléfono o correo electrónico si necesita más información. Si hace falta algo más, le explicaremos una forma privada de compartirlo.",
+        d: "Nuestro equipo revisa cada solicitud de manera confidencial y puede comunicarse con usted por teléfono, mensaje de texto o correo electrónico si necesita más información. Si hace falta algo más, le explicaremos una forma privada de compartirlo.",
       },
       {
         t: "Evaluación médica por separado",
@@ -287,7 +279,7 @@ const COPY: Record<Lang, Copy> = {
     eligIntro: "Cada solicitud se revisa de manera individual. En general, el fondo está pensado para personas que:",
     eligYes: [
       "Pagan por su cuenta y no usan seguro médico, Medicare, Medicaid ni TRICARE para el tratamiento",
-      "Buscan terapia de ketamina IV o IM en Rewired Ketamine, 2820 NE 214th St #1002, Aventura, FL 33180",
+      "Buscan terapia de ketamina IV en Rewired Ketamine, 2820 NE 214th St #1002, Aventura, FL 33180",
       "Tienen una dificultad económica que les impide cubrir con facilidad el costo completo de la atención",
       "Viven en Miami, Aventura u otra parte del sur de Florida, o pueden trasladarse a la clínica para sus sesiones",
     ],
@@ -314,18 +306,12 @@ const COPY: Record<Lang, Copy> = {
       { value: "Spanish", label: "Español" },
       { value: "English", label: "Inglés" },
     ],
-    fTreatment: "Tratamiento sobre el que pregunta",
-    fTreatmentOptions: [
-      { value: "In-clinic IV ketamine", label: "Ketamina IV en la clínica" },
-      { value: "In-clinic IM ketamine", label: "Ketamina IM en la clínica" },
-      { value: "Not sure yet", label: "Todavía no lo sé" },
-    ],
-    fSelect: "Seleccione una opción",
     fNote: "Breve nota sobre su situación económica (opcional)",
     fNoteHelp:
       "Con una o dos oraciones es suficiente, por ejemplo, si perdió su trabajo recientemente o vive de un ingreso fijo. Por favor, omita detalles médicos.",
     fAck:
-      "He leído los Términos y Avisos del Programa en esta página. Entiendo que el apoyo es selectivo, se ajusta según la situación económica y se otorga únicamente a discreción de Rewired Ketamine; que enviar este formulario no garantiza la aprobación ni el apoyo económico; y que no debo incluir expedientes médicos, números de Seguro Social ni información médica detallada. Acepto que Rewired Ketamine se comunique conmigo por teléfono o correo electrónico sobre esta solicitud. *",
+      "He leído los Términos y Avisos del Programa en esta página. Entiendo que el apoyo es selectivo, se ajusta según la situación económica y se otorga únicamente a discreción de Rewired Ketamine; que enviar este formulario no garantiza la aprobación ni el apoyo económico; y que no debo incluir expedientes médicos, números de Seguro Social ni información médica detallada. Acepto que Rewired Ketamine se comunique conmigo por teléfono o correo electrónico sobre esta solicitud, y que los mensajes de texto se rigen por el consentimiento de mensajes de texto que aparece abajo. *",
+    fSms: "Al enviar este formulario acepto recibir mensajes de texto de Rewired Ketamine",
     fSubmit: "Enviar solicitud de beca",
     fRespond: "Le responderemos dentro de 1 día hábil.",
     fAlt: "¿Prefiere hablar con nosotros? Llame o envíe un mensaje de texto al",
@@ -333,11 +319,11 @@ const COPY: Record<Lang, Copy> = {
     faq: [
       {
         q: "¿Hay terapia de ketamina accesible o con apoyo según ingresos en Miami, Aventura o el sur de Florida?",
-        a: "Rewired Ketamine, en Aventura, ofrece un Fondo de Becas selectivo, con escala según la situación económica, que puede ayudar a pacientes que pagan por su cuenta y no pueden cubrir el costo completo de la terapia de ketamina IV o IM en la clínica. El apoyo depende de la necesidad económica y de los fondos disponibles, y no está garantizado.",
+        a: "Rewired Ketamine, en Aventura, ofrece un Fondo de Becas selectivo, con escala según la situación económica, que puede ayudar a pacientes que pagan por su cuenta y no pueden cubrir el costo completo de la terapia de ketamina IV en la clínica. El apoyo depende de la necesidad económica y de los fondos disponibles, y no está garantizado.",
       },
       {
         q: "¿Quién puede solicitar apoyo económico para la terapia de ketamina?",
-        a: "Pueden enviar una solicitud los pacientes que pagan por su cuenta, buscan terapia de ketamina IV o IM en nuestra clínica de Aventura y tienen una dificultad económica. El fondo no está disponible para ketamina en casa, Spravato ni atención facturada a un seguro, Medicare, Medicaid o TRICARE.",
+        a: "Pueden enviar una solicitud los pacientes que pagan por su cuenta, buscan terapia de ketamina IV en nuestra clínica de Aventura y tienen una dificultad económica. El fondo no está disponible para ketamina en casa, Spravato ni atención facturada a un seguro, Medicare, Medicaid o TRICARE.",
       },
       {
         q: "¿Cómo solicito la beca?",
@@ -377,8 +363,8 @@ const COPY: Record<Lang, Copy> = {
         d: "Un profesional de la salud con licencia determina por separado si usted es candidato para la terapia de ketamina, después de una evaluación adecuada. La aprobación de la beca no garantiza que usted sea candidato para el tratamiento, y ser candidato no garantiza el apoyo de la beca. La terapia de ketamina puede ayudar a algunos pacientes, pero la respuesta varía en cada persona, los resultados del tratamiento no están garantizados, y nada en esta página es una promesa de cura ni de un resultado específico.",
       },
       {
-        t: "Solo pacientes que pagan por su cuenta y solo ketamina IV o IM en la clínica.",
-        d: "El fondo está disponible únicamente para pacientes que pagan por su cuenta y solo para terapia de ketamina IV o IM en la clínica de Rewired Ketamine en Aventura, Florida. No aplica a programas de ketamina en casa, a Spravato ni a otra atención facturada al seguro, y no puede aplicarse ni combinarse con copagos, coseguros, deducibles u otros costos compartidos de un seguro, Medicare, Medicaid, TRICARE o cualquier otro pagador.",
+        t: "Solo pacientes que pagan por su cuenta y solo ketamina IV en la clínica.",
+        d: "El fondo está disponible únicamente para pacientes que pagan por su cuenta y solo para terapia de ketamina IV en la clínica de Rewired Ketamine en Aventura, Florida. No aplica a programas de ketamina en casa, a Spravato ni a otra atención facturada al seguro, y no puede aplicarse ni combinarse con copagos, coseguros, deducibles u otros costos compartidos de un seguro, Medicare, Medicaid, TRICARE o cualquier otro pagador.",
       },
       {
         t: "No es una organización benéfica.",
@@ -600,6 +586,7 @@ export default function ScholarshipPage({ lang, jsonLd }: { lang: Lang; jsonLd: 
                 />
                 <input type="hidden" name="inquiry_type" value="Scholarship Fund Inquiry" />
                 <input type="hidden" name="form_page" value={SCHOLARSHIP_PATHS[lang]} />
+                <input type="hidden" name="eligible_treatment" value="In-clinic IV ketamine" />
 
                 <div
                   id={id("privacy")}
@@ -638,37 +625,22 @@ export default function ScholarshipPage({ lang, jsonLd }: { lang: Lang; jsonLd: 
                   <input type="email" id={id("email")} name="email" autoComplete="email" required className={INPUT} />
                 </div>
 
-                <div className="grid md:grid-cols-2 gap-5 mb-5">
-                  <div>
-                    <label htmlFor={id("language")} className={LABEL}>
-                      {c.fLang}
-                    </label>
-                    <select
-                      id={id("language")}
-                      name="preferred_language"
-                      defaultValue={c.fLangDefault}
-                      className={INPUT}
-                    >
-                      {c.fLangOptions.map((o) => (
-                        <option key={o.value} value={o.value}>
-                          {o.label}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
-                  <div>
-                    <label htmlFor={id("treatment")} className={LABEL}>
-                      {c.fTreatment}
-                    </label>
-                    <select id={id("treatment")} name="treatment_interest" defaultValue="" className={INPUT}>
-                      <option value="">{c.fSelect}</option>
-                      {c.fTreatmentOptions.map((o) => (
-                        <option key={o.value} value={o.value}>
-                          {o.label}
-                        </option>
-                      ))}
-                    </select>
-                  </div>
+                <div className="mb-5">
+                  <label htmlFor={id("language")} className={LABEL}>
+                    {c.fLang}
+                  </label>
+                  <select
+                    id={id("language")}
+                    name="preferred_language"
+                    defaultValue={c.fLangDefault}
+                    className={INPUT}
+                  >
+                    {c.fLangOptions.map((o) => (
+                      <option key={o.value} value={o.value}>
+                        {o.label}
+                      </option>
+                    ))}
+                  </select>
                 </div>
 
                 <div className="mb-6">
@@ -698,6 +670,18 @@ export default function ScholarshipPage({ lang, jsonLd }: { lang: Lang; jsonLd: 
                       className="mt-1 h-4 w-4 rounded border-gray-300 text-[#C9A66B] focus:ring-[#C9A66B]"
                     />
                     <span className="text-sm text-[#444] leading-relaxed">{c.fAck}</span>
+                  </label>
+                </div>
+
+                <div className="mb-6">
+                  <label className="flex items-start gap-3 cursor-pointer">
+                    <input
+                      type="checkbox"
+                      name="sms_consent"
+                      required
+                      className="mt-1 h-4 w-4 rounded border-gray-300 text-[#C9A66B] focus:ring-[#C9A66B]"
+                    />
+                    <span className="text-sm text-[#444] leading-relaxed">{c.fSms}</span>
                   </label>
                 </div>
 

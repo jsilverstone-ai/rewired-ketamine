@@ -4,7 +4,7 @@ import ScholarshipPage, { scholarshipJsonLd } from "@/components/ScholarshipPage
 const BASE = "https://www.rewiredketamine.com";
 const TITLE = "Beca y Apoyo Económico para Terapia de Ketamina | Aventura, Miami";
 const DESCRIPTION =
-  "Fondo de becas selectivo, según su situación económica, para pacientes que pagan por su cuenta y buscan terapia de ketamina IV o IM en Rewired Ketamine, en Aventura. Atendemos Miami y el sur de Florida.";
+  "Fondo de becas selectivo, según su situación económica, para pacientes que pagan por su cuenta y buscan terapia de ketamina IV en Rewired Ketamine, en Aventura. Atendemos Miami y el sur de Florida.";
 
 export const metadata: Metadata = {
   title: { absolute: `${TITLE} | Rewired Ketamine` },
